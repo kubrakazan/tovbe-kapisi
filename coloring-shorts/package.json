@@ -1,0 +1,31 @@
+{
+  "name": "coloring-shorts",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Remotion ile konu parametreli çizim ve boyama YouTube Shorts üretici (1080x1920, 30 sn, 30 fps).",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "preview": "remotion studio src/index.ts",
+    "render": "node scripts/render.mjs",
+    "render:chick": "node scripts/render.mjs chick",
+    "render:butterfly": "node scripts/render.mjs butterfly",
+    "still": "node scripts/still.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/player": "4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.548",
+    "svg-path-properties": "^2.2.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "5.8"
+  }
+}
