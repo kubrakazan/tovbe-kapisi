@@ -7,6 +7,8 @@ import {buildPlan, toolAt, type Plan} from './lib/plan';
 import type {Topic} from './lib/types';
 import {getTopic, type TopicId} from './topics';
 import {Tool} from './components/Tool';
+import {PaletteEdges} from './components/PaletteEdges';
+import {PALETTE_CUES} from './cues';
 
 export type ColoringShortProps = {
   topicId: TopicId;
@@ -249,6 +251,8 @@ export const ColoringShort: React.FC<ColoringShortProps> = ({topicId, musicFile}
 
       {/* Metin katmanı (Shorts güvenli alanında) */}
       <TitleBlock topic={topic} f={f} F={F} />
+
+      <PaletteEdges cues={(musicFile && PALETTE_CUES[musicFile]) || []} f={f} />
 
       {musicFile ? <Audio src={staticFile(musicFile)} volume={0.5} /> : null}
     </AbsoluteFill>
