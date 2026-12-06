@@ -8,6 +8,7 @@ import type {Topic} from './lib/types';
 import {getTopic, type TopicId} from './topics';
 import {Tool} from './components/Tool';
 import {PaletteEdges} from './components/PaletteEdges';
+import {BrushLayer} from './components/BrushLayer';
 import {PALETTE_CUES} from './cues';
 
 export type ColoringShortProps = {
@@ -94,6 +95,7 @@ export const ColoringShort: React.FC<ColoringShortProps> = ({topicId, musicFile}
 
   return (
     <AbsoluteFill style={{background: '#FFFFFF'}}>
+      <BrushLayer cues={(musicFile && PALETTE_CUES[musicFile]) || []} f={f} />
       <svg width={WIDTH} height={HEIGHT} viewBox={`0 0 ${WIDTH} ${HEIGHT}`} style={{position: 'absolute', inset: 0}}>
         <defs>
           {/* Boya kalemi dokusu: kağıt üzerinde hafif tanecikli görünüm */}
@@ -124,7 +126,6 @@ export const ColoringShort: React.FC<ColoringShortProps> = ({topicId, musicFile}
         </defs>
 
         {/* Kâğıt: beyaz zemin + çok hafif doku */}
-        <rect width={WIDTH} height={HEIGHT} fill="#FFFFFF" />
 
         <g transform={`translate(${ART_X} ${ART_Y}) scale(${ART_SCALE})`}>
           {/* Gölge */}
