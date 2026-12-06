@@ -149,6 +149,8 @@ export const ColoringShort: React.FC<ColoringShortProps> = ({topicId, musicFile}
                       {spans.map((s, i) => {
                         const len = dist(s.from, s.to);
                         const p = progress(f, s.start, s.end);
+                        // Henüz başlamamış çizgiyi hiç çizme: yuvarlak uçlar lekeye dönüşmesin.
+                        if (p <= 0) return null;
                         return (
                           <line
                             key={i}
