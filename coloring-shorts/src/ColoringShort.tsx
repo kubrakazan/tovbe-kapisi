@@ -271,7 +271,7 @@ const TitleBlock: React.FC<{topic: Topic; f: number; F: number}> = ({topic, f, F
           textAlign: 'center',
           fontFamily: FONT,
           fontWeight: 900,
-          fontSize: 100,
+          fontSize: 92,
           color: '#2B2D42',
           opacity: titleOp,
           transform: `translateY(${(1 - titleOp) * -20}px)`,

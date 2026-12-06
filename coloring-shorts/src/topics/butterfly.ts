@@ -15,9 +15,9 @@ const SPOT_R = 'M 664 380 A 36 36 0 1 1 736 380 A 36 36 0 1 1 664 380 Z';
 
 export const butterfly: Topic = {
   id: 'butterfly',
-  title: 'Renkli Kelebek',
-  subtitle: 'Kanatları boyayalım!',
-  ending: 'Harika!',
+  title: 'Colorful Butterfly',
+  subtitle: "Let's color the wings!",
+  ending: 'Wonderful!',
   accent: '#8E44AD',
 
   outline: [

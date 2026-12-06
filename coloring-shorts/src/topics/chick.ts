@@ -26,9 +26,9 @@ const WING_R = 'M 682 500 C 730 520 764 580 750 650 C 742 690 710 712 670 700 C 
 
 export const chick: Topic = {
   id: 'chick',
-  title: 'Sarı Civciv',
-  subtitle: 'Hadi boyayalım!',
-  ending: 'Aferin!',
+  title: 'Yellow Chick',
+  subtitle: "Let's color it!",
+  ending: 'Great job!',
   accent: '#FF5C7A',
 
   // Kalemin çizim sırası: önce gövde, sonra detaylar.
