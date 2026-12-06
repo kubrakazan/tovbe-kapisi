@@ -15,7 +15,7 @@ const FLAP_WINDOWS: Array<[number, number]> = [
   [300, 356],
   [400, 456],
 ];
-const FLAP_PERIOD = 14;
+const FLAP_PERIOD = 22;
 
 export const flapAngle = (f: number, F: number, amp: number): number => {
   for (const [a, b] of FLAP_WINDOWS) {
@@ -44,7 +44,7 @@ export const blinkScale = (f: number, F: number): number => {
 /** Final zıplaması: her periyotta bir zıplama, iniş anında hafif ezilme. */
 export const hopState = (f: number, F: number, height: number) => {
   if (f < F) return {dy: 0, sx: 1, sy: 1, lift: 0};
-  const period = 20;
+  const period = 28;
   const u = ((f - F) % period) / period;
   const parab = 4 * u * (1 - u); // 0 yerde, 1 zirvede
   return {

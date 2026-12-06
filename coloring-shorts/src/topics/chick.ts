@@ -51,7 +51,7 @@ export const chick: Topic = {
     {
       id: 'body', role: 'body', d: SILHOUETTE,
       color: '#FFC93C', crayon: '#FFD23F', wash: ['#FFE98A', '#FFB81C'],
-      spacing: 40, speed: 1300,
+      spacing: 46, speed: 1000,
     },
     {id: 'cheekL', role: 'cheekL', d: CHEEK_L, color: '#FF9EB5', crayon: '#FF8FAB', wash: '#FFA8BF', spacing: 22},
     {id: 'cheekR', role: 'cheekR', d: CHEEK_R, color: '#FF9EB5', crayon: '#FF8FAB', wash: '#FFA8BF', spacing: 22},
@@ -101,6 +101,6 @@ export const chick: Topic = {
 
   pencilRest: {x: 1180, y: 260},
   crayonRest: {x: 1180, y: 1500},
-  pencilSpeed: 900,
-  crayonSpeed: 1000,
+  pencilSpeed: 650,
+  crayonSpeed: 800,
 };

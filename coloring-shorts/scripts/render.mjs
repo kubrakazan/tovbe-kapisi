@@ -15,7 +15,8 @@ const topic = args.find((a) => !a.startsWith('--')) ?? 'chick';
 const musicArg = args.find((a) => a.startsWith('--music='));
 const stillArg = args.find((a) => a.startsWith('--still='));
 
-const props = {topicId: topic, musicFile: musicArg ? musicArg.slice('--music='.length) : null};
+const defaultMusic = existsSync(join(dirname(fileURLToPath(import.meta.url)), '..', 'public', 'music', 'fon.mp3')) ? 'music/fon.mp3' : null;
+const props = {topicId: topic, musicFile: musicArg ? musicArg.slice('--music='.length) : defaultMusic};
 const outDir = join(root, 'out');
 mkdirSync(outDir, {recursive: true});
 

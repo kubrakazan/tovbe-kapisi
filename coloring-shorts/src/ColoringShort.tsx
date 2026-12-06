@@ -15,7 +15,7 @@ export type ColoringShortProps = {
 };
 
 const INK = '#2B2630';
-const LINE_W = 9;
+const LINE_W = 11;
 const SCRIBBLE_W = 60;
 const FONT = '"Trebuchet MS", "Comic Sans MS", "Segoe UI", Arial, sans-serif';
 
@@ -123,7 +123,6 @@ export const ColoringShort: React.FC<ColoringShortProps> = ({topicId, musicFile}
 
         {/* Kâğıt: beyaz zemin + çok hafif doku */}
         <rect width={WIDTH} height={HEIGHT} fill="#FFFFFF" />
-        <rect width={WIDTH} height={HEIGHT} filter="url(#paper)" opacity={0.035} />
 
         <g transform={`translate(${ART_X} ${ART_Y}) scale(${ART_SCALE})`}>
           {/* Gölge */}
@@ -213,7 +212,7 @@ export const ColoringShort: React.FC<ColoringShortProps> = ({topicId, musicFile}
             return (
               <g
                 key={`spark-${i}`}
-                transform={`translate(${s.x} ${s.y}) rotate(${(f - start) * 3}) scale(${scale})`}
+                transform={`translate(${s.x} ${s.y}) rotate(${(f - start) * 1.2}) scale(${scale})`}
               >
                 <path
                   d="M 0 -34 Q 0 0 34 0 Q 0 0 0 34 Q 0 0 -34 0 Q 0 0 0 -34 Z"

@@ -35,7 +35,7 @@ export const butterfly: Topic = {
     {id: 'upperR', role: 'upperR', d: UPPER_R, color: '#FF6FA3', crayon: '#FF5C93', wash: ['#FFB3CF', '#FF4F8B'], spacing: 30},
     {id: 'lowerL', role: 'lowerL', d: LOWER_L, color: '#FFB347', crayon: '#FFA62B', wash: ['#FFE0A3', '#FF9A1F'], spacing: 30},
     {id: 'lowerR', role: 'lowerR', d: LOWER_R, color: '#FFB347', crayon: '#FFA62B', wash: ['#FFE0A3', '#FF9A1F'], spacing: 30},
-    {id: 'body', role: 'body', d: BODY, color: '#8B5A2B', crayon: '#7A4A22', wash: '#8B5A2B', spacing: 20, speed: 1300},
+    {id: 'body', role: 'body', d: BODY, color: '#8B5A2B', crayon: '#7A4A22', wash: '#8B5A2B', spacing: 24, speed: 800},
   ],
 
   fills: [
@@ -63,6 +63,6 @@ export const butterfly: Topic = {
 
   pencilRest: {x: 1180, y: 260},
   crayonRest: {x: 1180, y: 1500},
-  pencilSpeed: 900,
-  crayonSpeed: 1000,
+  pencilSpeed: 650,
+  crayonSpeed: 800,
 };

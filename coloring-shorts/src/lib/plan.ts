@@ -79,7 +79,7 @@ export function buildPlan(topic: Topic): Plan {
 
   // 2) Boya kalemleri: bölgeleri serpantin taramayla boyar, sonra yumuşak yayılma.
   const cSpeed = topic.crayonSpeed ?? 1000;
-  t = pencilGone - 10; // boya kalemi, kalem çekilmeden hazır olsun
+  t = pencilGone + 12; // boyama, tüm dış hatlar bittikten sonra başlar
   const colorStart = t;
   let cpos = topic.crayonRest;
   for (const r of topic.regions) {

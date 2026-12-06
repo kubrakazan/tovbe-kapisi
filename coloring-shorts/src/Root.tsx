@@ -23,7 +23,7 @@ export const RemotionRoot: React.FC = () => {
       width={WIDTH}
       height={HEIGHT}
       schema={schema}
-      defaultProps={{topicId: 'chick' as const, musicFile: null}}
+      defaultProps={{topicId: 'chick' as const, musicFile: 'music/fon.mp3'}}
     />
   );
 };
