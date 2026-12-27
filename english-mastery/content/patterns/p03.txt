@@ -1,0 +1,405 @@
+@11
+P I am going to + fiil|...-eceğim (planlı)|Kararlaştırılmış plan|I am going to + yalın fiil|S V X|Gelecek
+I/am going to/visit Canada.=Kanada'ya gideceğim.
+I/am going to/pack tonight.=Bu akşam bavul hazırlayacağım.
+We/are going to/book a hotel.=Otel ayırtacağız.
+She/is going to/travel by train.=Trenle seyahat edecek.
+They/are going to/see the museum.=Müzeyi görecekler.
+N I am not going to take a heavy suitcase.=Ağır valiz almayacağım.
+Q Are you going to fly?=Uçakla mı gideceksin?
+P I'm here for + amaç/süre|... için buradayım|Gümrükte ziyaret amacı|I'm here for + isim|S V X|Seyahat
+I'm/here for/a conference.=Bir konferans için buradayım.
+I'm/here for/five days.=Beş günlüğüne buradayım.
+I'm/here for/holiday.=Tatil için buradayım.
+We're/here for/a school project.=Okul projesi için buradayız.
+She's/here for/business.=İş için burada.
+N I'm not here for work.=İş için burada değilim.
+Q Are you here for the conference?=Konferans için mi buradasınız?
+P Where can I find + isim?|...-i nerede bulabilirim?|Havalimanında yer sorma|Where can I find + isim|C V X|Seyahat
+Where can I/find/my gate?=Kapımı nerede bulabilirim?
+Where can I/collect/my luggage?=Bagajımı nereden alabilirim?
+Where can I/find/a taxi?=Taksi nerede bulabilirim?
+Where can I/change/money?=Paramı nerede bozdurabilirim?
+Where can I/get/a SIM card?=SIM kartı nereden alabilirim?
+N I can't find my boarding pass.=Biniş kartımı bulamıyorum.
+Q Where can I check in?=Nerede check-in yapabilirim?
+P I've lost + isim|...-imi kaybettim|Kayıp bildirme|I've lost + my + isim|S V X|Sorun
+I've/lost/my passport.=Pasaportumu kaybettim.
+I've/lost/my ticket.=Biletimi kaybettim.
+I've/lost/my way.=Yolumu kaybettim.
+We've/lost/one suitcase.=Bir valizimizi kaybettik.
+She's/lost/her phone.=Telefonunu kaybetmiş.
+N I haven't lost anything.=Bir şey kaybetmedim.
+Q Have you lost something?=Bir şey mi kaybettiniz?
+P Have you ever + V3?|Hiç ... mu?|Deneyim sorma|Have you ever + V3|C V X|Present Perfect
+Have you ever/been/abroad?=Hiç yurt dışında bulundun mu?
+Have you ever/flown/at night?=Hiç gece uçtun mu?
+Have you ever/seen/snow?=Hiç kar gördün mü?
+Have you ever/visited/Toronto?=Hiç Toronto'ya gittin mi?
+Have you ever/missed/a flight?=Hiç uçak kaçırdın mı?
+N I have never been to Canada.=Kanada'ya hiç gitmedim.
+Q Has she ever travelled alone?=O hiç yalnız seyahat etti mi?
+P I've never + V3 + before|Daha önce hiç ...-medim|İlk deneyim|I've never + V3 + before|S V X|Present Perfect
+I've/never flown/to America before.=Daha önce Amerika'ya hiç uçmadım.
+I've/never applied/for a visa before.=Daha önce hiç vize başvurusu yapmadım.
+I've/never tried/this food before.=Bu yemeği daha önce hiç denemedim.
+We've/never stayed/in this city before.=Bu şehirde hiç kalmadık.
+She's/never presented/abroad before.=Daha önce yurt dışında hiç sunum yapmadı.
+N I've never liked long flights.=Uzun uçuşları hiç sevmedim.
+Q Haven't you been here before?=Daha önce buraya gelmedin mi?
+P If it + fiil, we'll + fiil|Eğer ... olursa ...-ız|Gerçek koşul|If + geniş zaman, will + fiil|C S V|Koşul
+If it rains,/we'll/stay inside.=Yağmur yağarsa içeride kalırız.
+If it snows,/we'll/take a taxi.=Kar yağarsa taksiye bineriz.
+If the flight is late,/I'll/call you.=Uçak gecikirse seni ararım.
+If I have time,/I'll/visit the lake.=Vaktim olursa gölü gezerim.
+If they ask,/I'll/show my letter.=Sorarlarsa mektubumu gösteririm.
+N If you don't book early, you won't find a room.=Erken ayırtmazsan oda bulamazsın.
+Q What will you do if it rains?=Yağmur yağarsa ne yapacaksın?
+P It's + sıfat + today, isn't it?|Bugün hava ..., değil mi?|Havadan sohbet açma|It's + sıfat, isn't it?|S X C|Sohbet
+It's/cold today,/isn't it?=Bugün hava soğuk, değil mi?
+It's/a lovely day,/isn't it?=Güzel bir gün, değil mi?
+It's/very windy,/isn't it?=Çok rüzgârlı, değil mi?
+It's/quite warm,/isn't it?=Oldukça sıcak, değil mi?
+It's/a long queue,/isn't it?=Uzun bir kuyruk, değil mi?
+N It's not very sunny today.=Bugün pek güneşli değil.
+Q Is it always like this?=Hep böyle mi olur?
+P I'd love to + fiil|...-meyi çok isterim|Güçlü istek|I'd love to + yalın fiil|S V X|İstek ve plan
+I'd/love to/see Niagara Falls.=Niagara Şelalesi'ni görmeyi çok isterim.
+I'd/love to/visit a Canadian school.=Bir Kanada okulunu gezmeyi çok isterim.
+I'd/love to/try the local food.=Yerel yemekleri denemeyi çok isterim.
+We'd/love to/come again.=Yine gelmeyi çok isteriz.
+She'd/love to/travel more.=Daha çok gezmeyi çok ister.
+N I wouldn't love to drive in a big city.=Büyük şehirde araba sürmek istemezdim.
+Q Would you love to live abroad?=Yurt dışında yaşamak ister miydin?
+P Could you tell me + soru cümlesi?|... söyleyebilir misiniz?|Kibar dolaylı soru|Could you tell me + where/when + özne + fiil|C V X|Soru
+Could you tell me/where/the gate is?=Kapının nerede olduğunu söyler misiniz?
+Could you tell me/when/the bus leaves?=Otobüsün kaçta kalktığını söyler misiniz?
+Could you tell me/how much/it costs?=Fiyatını söyler misiniz?
+Could you tell me/which/platform I need?=Hangi perona gideceğimi söyler misiniz?
+Could you tell me/if/this seat is free?=Bu koltuk boş mu, söyler misiniz?
+N I couldn't tell you the exact time.=Tam saati söyleyemem.
+Q Could you tell me what this means?=Bunun ne demek olduğunu söyler misiniz?
+@12
+P I have a reservation under + ad|... adına rezervasyonum var|Otel girişi|I have a reservation + under/for|S V X|Otel
+I/have a reservation/under Yilmaz.=Yılmaz adına rezervasyonum var.
+I/have a reservation/for three nights.=Üç gecelik rezervasyonum var.
+We/have a reservation/for a double room.=Çift kişilik oda rezervasyonumuz var.
+She/has a reservation/for tonight.=Bu gece için rezervasyonu var.
+I/have a booking/through your website.=Sitenizden yaptığım bir rezervasyon var.
+N I don't have a reservation.=Rezervasyonum yok.
+Q Do you have a reservation?=Rezervasyonunuz var mı?
+P Is + isim + included?|... dahil mi?|Ücret kapsamı|Is + hizmet + included|C S V|Otel
+Is/breakfast/included?=Kahvaltı dahil mi?
+Is/the internet/included?=İnternet dahil mi?
+Is/parking/included?=Otopark dahil mi?
+Is/the tax/included?=Vergi dahil mi?
+Are/drinks/included?=İçecekler dahil mi?
+N Dinner isn't included.=Akşam yemeği dahil değil.
+Q What is included in the price?=Fiyata neler dahil?
+P The + isim + isn't working|... çalışmıyor|Arıza bildirme|The + cihaz + isn't working|S V X|Sorun
+The shower/isn't working/properly.=Duş düzgün çalışmıyor.
+The air conditioner/isn't working/at all.=Klima hiç çalışmıyor.
+The lift/isn't working/today.=Asansör bugün çalışmıyor.
+The wifi/isn't working/in my room.=Odamda wifi çalışmıyor.
+The key card/isn't working/again.=Kart anahtar yine çalışmıyor.
+N Nothing is broken.=Bozuk bir şey yok.
+Q Is the heating working now?=Kalorifer şimdi çalışıyor mu?
+P Could you send + nesne + to my room?|Odama ... gönderir misiniz?|Oda servisi|Could you send + nesne + to|C X T|Otel
+Could you send/a towel/to my room?=Odama havlu gönderir misiniz?
+Could you send/an extra pillow/to room 204?=204'e fazladan yastık gönderir misiniz?
+Could you send/some water/upstairs?=Yukarıya su gönderir misiniz?
+Could you send/the bill/to my email?=Faturayı e-postama gönderir misiniz?
+Could you send/someone/to fix the lamp?=Lambayı tamir için birini gönderir misiniz?
+N Please don't send anything now.=Lütfen şimdi bir şey göndermeyin.
+Q Could you wake me at seven?=Beni yedide uyandırır mısınız?
+P What time is + isim?|... saat kaçta?|Saat öğrenme|What time is + isim|C V S|Soru
+What time/is/breakfast?=Kahvaltı kaçta?
+What time/is/check-out?=Odadan çıkış kaçta?
+What time/is/the reception dinner?=Resepsiyon yemeği kaçta?
+What time/is/the last shuttle?=Son servis kaçta?
+What time/is/your flight?=Uçuşun kaçta?
+N I'm not sure what time it is.=Saatin kaç olduğundan emin değilim.
+Q What time does the restaurant close?=Restoran kaçta kapanıyor?
+P I'll have + yemek|... alayım|Restoranda sipariş|I'll have + yemek|S V X|Restoran
+I'll/have/the lentil soup.=Mercimek çorbası alayım.
+I'll/have/a green salad.=Yeşil salata alayım.
+I'll/have/the grilled fish.=Izgara balık alayım.
+We'll/have/two coffees.=İki kahve alalım.
+I'll/have/the same, please.=Aynısından lütfen.
+N I won't have a starter.=Başlangıç almayacağım.
+Q What will you have?=Ne alırsınız?
+P I'm allergic to + isim|...-e alerjim var|Alerji bildirme|I'm allergic to + isim|S V X|Sağlık
+I'm/allergic to/nuts.=Fındığa alerjim var.
+I'm/allergic to/eggs.=Yumurtaya alerjim var.
+I'm/allergic to/cats.=Kedilere alerjim var.
+She's/allergic to/milk.=Süte alerjisi var.
+He's/allergic to/some medicines.=Bazı ilaçlara alerjisi var.
+N I'm not allergic to anything.=Hiçbir şeye alerjim yok.
+Q Are you allergic to fish?=Balığa alerjin var mı?
+P Excuse me, there's + sorun|Affedersiniz, ... var|Kibar şikâyet|Excuse me, there's + sorun|C X T|Restoran
+Excuse me, there's/a mistake/on the bill.=Affedersiniz, hesapta hata var.
+Excuse me, there's/a hair/in my soup.=Affedersiniz, çorbamda saç var.
+Excuse me, there's/no hot water/in the room.=Affedersiniz, odada sıcak su yok.
+Excuse me, there's/a lot of noise/next door.=Affedersiniz, yan taraf çok gürültülü.
+Excuse me, there's/something wrong/with my order.=Affedersiniz, siparişimde yanlışlık var.
+N Sorry, there's nothing we can do.=Üzgünüz, yapabileceğimiz bir şey yok.
+Q Is there a problem?=Bir sorun mu var?
+P Would you mind + fiil-ing?|...-sanız sakıncası olur mu?|Çok kibar rica|Would you mind + fiil-ing|C V X|Rica
+Would you mind/changing/our table?=Masamızı değiştirebilir misiniz?
+Would you mind/waiting/a few minutes?=Birkaç dakika bekler misiniz?
+Would you mind/turning down/the music?=Müziği kısar mısınız?
+Would you mind/checking/our booking?=Rezervasyonumuza bakar mısınız?
+Would you mind/closing/the window?=Pencereyi kapatır mısınız?
+N I don't mind waiting.=Beklemek sorun değil.
+Q Would you mind if I sat here?=Buraya otursam sakıncası var mı?
+P We'd like to + fiil|...-mek istiyoruz|Grup adına istek|We'd like to + yalın fiil|S V X|İstek ve plan
+We'd/like to/book a table.=Masa ayırtmak istiyoruz.
+We'd/like to/check out.=Çıkış yapmak istiyoruz.
+We'd/like to/pay separately.=Ayrı ödemek istiyoruz.
+We'd/like to/stay one more night.=Bir gece daha kalmak istiyoruz.
+We'd/like to/order now.=Şimdi sipariş vermek istiyoruz.
+N We'd like not to sit by the door.=Kapı kenarında oturmak istemiyoruz.
+Q Would you like to order now?=Şimdi sipariş vermek ister misiniz?
+@13
+P Is there a + yer + near here?|Buraya yakın ... var mı?|Yer arama|Is there a + yer + near|C X T|Yön
+Is there a/pharmacy/near here?=Buraya yakın eczane var mı?
+Is there a/bank/around here?=Buralarda banka var mı?
+Is there a/bakery/on this street?=Bu sokakta fırın var mı?
+Is there a/post office/nearby?=Yakında postane var mı?
+Is there a/police station/in this area?=Bu bölgede karakol var mı?
+N There isn't a cinema in our village.=Köyümüzde sinema yok.
+Q Is there anywhere to eat nearby?=Yakında yemek yenecek yer var mı?
+P It's + yer edatı + isim|...-in ...-sinde|Konum tarifi|It's + next to / opposite / between + isim|S V X|Yön
+It's/next to/the library.=Kütüphanenin yanında.
+It's/opposite/the park.=Parkın karşısında.
+It's/between/the bank and the café.=Banka ile kafenin arasında.
+It's/behind/the school.=Okulun arkasında.
+It's/in front of/the station.=Garın önünde.
+N It's not on this side of the road.=Yolun bu tarafında değil.
+Q Is it opposite the hotel?=Otelin karşısında mı?
+P I'm trying to find + isim|...-i bulmaya çalışıyorum|Yardım isteme|I'm trying to find + isim|S V X|Yön
+I'm/trying to find/this address.=Bu adresi bulmaya çalışıyorum.
+I'm/trying to find/the main entrance.=Ana girişi arıyorum.
+I'm/trying to find/a quiet café.=Sakin bir kafe arıyorum.
+We're/trying to find/the metro station.=Metro istasyonunu arıyoruz.
+She's/trying to find/her hotel.=Otelini bulmaya çalışıyor.
+N I'm not trying to find anything.=Bir şey aramıyorum.
+Q Are you trying to find something?=Bir yer mi arıyorsunuz?
+P You can't miss it|Gözden kaçmaz|Tarif sonunda güven verme|You can't + fiil + it|S V X|Yön
+You can't/miss/it.=Gözden kaçmaz.
+You can't/miss/the big clock.=Büyük saati kaçıramazsınız.
+You'll/see/it on your left.=Solunuzda göreceksiniz.
+You'll/find/it at the end of the road.=Yolun sonunda bulacaksınız.
+You/can walk/there in ten minutes.=On dakikada yürüyebilirsiniz.
+N You can't drive into the square.=Meydana arabayla giremezsiniz.
+Q Can we walk there?=Oraya yürüyebilir miyiz?
+P Go along + yol + until + nokta|...-e kadar ... boyunca gidin|Ayrıntılı tarif|Go along + yol + until you see|V X T|Yön
+Go/along this road/until you see the bridge.=Köprüyü görene kadar bu yoldan gidin.
+Walk/along the river/until you reach the museum.=Müzeye varana kadar nehir boyunca yürüyün.
+Go/straight on/until the second light.=İkinci ışığa kadar düz gidin.
+Continue/down this street/until the square.=Meydana kadar bu sokaktan devam edin.
+Follow/the signs/until you find the gate.=Kapıyı bulana kadar tabelaları izleyin.
+N Don't go past the hospital.=Hastaneyi geçmeyin.
+Q Should I go along the river?=Nehir boyunca mı gitmeliyim?
+P The + isim + is the + sıfat-est + in + yer|...-deki en ... ...|Üstünlük|the + -est / most + isim + in|S V X|Karşılaştırma
+This museum/is/the oldest in the city.=Bu müze şehirdeki en eskisi.
+That tower/is/the tallest building here.=Şu kule buradaki en yüksek bina.
+Our market/is/the busiest in the area.=Pazarımız bölgenin en kalabalığı.
+This café/is/the most popular near the school.=Bu kafe okul yakınındaki en popüleri.
+Spring/is/the best time to visit.=İlkbahar ziyaret için en iyi zaman.
+N It is not the cheapest hotel in town.=Şehrin en ucuz oteli değil.
+Q What is the most famous place here?=Buradaki en ünlü yer neresi?
+P There used to be + isim|Eskiden ... vardı|Geçmişteki durum|There used to be + isim|C X T|Geçmiş
+There used to be/a cinema/on this corner.=Eskiden bu köşede sinema vardı.
+There used to be/many trees/here.=Eskiden burada çok ağaç vardı.
+There used to be/a small shop/opposite the school.=Eskiden okulun karşısında küçük bir dükkân vardı.
+There used to be/a bridge/over this river.=Eskiden nehrin üstünde köprü vardı.
+There used to be/open fields/around the village.=Eskiden köyün çevresi tarlaydı.
+N There didn't use to be so much traffic.=Eskiden bu kadar trafik yoktu.
+Q Did there use to be a market here?=Eskiden burada pazar mı vardı?
+P Which way is + yer?|... ne tarafta?|Yön sorma|Which way is + yer|C V S|Yön
+Which way/is/the city centre?=Şehir merkezi ne tarafta?
+Which way/is/the exit?=Çıkış ne tarafta?
+Which way/is/the beach?=Plaj ne tarafta?
+Which way/is/the conference hall?=Konferans salonu ne tarafta?
+Which way/is/north?=Kuzey ne tarafta?
+N I don't know which way to go.=Hangi yöne gideceğimi bilmiyorum.
+Q Which way did they go?=Ne tarafa gittiler?
+P I live near/far from + yer, so ...|...-e yakın oturduğum için ...|Konumdan sonuç|I live near + yer, so + cümle|S V X|Bağlama
+I/live near the school,/so I walk.=Okula yakın oturuyorum, yürüyorum.
+I/live far from work,/so I leave early.=İşe uzak oturuyorum, erken çıkıyorum.
+We/live by the park,/so we run there.=Parkın yanındayız, orada koşarız.
+She/lives in the centre,/so it is noisy.=Merkezde oturuyor, gürültülü.
+They/live in a village,/so they drive.=Köyde oturuyorlar, araba kullanıyorlar.
+N I don't live near a station, so I take the bus.=İstasyona yakın değilim, otobüse biniyorum.
+Q Do you live near a park?=Parka yakın mı oturuyorsun?
+P I've been to + yer|...-e gittim (bulundum)|Ziyaret deneyimi|I've been to + yer|S V X|Present Perfect
+I've/been to/Izmir twice.=İzmir'e iki kez gittim.
+I've/been to/that bakery.=O fırına gittim.
+We've/been to/the new library.=Yeni kütüphaneye gittik.
+She's/been to/many countries.=Birçok ülkede bulundu.
+He's/been to/the theatre this month.=Bu ay tiyatroya gitti.
+N I haven't been to the new mall.=Yeni AVM'ye gitmedim.
+Q Have you been to the old town?=Eski şehre gittin mi?
+@14
+P I was + sıfat/yer|... -dim|Geçmişte durum|I was / We were + tamamlayıcı|S V X|Geçmiş zaman
+I/was/very happy that day.=O gün çok mutluydum.
+I/was/at home last night.=Dün gece evdeydim.
+We/were/young and curious.=Genç ve meraklıydık.
+She/was/my first teacher.=İlk öğretmenimdi.
+They/were/in the same class.=Aynı sınıftaydılar.
+N I wasn't a quiet child.=Sessiz bir çocuk değildim.
+Q Were you nervous?=Gergin miydin?
+P I + V2 + yesterday / last week|... -dim|Tamamlanmış geçmiş eylem|Özne + V2 + zaman|S V T|Geçmiş zaman
+I/visited my aunt/last weekend.=Geçen hafta sonu teyzemi ziyaret ettim.
+I/watched a film/yesterday.=Dün film izledim.
+We/had a picnic/last Sunday.=Geçen pazar piknik yaptık.
+She/sent the email/this morning.=E-postayı bu sabah gönderdi.
+He/won a prize/last year.=Geçen yıl ödül kazandı.
+N I didn't go out yesterday.=Dün dışarı çıkmadım.
+Q What did you do last night?=Dün gece ne yaptın?
+P I used to + fiil|Eskiden ...-rdim|Artık yapılmayan alışkanlık|I used to + yalın fiil|S V X|Geçmiş
+I/used to/play in the street.=Eskiden sokakta oynardım.
+I/used to/be very shy.=Eskiden çok utangaçtım.
+We/used to/live in a village.=Eskiden köyde yaşardık.
+She/used to/hate maths.=Eskiden matematikten nefret ederdi.
+He/used to/walk to school.=Eskiden okula yürürdü.
+N I didn't use to like olives.=Eskiden zeytin sevmezdim.
+Q Did you use to have a pet?=Eskiden evcil hayvanın var mıydı?
+P When I was + yaş/sıfat, I ...|... iken ...|Geçmişte zaman cümlesi|When I was + X, I + V2|C S V|Geçmiş
+When I was a child,/I/loved cartoons.=Çocukken çizgi filmlere bayılırdım.
+When I was ten,/we/moved to a new city.=On yaşımdayken yeni şehre taşındık.
+When I was a student,/I/worked in a café.=Öğrenciyken kafede çalıştım.
+When I was young,/I/wanted to be a doctor.=Küçükken doktor olmak isterdim.
+When I was there,/I/took many photos.=Oradayken çok fotoğraf çektim.
+N When I was little, I didn't like school.=Küçükken okulu sevmezdim.
+Q What did you like when you were a child?=Çocukken neyi severdin?
+P While I was + fiil-ing, ...|... -ken ...|Süren eylem ve kesinti|While + was/were V-ing, + V2|C S V|Geçmiş
+While I was walking,/I/saw an old friend.=Yürürken eski bir arkadaşı gördüm.
+While I was cooking,/the phone/rang.=Yemek yaparken telefon çaldı.
+While we were waiting,/it/started to rain.=Beklerken yağmur başladı.
+While she was reading,/she/fell asleep.=Okurken uyuyakaldı.
+While they were playing,/the lights/went out.=Oynarken ışıklar söndü.
+N While I was studying, I didn't check my phone.=Çalışırken telefona bakmadım.
+Q What were you doing when I called?=Aradığımda ne yapıyordun?
+P The first time I + V2, ...|İlk kez ...-diğimde ...|İlk deneyimi anlatma|The first time I + V2, I + V2|C S V|Anlatı
+The first time I flew,/I/was scared.=İlk uçtuğumda korktum.
+The first time I taught,/I/forgot my notes.=İlk ders verdiğimde notlarımı unuttum.
+The first time I spoke English,/my voice/shook.=İlk İngilizce konuştuğumda sesim titredi.
+The first time we met,/she/was very kind.=İlk tanıştığımızda çok nazikti.
+The first time I saw the sea,/I/couldn't speak.=Denizi ilk gördüğümde nutkum tutuldu.
+N The first time I tried it, I didn't like it.=İlk denediğimde sevmedim.
+Q How did you feel the first time?=İlk seferde nasıl hissettin?
+P In the end, ...|Sonunda ...|Hikâyeyi bitirme|In the end, + özne + V2|C S V|Anlatı
+In the end,/we/found the hotel.=Sonunda oteli bulduk.
+In the end,/I/passed the exam.=Sonunda sınavı geçtim.
+In the end,/everyone/was happy.=Sonunda herkes mutluydu.
+In the end,/she/changed her mind.=Sonunda fikrini değiştirdi.
+In the end,/it/was a great day.=Sonunda harika bir gün oldu.
+N In the end, we didn't go.=Sonunda gitmedik.
+Q What happened in the end?=Sonunda ne oldu?
+P I remember + fiil-ing|...-diğimi hatırlıyorum|Anı anlatma|I remember + fiil-ing|S V X|Anı
+I/remember/playing by the river.=Nehir kenarında oynadığımı hatırlıyorum.
+I/remember/meeting her in 2015.=Onunla 2015'te tanıştığımı hatırlıyorum.
+I/remember/my first day at school.=Okuldaki ilk günümü hatırlıyorum.
+We/remember/singing together.=Birlikte şarkı söylediğimizi hatırlıyoruz.
+He/remembers/visiting the village.=Köyü ziyaret ettiğini hatırlıyor.
+N I don't remember saying that.=Bunu söylediğimi hatırlamıyorum.
+Q Do you remember your first teacher?=İlk öğretmenini hatırlıyor musun?
+P It was the + sıfat-est + isim + I have ever + V3|Şimdiye kadar ...-diğim en ... ...|Unutulmaz deneyim|It was the -est + isim + I have ever + V3|S V X|Anlatı
+It was/the best trip/I have ever had.=Yaptığım en iyi geziydi.
+It was/the longest day/I have ever had.=Yaşadığım en uzun gündü.
+It is/the most beautiful place/I have ever seen.=Gördüğüm en güzel yer.
+She is/the kindest person/I have ever met.=Tanıdığım en nazik insan.
+It was/the hardest exam/I have ever taken.=Girdiğim en zor sınavdı.
+N It wasn't the worst day I have ever had.=Yaşadığım en kötü gün değildi.
+Q What is the best book you have ever read?=Okuduğun en iyi kitap ne?
+P Did you + fiil + ...?|... -din mi?|Geçmişi sorma|Did you + yalın fiil|C V X|Soru
+Did you/enjoy/your weekend?=Hafta sonun güzel geçti mi?
+Did you/sleep/well?=İyi uyudun mu?
+Did you/see/the festival?=Festivali gördün mü?
+Did you/call/your mother?=Anneni aradın mı?
+Did you/understand/the story?=Hikâyeyi anladın mı?
+N I didn't have time.=Vaktim olmadı.
+Q Why did you leave early?=Neden erken çıktın?
+@15
+P I'm planning to + fiil|...-meyi planlıyorum|Plan bildirme|I'm planning to + yalın fiil|S V X|Gelecek
+I'm/planning to/improve my English.=İngilizcemi geliştirmeyi planlıyorum.
+I'm/planning to/apply for a grant.=Burs başvurusu planlıyorum.
+We're/planning to/start a project.=Proje başlatmayı planlıyoruz.
+She's/planning to/study abroad.=Yurt dışında okumayı planlıyor.
+They're/planning to/organise a workshop.=Atölye düzenlemeyi planlıyorlar.
+N I'm not planning to drive.=Araba kullanmayı düşünmüyorum.
+Q What are you planning to do next year?=Gelecek yıl ne yapmayı planlıyorsun?
+P I will + fiil|...-eceğim (karar/söz)|Anlık karar ve söz|I will + yalın fiil|S V X|Gelecek
+I/will/call you tonight.=Bu akşam seni arayacağım.
+I/will/help you prepare.=Hazırlanmana yardım edeceğim.
+We/will/send the file.=Dosyayı göndereceğiz.
+It/will/take some time.=Biraz zaman alacak.
+She/will/join us later.=Bize sonra katılacak.
+N I won't forget.=Unutmayacağım.
+Q Will you be there?=Orada olacak mısın?
+P I hope to + fiil|...-meyi umuyorum|Umut ifade etme|I hope to + yalın fiil|S V X|Gelecek
+I/hope to/see you again.=Seni tekrar görmeyi umuyorum.
+I/hope to/publish my study.=Çalışmamı yayımlamayı umuyorum.
+I/hope to/speak more confidently.=Daha güvenle konuşmayı umuyorum.
+We/hope to/learn from each other.=Birbirimizden öğrenmeyi umuyoruz.
+She/hopes to/become a researcher.=Araştırmacı olmayı umuyor.
+N I hope not to be late.=Geç kalmamayı umuyorum.
+Q What do you hope to learn?=Ne öğrenmeyi umuyorsun?
+P By + zaman, I will have + V3|... olmadan ... -miş olacağım|Gelecekte tamamlanmış iş|By + zaman, I will have + V3|T S V|Gelecek
+By April,/I/will have finished my poster.=Nisana kadar posterimi bitirmiş olacağım.
+By next month,/I/will have learned many words.=Gelecek aya kadar çok kelime öğrenmiş olacağım.
+By Friday,/we/will have sent the form.=Cumaya kadar formu göndermiş olacağız.
+By summer,/she/will have graduated.=Yaza kadar mezun olmuş olacak.
+By tonight,/I/will have packed.=Bu akşama kadar bavulu hazırlamış olacağım.
+N By Monday, I won't have finished everything.=Pazartesiye kadar her şeyi bitirmiş olmayacağım.
+Q Will you have finished by then?=O zamana kadar bitirmiş olacak mısın?
+P This time next + zaman, I'll be + fiil-ing|Gelecek ... bu vakit ... -iyor olacağım|Gelecekte süren eylem|This time next X, I'll be + V-ing|T S V|Gelecek
+This time next week,/I'll be/flying to Canada.=Haftaya bu vakit Kanada'ya uçuyor olacağım.
+This time tomorrow,/I'll be/teaching.=Yarın bu vakit derste olacağım.
+This time next month,/we'll be/presenting.=Gelecek ay bu vakit sunum yapıyor olacağız.
+This time next year,/she'll be/studying abroad.=Seneye bu vakit yurt dışında okuyor olacak.
+This time on Sunday,/I'll be/resting.=Pazar bu vakit dinleniyor olacağım.
+N I won't be working this time next week.=Haftaya bu vakit çalışmıyor olacağım.
+Q What will you be doing this time tomorrow?=Yarın bu vakit ne yapıyor olacaksın?
+P I'm thinking of + fiil-ing|...-meyi düşünüyorum|Henüz kesinleşmemiş fikir|I'm thinking of + fiil-ing|S V X|Gelecek
+I'm/thinking of/taking a course.=Kurs almayı düşünüyorum.
+I'm/thinking of/writing an article.=Makale yazmayı düşünüyorum.
+We're/thinking of/moving.=Taşınmayı düşünüyoruz.
+She's/thinking of/changing jobs.=İş değiştirmeyi düşünüyor.
+He's/thinking of/joining a club.=Kulübe katılmayı düşünüyor.
+N I'm not thinking of giving up.=Vazgeçmeyi düşünmüyorum.
+Q Are you thinking of going?=Gitmeyi düşünüyor musun?
+P When I + geniş zaman, I will ...|...-ince ...-eceğim|Gelecek zaman cümlesi|When + geniş zaman, will + fiil|C S V|Gelecek
+When I get there,/I'll/send a message.=Varınca mesaj atarım.
+When I finish work,/I'll/study.=İşim bitince çalışacağım.
+When I'm in Toronto,/I'll/visit the university.=Toronto'dayken üniversiteyi gezeceğim.
+When she arrives,/we'll/start.=O gelince başlarız.
+As soon as I know,/I'll/tell you.=Öğrenir öğrenmez söylerim.
+N I won't relax until I finish.=Bitirene kadar rahatlamayacağım.
+Q What will you do when you retire?=Emekli olunca ne yapacaksın?
+P I look forward to + fiil-ing|...-meyi dört gözle bekliyorum|Resmî/sıcak beklenti|I look forward to + fiil-ing|S V X|E-posta
+I/look forward to/hearing from you.=Sizden haber bekliyorum.
+I/look forward to/meeting you in April.=Nisanda tanışmayı bekliyorum.
+We/look forward to/working with you.=Sizinle çalışmayı bekliyoruz.
+I'm/looking forward to/the conference.=Konferansı iple çekiyorum.
+She/looks forward to/seeing the results.=Sonuçları görmeyi bekliyor.
+N I'm not looking forward to the long flight.=Uzun uçuşu iple çekmiyorum.
+Q Are you looking forward to it?=Heyecanla bekliyor musun?
+P My goal is to + fiil|Hedefim ...-mek|Hedef söyleme|My goal is to + yalın fiil|S V X|Hedef
+My goal/is to/understand podcasts.=Hedefim podcastleri anlamak.
+My goal/is to/speak without translating.=Hedefim çevirmeden konuşmak.
+Our goal/is to/support teachers.=Hedefimiz öğretmenleri desteklemek.
+Her goal/is to/finish her thesis.=Hedefi tezini bitirmek.
+The aim/is to/learn a little every day.=Amaç her gün biraz öğrenmek.
+N My goal is not to be perfect.=Hedefim mükemmel olmak değil.
+Q What is your goal?=Hedefin ne?
+P I might + fiil|Belki ...-rim|Olasılık|I might + yalın fiil|S V X|Olasılık
+I/might/stay an extra day.=Bir gün fazla kalabilirim.
+I/might/join the workshop.=Atölyeye katılabilirim.
+It/might/snow in April.=Nisanda kar yağabilir.
+They/might/change the room.=Salonu değiştirebilirler.
+We/might/need a visa.=Vize gerekebilir.
+N I might not have time.=Vaktim olmayabilir.
+Q Might you come later?=Sonra gelebilir misin?

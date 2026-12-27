@@ -1,0 +1,201 @@
+# 6|Giysi, vücut ve sağlık|Clothes, body and health
+shirt|n|gömlek|He is wearing a white shirt.|Beyaz bir gömlek giyiyor.|This shirt needs ironing.|Bu gömleğin ütülenmesi lazım.|cotton shirt;shirt pocket||
+dress|n|elbise|She wore a blue dress to the party.|Partiye mavi bir elbise giydi.|I need a dress for the ceremony.|Tören için bir elbise lazım.|wedding dress;evening dress|gown|
+trousers|n|pantolon|These trousers are too long.|Bu pantolon çok uzun.|He bought a pair of black trousers.|Siyah bir pantolon aldı.|a pair of trousers|pants|
+shoe|n|ayakkabı|My shoes are wet.|Ayakkabılarım ıslak.|Take off your shoes at the door.|Ayakkabılarını kapıda çıkar.|running shoes;a pair of shoes||
+coat|n|palto, mont|Put on your coat, it's freezing.|Montunu giy, hava buz gibi.|She hung her coat behind the door.|Paltosunu kapının arkasına astı.|winter coat;coat hanger|jacket|
+hat|n|şapka|Wear a hat in the sun.|Güneşte şapka tak.|He took off his hat politely.|Şapkasını kibarca çıkardı.|sun hat;straw hat|cap|
+glasses|n|gözlük|I can't read without my glasses.|Gözlüğüm olmadan okuyamıyorum.|She wears glasses for driving.|Araba sürerken gözlük takar.|reading glasses;wear glasses|spectacles|
+bag|n|çanta|My books are in my bag.|Kitaplarım çantamda.|Can I help you with your bags?|Çantalarınızda yardımcı olayım mı?|school bag;plastic bag|sack|
+wear|v|giymek, takmak|What are you going to wear?|Ne giyeceksin?|Teachers wear formal clothes here.|Burada öğretmenler resmî giyinir.|wear a coat;wear glasses|have on|
+head|n|baş, kafa|My head hurts.|Başım ağrıyor.|She is the head of the department.|O bölüm başkanı.|shake your head;head of||
+eye|n|göz|She has brown eyes.|Kahverengi gözlü.|Keep an eye on the time.|Saate dikkat et.|keep an eye on;eye contact||
+ear|n|kulak|He whispered in my ear.|Kulağıma fısıldadı.|I want to train my ear for English sounds.|Kulağımı İngilizce seslere alıştırmak istiyorum.|ear training;play by ear||
+mouth|n|ağız|Open your mouth wider when you speak.|Konuşurken ağzını daha çok aç.|The news spread by word of mouth.|Haber ağızdan ağıza yayıldı.|word of mouth;keep your mouth shut||
+nose|n|burun|My nose is blocked.|Burnum tıkalı.|The cat touched my nose.|Kedi burnuma dokundu.|runny nose;blow your nose||
+tooth|n|diş|I have a bad tooth.|Çürük bir dişim var.|The dentist checked my teeth.|Dişçi dişlerimi kontrol etti.|brush your teeth;tooth decay||
+hand|n|el|Raise your hand if you know.|Biliyorsan elini kaldır.|Can you give me a hand?|Bana yardım eder misin?|give a hand;on the other hand||
+foot|n|ayak|My left foot hurts.|Sol ayağım ağrıyor.|We went there on foot.|Oraya yürüyerek gittik.|on foot;at the foot of||
+arm|n|kol|He broke his arm.|Kolunu kırdı.|She carried books under her arm.|Kitapları kolunun altında taşıdı.|left arm;arm in arm||
+leg|n|bacak|My legs are tired.|Bacaklarım yoruldu.|The table has a broken leg.|Masanın bir ayağı kırık.|broken leg;stretch your legs||
+back|n|sırt; geri|My back hurts from sitting.|Oturmaktan sırtım ağrıyor.|I'll be back in ten minutes.|On dakikaya dönerim.|back pain;come back|rear|front
+stomach|n|mide, karın|I have a stomach ache.|Karnım ağrıyor.|Don't exercise on a full stomach.|Tok karnına spor yapma.|upset stomach;empty stomach|tummy|
+heart|n|kalp|Exercise is good for your heart.|Egzersiz kalbe iyi gelir.|I learned the poem by heart.|Şiiri ezberledim.|by heart;heart rate||
+health|n|sağlık|Sleep is important for your health.|Uyku sağlık için önemlidir.|She is in good health.|Sağlığı yerinde.|good health;mental health|wellbeing|illness
+healthy|adj|sağlıklı|We try to eat healthy food.|Sağlıklı beslenmeye çalışıyoruz.|A healthy class is a curious class.|Sağlıklı bir sınıf meraklı bir sınıftır.|healthy diet;stay healthy|well|unhealthy
+sick|adj|hasta|I feel sick today.|Bugün kendimi hasta hissediyorum.|Three students are off sick.|Üç öğrenci hasta olduğu için yok.|feel sick;sick leave|ill|well
+doctor|n|doktor|You should see a doctor.|Bir doktora görünmelisin.|The doctor gave me some advice.|Doktor bana tavsiyelerde bulundu.|see a doctor;family doctor|physician|
+hospital|n|hastane|My aunt works at a hospital.|Teyzem hastanede çalışıyor.|He was taken to hospital.|Hastaneye kaldırıldı.|in hospital;go to hospital||
+medicine|n|ilaç; tıp|Take this medicine after meals.|Bu ilacı yemeklerden sonra al.|She is studying medicine.|Tıp okuyor.|take medicine;cough medicine|drug|
+pain|n|ağrı, acı|I have a pain in my knee.|Dizimde bir ağrı var.|The pain went away after an hour.|Ağrı bir saat sonra geçti.|back pain;in pain|ache|
+headache|n|baş ağrısı|I have a terrible headache.|Korkunç bir baş ağrım var.|Screens sometimes give me a headache.|Ekranlar bazen başımı ağrıtıyor.|bad headache;have a headache|migraine|
+fever|n|ateş|The child has a high fever.|Çocuğun ateşi yüksek.|She stayed home with a fever.|Ateşi olduğu için evde kaldı.|high fever;run a fever|temperature|
+cold|n|soğuk algınlığı|I've caught a cold.|Üşütmüşüm.|She has a bad cold this week.|Bu hafta fena nezle.|catch a cold;bad cold||
+cough|v|öksürmek|He coughed all night.|Bütün gece öksürdü.|Cover your mouth when you cough.|Öksürürken ağzını kapat.|cough medicine;bad cough||
+appointment|n|randevu|I have a doctor's appointment at three.|Üçte doktor randevum var.|Can we make an appointment for Monday?|Pazartesiye randevu alabilir miyiz?|make an appointment;cancel an appointment|meeting|
+feel|v|hissetmek|I feel much better now.|Şimdi çok daha iyi hissediyorum.|How do you feel about the idea?|Bu fikir hakkında ne düşünüyorsun?|feel better;feel tired|sense|
+hurt|v|acımak; incitmek|My throat hurts.|Boğazım ağrıyor.|I didn't mean to hurt you.|Seni kırmak istemedim.|hurt yourself;it hurts|ache|heal
+body|n|vücut|Water is good for the body.|Su vücuda iyi gelir.|Use your body language when you present.|Sunum yaparken beden dilini kullan.|human body;body language||mind
+stress|n|stres; vurgu|Too much stress is harmful.|Fazla stres zararlıdır.|The stress is on the first syllable.|Vurgu ilk hecede.|under stress;word stress|pressure|relaxation
+weight|n|ağırlık, kilo|I'm trying to lose weight.|Kilo vermeye çalışıyorum.|Check the weight of your suitcase.|Valizinin ağırlığını kontrol et.|lose weight;put on weight||
+strong|adj|güçlü; koyu|You need strong legs for this walk.|Bu yürüyüş için güçlü bacaklar lazım.|I like strong coffee.|Sert kahve severim.|strong argument;strong coffee|powerful|weak
+# 7|Okul ve sınıf|School and classroom
+school|n|okul|Our school is near the park.|Okulumuz parka yakın.|The children walk to school.|Çocuklar okula yürüyerek gider.|primary school;go to school||
+classroom|n|sınıf, derslik|There are thirty desks in the classroom.|Sınıfta otuz sıra var.|Our classroom is bright and quiet.|Sınıfımız aydınlık ve sessiz.|classroom activity;classroom management||
+lesson|n|ders|The English lesson starts now.|İngilizce dersi şimdi başlıyor.|I learned an important lesson.|Önemli bir ders aldım.|lesson plan;private lesson|class|
+book|n|kitap|Open your book at page five.|Kitabınızın beşinci sayfasını açın.|This book changed my thinking.|Bu kitap düşüncemi değiştirdi.|textbook;read a book||
+notebook|n|defter|Write it in your notebook.|Defterine yaz.|I keep new words in a small notebook.|Yeni kelimeleri küçük bir deftere yazıyorum.|keep a notebook;notebook page|exercise book|
+pen|n|tükenmez kalem|Can I borrow your pen?|Kalemini ödünç alabilir miyim?|Please sign with a blue pen.|Lütfen mavi kalemle imzalayın.|ballpoint pen;pen and paper||
+pencil|n|kurşun kalem|Use a pencil for the test.|Sınavda kurşun kalem kullanın.|My pencil is not sharp.|Kalemimin ucu kör.|pencil case;coloured pencil||
+paper|n|kâğıt; bildiri, makale|I need a sheet of paper.|Bir yaprak kâğıda ihtiyacım var.|She presented a paper at the conference.|Konferansta bir bildiri sundu.|a sheet of paper;research paper||
+board|n|tahta, pano; kurul|Look at the board, please.|Lütfen tahtaya bakın.|The school board approved the plan.|Okul kurulu planı onayladı.|on the board;school board||
+page|n|sayfa|Turn to page twenty.|Yirminci sayfayı açın.|The website has a new page.|Sitede yeni bir sayfa var.|front page;turn the page|sheet|
+word|n|kelime|I learn forty words a day.|Günde kırk kelime öğreniyorum.|Can I have a word with you?|Seninle iki dakika konuşabilir miyim?|new word;in other words|term|
+sentence|n|cümle|Make a sentence with this word.|Bu kelimeyle bir cümle kur.|Read the whole sentence again.|Bütün cümleyi tekrar oku.|simple sentence;complete the sentence||
+letter|n|harf; mektup|The word has seven letters.|Kelime yedi harfli.|She wrote a letter to the editor.|Editöre bir mektup yazdı.|capital letter;cover letter||
+exam|n|sınav|The students have an exam on Friday.|Öğrencilerin cuma günü sınavı var.|He passed the exam easily.|Sınavı kolayca geçti.|take an exam;pass an exam|test|
+test|n|test, sınama|We have a short vocabulary test.|Kısa bir kelime testimiz var.|Let's test this idea first.|Önce bu fikri sınayalım.|take a test;test results|quiz|
+mark|n|not, puan; işaret|She got a high mark.|Yüksek not aldı.|Put a question mark at the end.|Sonuna soru işareti koy.|good mark;question mark|score|
+learn|v|öğrenmek|I want to learn English well.|İngilizceyi iyi öğrenmek istiyorum.|Children learn by playing.|Çocuklar oynayarak öğrenir.|learn a language;learn from mistakes|acquire|forget
+teach|v|öğretmek|I teach science to teenagers.|Ergenlere fen öğretiyorum.|This experience taught me patience.|Bu deneyim bana sabrı öğretti.|teach a class;teach English|instruct|learn
+ask|v|sormak, istemek|May I ask you something?|Sana bir şey sorabilir miyim?|He asked me for help.|Benden yardım istedi.|ask a question;ask for|request|answer
+explain|v|açıklamak|Can you explain the rule again?|Kuralı tekrar açıklayabilir misiniz?|She explained why the method works.|Yöntemin neden işe yaradığını açıkladı.|explain clearly;explain why|clarify|
+remember|v|hatırlamak|I can't remember his name.|Adını hatırlayamıyorum.|Remember to bring your notebook.|Defterini getirmeyi unutma.|remember to;remember doing|recall|forget
+forget|v|unutmak|Don't forget your homework.|Ödevini unutma.|I always forget this word.|Bu kelimeyi hep unutuyorum.|forget about;forget to|overlook|remember
+practice|v|pratik yapmak|I practice speaking with an app.|Bir uygulamayla konuşma pratiği yapıyorum.|You need to practice every day.|Her gün pratik yapmalısın.|practice speaking;practice makes perfect|rehearse|
+correct|adj|doğru|Your answer is correct.|Cevabın doğru.|Is this the correct form?|Bu doğru biçim mi?|correct answer;absolutely correct|right|incorrect
+wrong|adj|yanlış|I think this date is wrong.|Sanırım bu tarih yanlış.|What's wrong?|Sorun ne?|wrong answer;go wrong|incorrect|right
+mistake|n|hata|Everyone makes mistakes.|Herkes hata yapar.|I corrected my spelling mistakes.|Yazım hatalarımı düzelttim.|make a mistake;common mistake|error|
+easy|adj|kolay|This exercise is easy.|Bu alıştırma kolay.|The app is easy to use.|Uygulamanın kullanımı kolay.|easy to use;take it easy|simple|difficult
+difficult|adj|zor|English listening is difficult for me.|İngilizce dinleme benim için zor.|It was a difficult decision.|Zor bir karardı.|difficult question;find it difficult|hard|easy
+important|adj|önemli|It is important to review words.|Kelimeleri tekrar etmek önemlidir.|This is an important meeting.|Bu önemli bir toplantı.|very important;important role|significant|unimportant
+library|n|kütüphane|I study in the library.|Kütüphanede ders çalışıyorum.|The library closes at eight.|Kütüphane sekizde kapanıyor.|school library;library card||
+break time|n|teneffüs|The children play at break time.|Çocuklar teneffüste oynar.|I drink tea at break time.|Teneffüste çay içerim.|at break time|recess|
+principal|n|okul müdürü|The principal welcomed the parents.|Müdür velileri karşıladı.|Our principal supports new ideas.|Müdürümüz yeni fikirleri destekler.|school principal;deputy principal|head teacher|
+colleague|n|iş arkadaşı|I planned the lesson with a colleague.|Dersi bir iş arkadaşımla planladım.|My colleagues are very supportive.|İş arkadaşlarım çok destekleyici.|former colleague;close colleague|coworker|
+subject|n|ders, konu; özne|Maths is my favorite subject.|Matematik en sevdiğim ders.|What is the subject of your email?|E-postanın konusu ne?|school subject;change the subject|topic|
+science|n|bilim, fen|I teach science.|Fen öğretiyorum.|Science helps us ask better questions.|Bilim daha iyi sorular sormamıza yardım eder.|computer science;social science||
+history|n|tarih (ders)|She loves reading about history.|Tarih okumayı sever.|The city has a long history.|Şehrin uzun bir geçmişi var.|world history;history teacher|past|
+art|n|sanat, resim dersi|The students made art with leaves.|Öğrenciler yapraklarla resim yaptı.|Teaching is partly an art.|Öğretmenlik kısmen bir sanattır.|art class;work of art||
+grade|n|sınıf düzeyi; not|He is in the fifth grade.|Beşinci sınıfta.|I got a good grade on the project.|Projeden iyi not aldım.|sixth grade;good grade|level|
+attention|n|dikkat|Pay attention to the pronunciation.|Telaffuza dikkat et.|The picture caught my attention.|Resim dikkatimi çekti.|pay attention;attract attention|focus|
+# 8|Alışveriş|Shopping
+shop|n|dükkân|There is a small shop on the corner.|Köşede küçük bir dükkân var.|The shops close at seven.|Dükkânlar yedide kapanıyor.|coffee shop;shop assistant|store|
+market|n|pazar, market|We buy vegetables at the market.|Sebzeyi pazardan alırız.|The job market is changing.|İş piyasası değişiyor.|open-air market;job market||
+supermarket|n|süpermarket|I stopped at the supermarket on the way home.|Eve giderken süpermarkete uğradım.|The supermarket is open late.|Süpermarket geç saate kadar açık.|supermarket trolley|grocery store|
+buy|v|satın almak|I need to buy a new bag.|Yeni bir çanta almam lazım.|She bought the tickets online.|Biletleri internetten aldı.|buy a ticket;buy online|purchase|sell
+sell|v|satmak|They sell fresh bread here.|Burada taze ekmek satıyorlar.|He sold his old car.|Eski arabasını sattı.|sell online;sell out||buy
+pay|v|ödemek|Can I pay by card?|Kartla ödeyebilir miyim?|Who is going to pay for the coffee?|Kahveyi kim ödeyecek?|pay by card;pay attention||
+price|n|fiyat|What is the price of this jacket?|Bu ceketin fiyatı ne?|Prices have gone up again.|Fiyatlar yine yükseldi.|high price;reasonable price|cost|
+cost|v|mal olmak, tutmak|How much does it cost?|Ne kadar?|The course costs two hundred dollars.|Kurs iki yüz dolar tutuyor.|cost a lot;cost money||
+money|n|para|I don't have much money with me.|Yanımda çok para yok.|We saved money for the trip.|Gezi için para biriktirdik.|save money;spend money|cash|
+cash|n|nakit|Do you accept cash?|Nakit kabul ediyor musunuz?|I don't carry much cash.|Yanımda çok nakit taşımam.|pay in cash;cash machine||
+credit card|n|kredi kartı|I paid with my credit card.|Kredi kartımla ödedim.|Your credit card was declined.|Kredi kartınız reddedildi.|pay by credit card||
+receipt|n|fiş, makbuz|Would you like a receipt?|Fiş ister misiniz?|Keep the receipt for the conference expenses.|Konferans harcamaları için makbuzu sakla.|keep the receipt|bill|
+cheap|adj|ucuz|This café is good and cheap.|Bu kafe hem iyi hem ucuz.|I found a cheap flight.|Ucuz bir uçuş buldum.|cheap ticket;cheap price|inexpensive|expensive
+expensive|adj|pahalı|Toronto hotels can be expensive.|Toronto otelleri pahalı olabilir.|That phone is too expensive for me.|O telefon bana fazla pahalı.|very expensive;expensive taste|costly|cheap
+discount|n|indirim|Is there a student discount?|Öğrenci indirimi var mı?|We got a ten percent discount.|Yüzde on indirim aldık.|student discount;give a discount|reduction|
+size|n|beden, boyut|What size are you?|Kaç bedensiniz?|The size of the sample matters.|Örneklemin büyüklüğü önemlidir.|medium size;sample size|dimension|
+colour|n|renk|What colour would you like?|Hangi rengi istersiniz?|The poster uses calm colours.|Posterde sakin renkler kullanılmış.|favourite colour;in colour|color|
+try on|phr|üzerinde denemek|Can I try on this coat?|Bu paltoyu deneyebilir miyim?|She tried on three pairs of shoes.|Üç çift ayakkabı denedi.|try on a dress||
+choose|v|seçmek|It's hard to choose.|Seçmek zor.|You can choose any topic you like.|İstediğin konuyu seçebilirsin.|choose between;free to choose|select|
+need|v|ihtiyaç duymak|I need some help with this.|Bunda yardıma ihtiyacım var.|Do we need to book in advance?|Önceden yer ayırtmamız gerekiyor mu?|need to;need help|require|
+want|v|istemek|I want to improve my speaking.|Konuşmamı geliştirmek istiyorum.|Do you want to come with us?|Bizimle gelmek ister misin?|want to;want some|wish|
+give|v|vermek|Can you give me a bag, please?|Bir poşet verebilir misiniz?|She gave a great presentation.|Harika bir sunum yaptı.|give advice;give up|provide|take
+take|v|almak, götürmek|I'll take this one.|Bunu alıyorum.|It takes about an hour.|Yaklaşık bir saat sürer.|take a photo;take time|grab|give
+bring|v|getirmek|Please bring your passport.|Lütfen pasaportunuzu getirin.|What should I bring to the party?|Partiye ne getireyim?|bring back;bring along|carry|take away
+exchange|v|değiştirmek, takas etmek|Can I exchange this shirt?|Bu gömleği değiştirebilir miyim?|We exchanged email addresses.|E-posta adreslerimizi verdik birbirimize.|exchange money;exchange ideas|swap|
+refund|n|para iadesi|I'd like a refund, please.|Para iadesi istiyorum.|The airline offered a full refund.|Hava yolu tam iade teklif etti.|full refund;ask for a refund|repayment|
+list|n|liste|I made a shopping list.|Alışveriş listesi yaptım.|Your name is on the list.|Adınız listede.|shopping list;to-do list||
+customer|n|müşteri|The customer asked for a smaller size.|Müşteri daha küçük beden istedi.|The shop treats every customer well.|Dükkân her müşteriye iyi davranıyor.|regular customer;customer service|client|
+bill|n|hesap, fatura|Could we have the bill, please?|Hesabı alabilir miyiz lütfen?|The electricity bill was high.|Elektrik faturası yüksek geldi.|pay the bill;phone bill|check|
+change|n|para üstü; değişim|Here is your change.|Para üstünüz.|Change takes time in schools.|Okullarda değişim zaman alır.|keep the change;make a change|difference|
+bottle|n|şişe|I'd like a bottle of water.|Bir şişe su istiyorum.|Bring a reusable bottle.|Yeniden kullanılabilir bir şişe getirin.|a bottle of;water bottle||
+box|n|kutu|The books are in a box.|Kitaplar bir kutuda.|Tick the box if you agree.|Kabul ediyorsanız kutuyu işaretleyin.|cardboard box;tick the box|carton|
+kilo|n|kilo|A kilo of apples, please.|Bir kilo elma lütfen.|The suitcase is two kilos too heavy.|Valiz iki kilo fazla.|a kilo of;per kilo|kilogram|
+free|adj|ücretsiz; boş, serbest|Entry is free for teachers.|Öğretmenlere giriş ücretsiz.|Are you free this evening?|Bu akşam müsait misin?|free time;free of charge|available|busy
+open|adj|açık|The shop is open until nine.|Dükkân dokuza kadar açık.|I try to keep an open mind.|Açık fikirli olmaya çalışıyorum.|open day;open-minded||closed
+closed|adj|kapalı|The bank is closed on Sundays.|Banka pazarları kapalı.|The road is closed today.|Yol bugün kapalı.|closed for lunch|shut|open
+queue|n|kuyruk, sıra|There is a long queue at the till.|Kasada uzun bir kuyruk var.|We waited in the queue for an hour.|Kuyrukta bir saat bekledik.|stand in a queue;jump the queue|line|
+order|v|sipariş vermek|I'd like to order a sandwich.|Bir sandviç sipariş etmek istiyorum.|I ordered the book online.|Kitabı internetten sipariş ettim.|order food;order online|request|cancel
+gift|n|hediye|This is a small gift for you.|Bu senin için küçük bir hediye.|She has a gift for languages.|Dillere yeteneği var.|birthday gift;gift shop|present|
+# 9|Ulaşım|Transport
+bus|n|otobüs|I take the bus to school.|Okula otobüsle giderim.|The bus was very crowded.|Otobüs çok kalabalıktı.|catch the bus;bus stop||
+train|n|tren|The train leaves at nine.|Tren dokuzda kalkıyor.|We travelled to Ankara by train.|Ankara'ya trenle gittik.|by train;train station||
+car|n|araba|We drove there in my car.|Oraya arabamla gittik.|The car needs petrol.|Arabaya benzin lazım.|by car;car park|automobile|
+taxi|n|taksi|Let's take a taxi to the hotel.|Otele taksiyle gidelim.|The taxi driver was friendly.|Taksi şoförü cana yakındı.|call a taxi;taxi fare|cab|
+plane|n|uçak|The plane landed on time.|Uçak zamanında indi.|I slept on the plane.|Uçakta uyudum.|by plane;plane ticket|aircraft|
+bicycle|n|bisiklet|He goes to work by bicycle.|İşe bisikletle gider.|I learned to ride a bicycle late.|Bisiklete binmeyi geç öğrendim.|ride a bicycle;bicycle lane|bike|
+metro|n|metro|The metro is the fastest way.|En hızlı yol metro.|Get off the metro at the next stop.|Bir sonraki durakta metrodan in.|metro station;take the metro|subway|
+station|n|istasyon, gar|Where is the nearest station?|En yakın istasyon nerede?|I'll meet you at the station.|Seninle garda buluşurum.|train station;police station||
+stop|n|durak|Get off at the third stop.|Üçüncü durakta in.|The bus stop is over there.|Otobüs durağı şurada.|bus stop;next stop||
+ticket|n|bilet|A return ticket to Ankara, please.|Ankara'ya gidiş dönüş bilet lütfen.|Don't lose your ticket.|Biletini kaybetme.|buy a ticket;return ticket||
+road|n|yol|The road is very busy.|Yol çok işlek.|We're on the road to success.|Başarı yolundayız.|main road;on the road|way|
+street|n|sokak, cadde|I live on a quiet street.|Sakin bir sokakta oturuyorum.|Cross the street at the lights.|Işıklardan karşıya geç.|main street;across the street||
+traffic|n|trafik|There is heavy traffic this morning.|Bu sabah trafik yoğun.|I got stuck in traffic.|Trafikte sıkıştım.|heavy traffic;traffic lights||
+driver|n|sürücü, şoför|The driver opened the door.|Şoför kapıyı açtı.|She is a careful driver.|Dikkatli bir sürücüdür.|bus driver;careful driver||
+passenger|n|yolcu|Passengers must show their tickets.|Yolcular biletlerini göstermeli.|The car can carry four passengers.|Araba dört yolcu alabiliyor.|passenger seat;train passenger|traveller|
+go|v|gitmek|I go to the gym on Tuesdays.|Salı günleri spor salonuna giderim.|Let's go home.|Eve gidelim.|go to;go by bus|travel|come
+come|v|gelmek|Please come in.|Lütfen içeri gelin.|Are you coming with us?|Bizimle geliyor musun?|come back;come from|arrive|go
+get on|phr|(araca) binmek|Get on the number five bus.|Beş numaralı otobüse bin.|We got on the train just in time.|Trene tam vaktinde bindik.|get on the bus|board|get off
+get off|phr|(araçtan) inmek|I get off at the school.|Okulun orada inerim.|Don't get off before the bus stops.|Otobüs durmadan inme.|get off the train||get on
+catch|v|yakalamak, yetişmek|Hurry up or we won't catch the bus.|Acele et yoksa otobüse yetişemeyiz.|He caught the ball.|Topu yakaladı.|catch a bus;catch a cold||miss
+miss|v|kaçırmak; özlemek|I missed the last train.|Son treni kaçırdım.|I miss my family.|Ailemi özlüyorum.|miss the bus;miss someone||catch
+wait|v|beklemek|Please wait here.|Lütfen burada bekleyin.|I'm waiting for an email from the organisers.|Düzenleyicilerden e-posta bekliyorum.|wait for;wait a minute|hold on|
+turn|v|dönmek, çevirmek|Turn left at the bank.|Bankadan sola dön.|Could you turn the page?|Sayfayı çevirebilir misin?|turn left;turn off|rotate|
+straight|adv|düz, doğru|Go straight ahead.|Düz devam edin.|I went straight home after work.|İşten sonra doğruca eve gittim.|straight ahead;straight on|directly|
+left|adv|sola, solda|The library is on your left.|Kütüphane solunuzda.|Turn left at the corner.|Köşeden sola dönün.|turn left;on the left||right
+right|adv|sağa, sağda|Take the second street on the right.|Sağdan ikinci sokağa girin.|You are right.|Haklısın.|turn right;on the right||left
+near|prep|yakınında|Is there a pharmacy near here?|Buraya yakın eczane var mı?|I sat near the window.|Pencerenin yanına oturdum.|near here;near the station|close to|far
+far|adv|uzak|Is it far from the hotel?|Otelden uzak mı?|So far, everything is going well.|Şimdilik her şey yolunda.|far from;so far|distant|near
+map|n|harita|Can you show me on the map?|Haritada gösterebilir misiniz?|The map on my phone is very useful.|Telefonumdaki harita çok işe yarıyor.|city map;on the map|plan|
+corner|n|köşe|The café is on the corner.|Kafe köşede.|I sat in a quiet corner to study.|Ders çalışmak için sessiz bir köşeye oturdum.|on the corner;around the corner||
+bridge|n|köprü|We walked across the bridge.|Köprünün üzerinden yürüdük.|Good examples build a bridge to understanding.|İyi örnekler anlamaya köprü kurar.|cross the bridge||
+park|v|park etmek|You can't park here.|Buraya park edemezsiniz.|I parked behind the school.|Okulun arkasına park ettim.|car park;park a car||
+fast|adj|hızlı|The train is very fast.|Tren çok hızlı.|Native speakers talk too fast for me.|Ana dili konuşanlar benim için fazla hızlı konuşuyor.|fast train;fast food|quick|slow
+slow|adj|yavaş|The traffic is slow today.|Bugün trafik ağır ilerliyor.|Start with slow speech and then speed up.|Yavaş konuşmayla başla, sonra hızlan.|slow down;slow speed||fast
+journey|n|yolculuk|The journey takes two hours.|Yolculuk iki saat sürüyor.|Learning a language is a long journey.|Dil öğrenmek uzun bir yolculuktur.|long journey;journey time|trip|
+fare|n|ücret (yol)|How much is the bus fare?|Otobüs ücreti ne kadar?|The fare includes one suitcase.|Ücrete bir valiz dahil.|bus fare;air fare|charge|
+platform|n|peron; platform|The train leaves from platform two.|Tren iki numaralı perondan kalkıyor.|We share lessons on an online platform.|Dersleri çevrim içi bir platformda paylaşıyoruz.|platform number;online platform||
+delay|n|gecikme, rötar|There is a two-hour delay.|İki saatlik bir rötar var.|Sorry for the delay in replying.|Geç yanıtladığım için özür dilerim.|flight delay;without delay|hold-up|
+direction|n|yön, tarif|Are we going in the right direction?|Doğru yöne mi gidiyoruz?|He asked me for directions.|Benden yol tarifi istedi.|ask for directions;right direction|way|
+# 10|Zaman ve tarih|Time and dates
+time|n|zaman, saat|What time is it?|Saat kaç?|I don't have much time today.|Bugün fazla vaktim yok.|on time;free time;spend time||
+hour|n|saat (süre)|I study for two hours a day.|Günde iki saat çalışırım.|The museum opens in half an hour.|Müze yarım saat sonra açılıyor.|half an hour;rush hour||
+minute|n|dakika|Wait a minute, please.|Bir dakika bekleyin lütfen.|You have ten minutes for your talk.|Konuşman için on dakikan var.|a few minutes;last minute||
+second|n|saniye; ikinci|Give me a second.|Bir saniye ver.|This is my second conference.|Bu benim ikinci konferansım.|just a second;second language|moment|
+day|n|gün|There are seven days in a week.|Bir haftada yedi gün vardır.|It was a long day.|Uzun bir gündü.|all day;one day||night
+week|n|hafta|I have three lessons a week.|Haftada üç dersim var.|See you next week.|Haftaya görüşürüz.|next week;last week||
+month|n|ay|The conference is next month.|Konferans gelecek ay.|I read two books a month.|Ayda iki kitap okurum.|last month;a month ago||
+year|n|yıl|I have taught for ten years.|On yıldır öğretmenlik yapıyorum.|The school year starts in September.|Okul yılı eylülde başlar.|school year;last year||
+today|adv|bugün|I'm busy today.|Bugün meşgulüm.|Today we are going to talk about AI.|Bugün yapay zekâdan konuşacağız.|today's lesson||
+tomorrow|adv|yarın|I'll call you tomorrow.|Seni yarın ararım.|The exam is the day after tomorrow.|Sınav öbür gün.|tomorrow morning||yesterday
+yesterday|adv|dün|I was tired yesterday.|Dün yorgundum.|We talked about it yesterday.|Dün bunu konuştuk.|yesterday evening||tomorrow
+now|adv|şimdi|I'm working now.|Şu an çalışıyorum.|From now on, I will speak English.|Bundan sonra İngilizce konuşacağım.|right now;from now on|at present|then
+then|adv|sonra; o zaman|We had dinner and then watched a film.|Yemek yedik, sonra film izledik.|I was a student then.|O zamanlar öğrenciydim.|and then;since then|next|now
+before|prep|önce|Wash your hands before lunch.|Öğle yemeğinden önce ellerini yıka.|I have never been there before.|Daha önce oraya hiç gitmedim.|before class;the day before|prior to|after
+after|prep|sonra|I rest after school.|Okuldan sonra dinlenirim.|The day after the talk, we visited the city.|Konuşmadan bir gün sonra şehri gezdik.|after work;after all|following|before
+during|prep|sırasında|Don't use your phone during the lesson.|Ders sırasında telefonunu kullanma.|During the summer, I read a lot.|Yaz boyunca çok okurum.|during the day;during the lesson|throughout|
+until|prep|-e kadar|I work until five.|Beşe kadar çalışırım.|Let's wait until the rain stops.|Yağmur dinene kadar bekleyelim.|until now;until Friday|till|from
+ago|adv|önce (geçmiş)|I met her two years ago.|Onunla iki yıl önce tanıştım.|The email arrived a few minutes ago.|E-posta birkaç dakika önce geldi.|long ago;a week ago||from now
+already|adv|çoktan, zaten|I have already eaten.|Yemeğimi çoktan yedim.|Is it already five o'clock?|Saat beş oldu mu bile?|already done||yet
+yet|adv|henüz|I haven't finished yet.|Henüz bitirmedim.|Has the train arrived yet?|Tren geldi mi?|not yet||already
+still|adv|hâlâ|She is still at work.|Hâlâ işte.|I still don't understand the difference.|Farkı hâlâ anlamıyorum.|still here;still not|yet|no longer
+soon|adv|yakında|The results will come soon.|Sonuçlar yakında gelecek.|As soon as I arrive, I'll call you.|Varır varmaz seni ararım.|as soon as;see you soon|shortly|later
+later|adv|sonra, daha sonra|I'll do it later.|Sonra yaparım.|Two days later, they replied.|İki gün sonra cevap verdiler.|later on;sooner or later|afterwards|earlier
+moment|n|an|Just a moment, please.|Bir saniye lütfen.|At the moment I am preparing my poster.|Şu sıralar posterimi hazırlıyorum.|at the moment;for a moment|instant|
+date|n|tarih|What is today's date?|Bugünün tarihi ne?|Save the date for the workshop.|Atölye için tarihi not edin.|due date;out of date||
+calendar|n|takvim|I put the meeting in my calendar.|Toplantıyı takvimime ekledim.|The academic calendar is online.|Akademik takvim internette.|add to the calendar||
+schedule|n|program, çizelge|My schedule is full this week.|Bu hafta programım dolu.|Here is the conference schedule.|İşte konferans programı.|busy schedule;ahead of schedule|timetable|
+Monday|n|pazartesi|I have a meeting on Monday.|Pazartesi toplantım var.|Mondays are always busy.|Pazartesiler hep yoğun olur.|on Monday;Monday morning||
+Friday|n|cuma|We finish early on Friday.|Cuma günü erken bitiriyoruz.|Friday is my favorite day.|Cuma en sevdiğim gün.|on Friday;Friday night||
+Sunday|n|pazar|We relax on Sunday.|Pazar günü dinleniriz.|I plan my week on Sunday evenings.|Haftamı pazar akşamları planlarım.|Sunday lunch||
+spring|n|ilkbahar|The conference is in spring.|Konferans ilkbaharda.|Flowers open in spring.|Çiçekler ilkbaharda açar.|in spring;early spring||autumn
+summer|n|yaz|We swim in summer.|Yazın yüzeriz.|I took a course last summer.|Geçen yaz bir kurs aldım.|summer holiday||winter
+autumn|n|sonbahar|School starts in autumn.|Okul sonbaharda başlar.|The leaves fall in autumn.|Yapraklar sonbaharda dökülür.|in autumn|fall|spring
+winter|n|kış|Winters in Toronto are very cold.|Toronto'da kışlar çok soğuktur.|I drink more tea in winter.|Kışın daha çok çay içerim.|winter coat;in winter||summer
+April|n|nisan|I will travel to Canada in April.|Nisanda Kanada'ya gideceğim.|April is often rainy.|Nisan genelde yağışlı olur.|in April;early April||
+half|n|yarım, yarı|It's half past nine.|Saat dokuz buçuk.|Half of the class was absent.|Sınıfın yarısı yoktu.|half past;half an hour||whole
+quarter|n|çeyrek|It's a quarter to six.|Saat altıya çeyrek var.|A quarter of the time is for speaking.|Sürenin dörtte biri konuşmaya ayrılır.|a quarter past;a quarter of||
+future|n|gelecek|I want to study abroad in the future.|Gelecekte yurt dışında okumak istiyorum.|AI will shape the future of education.|Yapay zekâ eğitimin geleceğini şekillendirecek.|in the future;near future||past
+past|n|geçmiş|In the past, I was shy.|Eskiden utangaçtım.|We can learn from the past.|Geçmişten ders alabiliriz.|in the past;past tense|history|future

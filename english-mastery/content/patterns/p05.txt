@@ -1,0 +1,405 @@
+@21
+P I've been + fiil-ing + for + süre|...-dir ...-iyorum|Süren çaba|I've been + V-ing + for|S V T|Present Perfect
+I've/been studying English/for three weeks.=Üç haftadır İngilizce çalışıyorum.
+I've/been teaching/for ten years.=On yıldır öğretmenlik yapıyorum.
+I've/been preparing my poster/since October.=Ekimden beri posterimi hazırlıyorum.
+We've/been waiting/for an hour.=Bir saattir bekliyoruz.
+She's/been running/for a month.=Bir aydır koşuyor.
+N I haven't been sleeping well.=İyi uyuyamıyorum.
+Q How long have you been learning?=Ne zamandır öğreniyorsun?
+P I'm getting better at + fiil-ing|...-de gelişiyorum|İlerleme bildirme|I'm getting better at + -ing|S V X|Gelişim
+I'm/getting better at/understanding fast speech.=Hızlı konuşmayı anlamada gelişiyorum.
+I'm/getting better at/asking questions.=Soru sormada gelişiyorum.
+I'm/getting better at/managing time.=Zaman yönetiminde gelişiyorum.
+She's/getting better at/pronouncing words.=Telaffuzda gelişiyor.
+We're/getting better at/working as a team.=Ekip çalışmasında gelişiyoruz.
+N I'm not getting better at spelling.=Yazımda gelişmiyorum.
+Q Are you getting better at it?=Bunda gelişiyor musun?
+P I still find it + sıfat + to + fiil|Hâlâ ...-meyi ... buluyorum|Devam eden zorluk|I find it + sıfat + to + fiil|S V X|Gelişim
+I/still find it/hard to speak quickly.=Hızlı konuşmayı hâlâ zor buluyorum.
+I/find it/easy to read English.=İngilizce okumayı kolay buluyorum.
+I/find it/useful to record myself.=Kendimi kaydetmeyi yararlı buluyorum.
+She/finds it/difficult to relax.=Rahatlamakta zorlanıyor.
+We/found it/interesting to compare answers.=Cevapları kıyaslamayı ilginç bulduk.
+N I don't find it boring to repeat.=Tekrarı sıkıcı bulmuyorum.
+Q Do you find it hard to focus?=Odaklanmakta zorlanır mısın?
+P I make a habit of + fiil-ing|...-meyi alışkanlık edindim|Alışkanlık|I make a habit of + -ing|S V X|Alışkanlık
+I/make a habit of/reviewing at night.=Gece tekrar etmeyi alışkanlık edindim.
+I/make a habit of/writing three sentences.=Üç cümle yazmayı alışkanlık edindim.
+We/make a habit of/walking after dinner.=Yemekten sonra yürümeyi alışkanlık ettik.
+She/makes a habit of/arriving early.=Erken gelmeyi alışkanlık edinmiş.
+You should/make a habit of/listening daily.=Günlük dinlemeyi alışkanlık edinmelisin.
+N I don't make a habit of staying up late.=Geç yatmayı alışkanlık etmem.
+Q Have you made a habit of it?=Bunu alışkanlık edindin mi?
+P Instead of + fiil-ing, I ...|... yerine ...|Alışkanlık değiştirme|Instead of + -ing, I + fiil|C S V|Alışkanlık
+Instead of/scrolling,/I listen to a podcast.=Ekranda gezinmek yerine podcast dinliyorum.
+Instead of/translating,/I guess the meaning.=Çevirmek yerine anlamı tahmin ediyorum.
+Instead of/driving,/I walk to work.=Araba yerine yürüyorum.
+Instead of/waiting,/I started reading.=Beklemek yerine okumaya başladım.
+Instead of/complaining,/let's solve it.=Şikâyet yerine çözelim.
+N Don't just read instead of speaking.=Konuşmak yerine sadece okuma.
+Q What do you do instead of watching TV?=TV yerine ne yaparsın?
+P I manage to + fiil|...-meyi başarıyorum|Başarı bildirme|I managed to + fiil|S V X|Gelişim
+I/managed to/finish the lesson.=Dersi bitirmeyi başardım.
+I/managed to/speak for two minutes.=İki dakika konuşmayı başardım.
+We/managed to/catch the train.=Trene yetişmeyi başardık.
+She/managed to/pass the exam.=Sınavı geçmeyi başardı.
+He/managed to/fix the printer.=Yazıcıyı tamir etmeyi başardı.
+N I didn't manage to call her.=Onu aramayı beceremedim.
+Q Did you manage to sleep?=Uyuyabildin mi?
+P I need to work on + isim|... üzerinde çalışmam lazım|Zayıf yön planı|I need to work on + X|S V X|Hedef
+I/need to work on/my listening.=Dinlemem üzerinde çalışmalıyım.
+I/need to work on/word stress.=Vurgu üzerinde çalışmalıyım.
+We/need to work on/our presentation.=Sunumumuz üzerinde çalışmalıyız.
+She/needs to work on/her confidence.=Özgüveni üzerinde çalışmalı.
+You/need to work on/question forms.=Soru yapıları üzerinde çalışmalısın.
+N I don't need to work on reading so much.=Okumaya o kadar çalışmam gerekmiyor.
+Q What do you need to work on?=Ne üzerinde çalışman lazım?
+P It helps me (to) + fiil|...-meme yardım ediyor|Yararlı stratejiyi anlatma|X helps me + fiil|S V X|Öğrenme
+Shadowing/helps me/speak more smoothly.=Gölgeleme daha akıcı konuşmamı sağlıyor.
+Pictures/help me/remember words.=Görseller kelimeleri hatırlamamı sağlıyor.
+Sleep/helps me/think clearly.=Uyku net düşünmemi sağlıyor.
+Writing/helps me/organise my ideas.=Yazmak fikirlerimi düzenliyor.
+This app/helps me/review on time.=Bu uygulama zamanında tekrar ettiriyor.
+N Cramming doesn't help me remember.=Son dakika ezberi hatırlamaya yardım etmiyor.
+Q What helps you learn?=Öğrenmene ne yardım eder?
+P I won't give up until + cümle|... -ene kadar vazgeçmeyeceğim|Kararlılık|I won't give up until + geniş zaman|S V X|Hedef
+I/won't give up/until I feel confident.=Güven duyana kadar vazgeçmeyeceğim.
+I/won't give up/until I understand it.=Anlayana kadar vazgeçmeyeceğim.
+We/won't stop/until the project is done.=Proje bitene kadar durmayacağız.
+She/won't rest/until she finds the answer.=Cevabı bulana kadar rahat etmeyecek.
+He/will keep trying/until it works.=Çalışana kadar denemeye devam edecek.
+N I won't wait until the last day.=Son güne kadar beklemeyeceğim.
+Q Will you continue until April?=Nisana kadar devam edecek misin?
+P Looking back, I realise (that) ...|Geriye bakınca ... fark ediyorum|Yansıtma|Looking back, I realise + cümle|C S X|Yansıtma
+Looking back,/I realise/I have improved.=Geriye bakınca geliştiğimi fark ediyorum.
+Looking back,/I realise/the first week was hard.=İlk haftanın zor olduğunu görüyorum.
+Looking back,/I see/that routine helped.=Rutinin işe yaradığını görüyorum.
+Looking back,/we learned/a lot.=Geriye bakınca çok şey öğrendik.
+Looking back,/it was/worth it.=Geriye bakınca değdi.
+N Looking back, I wouldn't change anything.=Geriye bakınca hiçbir şeyi değiştirmezdim.
+Q Looking back, what did you learn?=Geriye bakınca ne öğrendin?
+@22
+P I work as a + meslek + at + yer|...-de ... olarak çalışıyorum|Meslek tanıtma|I work as a X at Y|S V X|Öğretmenlik
+I/work as/a science teacher.=Fen öğretmeni olarak çalışıyorum.
+I/work as/a teacher at a public school.=Devlet okulunda öğretmenim.
+I/also work as/a researcher.=Aynı zamanda araştırmacıyım.
+She/works as/a school counsellor.=Okul danışmanı olarak çalışıyor.
+He/works as/a lecturer at a university.=Üniversitede öğretim görevlisi.
+N I don't work as a principal.=Müdür olarak çalışmıyorum.
+Q What do you work as?=Ne iş yapıyorsunuz?
+P By the end of the lesson, students will be able to + fiil|Ders sonunda öğrenciler ...-ebilecek|Kazanım yazma|Students will be able to + fiil|S V X|Öğretmenlik
+Students/will be able to/describe a picture.=Öğrenciler bir resmi betimleyebilecek.
+Students/will be able to/ask simple questions.=Basit sorular sorabilecek.
+Learners/will be able to/explain the process.=Süreci açıklayabilecek.
+Pupils/will be able to/compare two objects.=İki nesneyi karşılaştırabilecek.
+Teachers/will be able to/use the tool safely.=Öğretmenler aracı güvenle kullanabilecek.
+N They won't be able to finish it in one hour.=Bir saatte bitiremeyecekler.
+Q What will students be able to do?=Öğrenciler ne yapabilecek?
+P I want you to + fiil|...-meni istiyorum|Sınıfta yönerge|I want you to + fiil|S V X|Sınıf
+I want/you to/work in pairs.=İkişerli çalışmanızı istiyorum.
+I want/you to/read the text first.=Önce metni okumanızı istiyorum.
+I'd like/you to/share your answers.=Cevaplarınızı paylaşmanızı rica ediyorum.
+I want/everyone to/take notes.=Herkesin not almasını istiyorum.
+We want/students to/feel safe.=Öğrencilerin güvende hissetmesini istiyoruz.
+N I don't want you to copy.=Kopyalamanızı istemiyorum.
+Q What do you want us to do?=Ne yapmamızı istiyorsunuz?
+P Make sure (that) you + fiil|... -diğinden emin ol|Kontrol yönergesi|Make sure + cümle|C S V|Sınıf
+Make sure/you/write your name.=Adınızı yazdığınızdan emin olun.
+Make sure/everyone/has a partner.=Herkesin eşi olduğundan emin olun.
+Make sure/your phone/is silent.=Telefonunuzun sessizde olduğundan emin olun.
+Make sure/you/check the source.=Kaynağı kontrol ettiğinizden emin olun.
+Make sure/the answers/are complete.=Cevapların eksiksiz olduğundan emin olun.
+N Make sure you don't miss the deadline.=Son tarihi kaçırmayın.
+Q Did you make sure it works?=Çalıştığından emin oldun mu?
+P Some students ..., while others ...|Bazı öğrenciler ... diğerleri ise ...|Sınıfı betimleme|Some X, while others Y|S V X|Öğretmenlik
+Some students/learn quickly,/while others need more time.=Bazıları hızlı öğrenir, bazıları zaman ister.
+Some students/like talking,/while others prefer writing.=Kimi konuşmayı, kimi yazmayı sever.
+Some schools/have tablets,/while others don't.=Bazı okullarda tablet var, bazılarında yok.
+Some teachers/use AI daily,/while others avoid it.=Kimi öğretmen her gün YZ kullanır, kimi uzak durur.
+Some children/sit still,/while others move around.=Kimi çocuk oturur, kimi dolaşır.
+N Not all students learn the same way.=Her öğrenci aynı şekilde öğrenmez.
+Q Do some students need extra help?=Bazı öğrencilerin ek yardıma ihtiyacı var mı?
+P One way to + fiil is to + fiil|...-menin bir yolu ...-mek|Yöntem önerme|One way to X is to Y|S V X|Öğretmenlik
+One way to/check understanding/is to ask for examples.=Anlamayı kontrolün yolu örnek istemek.
+One way to/motivate students/is to give choice.=Motive etmenin yolu seçim sunmak.
+One way to/teach words/is to use pictures.=Kelime öğretmenin yolu görsel kullanmak.
+One way to/reduce stress/is to work in pairs.=Stresi azaltmanın yolu ikili çalışma.
+One way to/give feedback/is to record comments.=Geri bildirimin yolu sesli yorum.
+N That's not the only way to do it.=Tek yolu bu değil.
+Q What is one way to help them?=Onlara yardımın bir yolu ne?
+P Students are asked to + fiil|Öğrencilerden ...-meleri istenir|Edilgen yönerge|Students are asked to + fiil|S V X|Edilgen
+Students/are asked to/work in groups.=Öğrencilerden grupla çalışmaları istenir.
+Students/are asked to/justify their answers.=Cevaplarını gerekçelendirmeleri istenir.
+Teachers/are asked to/complete a survey.=Öğretmenlerden anket doldurmaları istenir.
+Parents/are invited to/join the activity.=Veliler etkinliğe davet edilir.
+Participants/were asked to/write reflections.=Katılımcılardan yansıtma yazmaları istendi.
+N Students are not allowed to use phones.=Öğrencilerin telefon kullanmasına izin verilmez.
+Q Are students asked to present?=Öğrencilerden sunum istenir mi?
+P I've noticed (that) ...|... fark ettim|Gözlem paylaşma|I've noticed + cümle|S V X|Öğretmenlik
+I've noticed/that students/ask more questions.=Öğrencilerin daha çok soru sorduğunu fark ettim.
+I've noticed/that visuals/help them focus.=Görsellerin odaklanmalarını sağladığını gördüm.
+I've noticed/that some learners/avoid speaking.=Bazılarının konuşmaktan kaçtığını fark ettim.
+I've noticed/that group work/takes longer.=Grup çalışmasının uzun sürdüğünü gördüm.
+We've noticed/that attention/drops after lunch.=Öğleden sonra dikkatin düştüğünü gördük.
+N I haven't noticed any change.=Bir değişiklik fark etmedim.
+Q Have you noticed any difference?=Bir fark gördün mü?
+P Well done! You've + V3|Aferin! ...-din|Olumlu geri bildirim|Övgü + You've + V3|C S X|Geri bildirim
+Well done!/You've/improved a lot.=Aferin! Çok geliştin.
+Great job!/You've/explained it clearly.=Harika! Net açıkladın.
+Nice work!/You've/used new words.=Güzel! Yeni kelimeler kullandın.
+Excellent!/You've/finished early.=Mükemmel! Erken bitirdin.
+Good effort!/You've/tried something new.=Güzel çaba! Yeni bir şey denedin.
+N You haven't made many mistakes.=Fazla hata yapmadın.
+Q Have you checked your work?=Çalışmanı kontrol ettin mi?
+P Next time, try to + fiil|Bir dahaki sefere ...-meye çalış|Geliştirici geri bildirim|Next time, try to + fiil|C V X|Geri bildirim
+Next time, try to/speak/a bit louder.=Bir dahakine biraz yüksek konuş.
+Next time, try to/give/an example.=Bir dahakine örnek ver.
+Next time, try to/use/linking words.=Bir dahakine bağlaç kullan.
+Next time, try to/plan/before you write.=Yazmadan önce planla.
+Next time, try to/look at/the audience.=Dinleyiciye bakmaya çalış.
+N Next time, try not to read the slides.=Slaytı okumamaya çalış.
+Q What will you try next time?=Bir dahakine ne deneyeceksin?
+@23
+P X is designed to + fiil|X ...-mek için tasarlandı|Amaç anlatma|X is designed to + fiil|S V X|Edilgen
+The program/is designed to/support new teachers.=Program yeni öğretmenleri desteklemek için tasarlandı.
+This app/is designed to/improve listening.=Uygulama dinlemeyi geliştirmek için tasarlandı.
+The activity/is designed to/encourage discussion.=Etkinlik tartışmayı teşvik için tasarlandı.
+The course/is designed to/build AI literacy.=Ders YZ okuryazarlığı kazandırmak için tasarlandı.
+The survey/was designed to/measure attitudes.=Anket tutum ölçmek için tasarlandı.
+N It isn't designed to replace teachers.=Öğretmenin yerini almak için değil.
+Q What is it designed to do?=Ne amaçla tasarlandı?
+P X has been + V3 + since + yıl|X ...-den beri ...-mektedir|Edilgen süreç|has/have been + V3 + since|S V T|Edilgen
+The curriculum/has been used/since 2018.=Program 2018'den beri kullanılıyor.
+The exam/has been changed/twice.=Sınav iki kez değiştirildi.
+Many schools/have been closed/for the holiday.=Birçok okul tatilde kapalı.
+The policy/has been discussed/since May.=Politika mayıstan beri tartışılıyor.
+New tools/have been introduced/recently.=Son dönemde yeni araçlar getirildi.
+N The results haven't been published yet.=Sonuçlar henüz yayımlanmadı.
+Q Has the system been updated?=Sistem güncellendi mi?
+P In Turkey, students usually ...|Türkiye'de öğrenciler genellikle ...|Kendi bağlamını anlatma|In + yer, özne + genellikle fiil|C S V|Kültür
+In Turkey,/children/start school at about six.=Türkiye'de çocuklar yaklaşık altıda okula başlar.
+In Turkey,/the school year/starts in September.=Okul yılı eylülde başlar.
+In my school,/classes/have about thirty students.=Okulumda sınıflar otuz kişilik.
+In my country,/teachers/work very hard.=Ülkemde öğretmenler çok çalışır.
+In our system,/exams/are very important.=Sistemimizde sınavlar çok önemli.
+N In Turkey, not all schools have labs.=Her okulda laboratuvar yok.
+Q How is it in Canada?=Kanada'da nasıl?
+P There is a growing need for + isim|...-e artan bir ihtiyaç var|Gerekçe kurma|There is a growing need for + isim|C X T|Akademik
+There is a growing need for/digital skills/in schools.=Okullarda dijital beceriye artan ihtiyaç var.
+There is a growing need for/AI literacy/among teachers.=Öğretmenlerde YZ okuryazarlığı ihtiyacı artıyor.
+There is a growing interest in/online learning/worldwide.=Çevrim içi öğrenmeye ilgi artıyor.
+There is a clear need for/more research/on this topic.=Bu konuda daha çok araştırma gerekli.
+There is a lack of/guidance/for parents.=Veliler için rehberlik eksik.
+N There is no need for panic.=Paniğe gerek yok.
+Q Is there a need for this study?=Bu çalışmaya ihtiyaç var mı?
+P X plays an important role in + isim/-ing|X ... -de önemli rol oynar|Önem belirtme|X plays a role in Y|S V X|Akademik
+Teachers/play an important role in/shaping attitudes.=Öğretmenler tutumların oluşmasında önemli rol oynar.
+Feedback/plays a key role in/learning.=Geri bildirim öğrenmede kilit rol oynar.
+Families/play a role in/reading habits.=Aileler okuma alışkanlığında rol oynar.
+Sleep/plays a part in/memory.=Uyku bellekte rol oynar.
+Technology/plays a growing role in/education.=Teknolojinin eğitimdeki rolü artıyor.
+N Age doesn't play a big role here.=Burada yaşın büyük rolü yok.
+Q What role does it play?=Nasıl bir rol oynuyor?
+P Not only ..., but also ...|Sadece ... değil, ... de|Güçlü ekleme|not only X but also Y|S V X|Bağlaç
+The tool/saves not only time/but also money.=Araç sadece zaman değil para da kazandırır.
+She/is not only a teacher/but also a researcher.=Sadece öğretmen değil araştırmacı da.
+Students/learn not only facts/but also skills.=Öğrenciler sadece bilgi değil beceri de öğrenir.
+The course/covers not only tools/but also ethics.=Ders araçları ve etiği kapsar.
+We/need not only devices/but also training.=Cihaz kadar eğitim de gerekir.
+N It's not only about technology.=Mesele yalnızca teknoloji değil.
+Q Is it only for teachers, or also for parents?=Sadece öğretmenler için mi, veliler de mi?
+P Although ..., ...|...-se de ...|Karşıtlık|Although + cümle, cümle|C S X|Bağlaç
+Although the budget is small,/the school/tries new things.=Bütçe küçük olsa da okul yenilik deniyor.
+Although classes are large,/students/participate.=Sınıflar kalabalık olsa da katılım var.
+Although it is new,/the method/shows promise.=Yeni olsa da yöntem umut veriyor.
+Although I was nervous,/I/enjoyed it.=Gergin olsam da keyif aldım.
+Although they agreed,/nothing/changed.=Anlaşsalar da bir şey değişmedi.
+N Although it isn't perfect, it helps.=Kusursuz olmasa da işe yarıyor.
+Q Although it is free, is it good?=Ücretsiz olsa da iyi mi?
+P X enables + kişi + to + fiil|X, ...-in ...-mesini sağlar|Sağlama ifadesi|X enables Y to Z|S V X|Akademik
+Technology/enables students to/learn anywhere.=Teknoloji her yerde öğrenmeyi sağlar.
+The platform/enables teachers to/share materials.=Platform materyal paylaşımını sağlar.
+Grants/enable researchers to/travel.=Destekler araştırmacıların seyahatini sağlar.
+Clear rubrics/enable learners to/assess themselves.=Net ölçütler öz değerlendirmeyi sağlar.
+Open access/allows everyone to/read the work.=Açık erişim herkesin okumasını sağlar.
+N Lack of internet prevents them from joining.=İnternet yokluğu katılımlarını engelliyor.
+Q What does this enable us to do?=Bu neyi mümkün kılıyor?
+P Schools should + fiil ... so that ...|Okullar ... -meli ki ...|Öneri ve amaç|should + fiil + so that|S V X|Öneri
+Schools/should offer training/so that teachers feel ready.=Okullar eğitim vermeli ki öğretmenler hazır hissetsin.
+Teachers/should model questions/so that students copy them.=Öğretmenler soru örneklemeli ki öğrenciler benimsesin.
+We/should start early/so that habits form.=Erken başlamalıyız ki alışkanlık oluşsun.
+Designers/should test the tool/so that it is fair.=Araç sınanmalı ki adil olsun.
+Parents/should be informed/so that they can help.=Veliler bilgilendirilmeli ki yardım edebilsin.
+N Schools shouldn't buy tools without a plan.=Okullar plansız araç almamalı.
+Q What should schools do?=Okullar ne yapmalı?
+P What matters most is + isim/that ...|En önemlisi ...|Vurgulama|What matters most is X|S V X|Vurgu
+What matters most/is/the learning goal.=En önemlisi öğrenme hedefi.
+What matters most/is/that students think.=En önemlisi öğrencilerin düşünmesi.
+What we need/is/time and support.=İhtiyacımız zaman ve destek.
+What surprised me/was/their curiosity.=Beni şaşırtan merakları oldu.
+What I like/is/the simple design.=Sevdiğim şey sade tasarım.
+N What matters is not the device.=Önemli olan cihaz değil.
+Q What matters most to you?=Senin için en önemlisi ne?
+@24
+P You can use X to + fiil|X'i ...-mek için kullanabilirsin|Araç tanıtma|use X to + fiil|S V X|Teknoloji
+You can use/this tool/to make quizzes.=Bu aracı sınav hazırlamak için kullanabilirsin.
+You can use/your phone/to record audio.=Telefonu ses kaydı için kullanabilirsin.
+We use/a shared folder/to store files.=Dosyalar için ortak klasör kullanırız.
+I use/a calendar/to plan lessons.=Ders planlamak için takvim kullanırım.
+Students use/the app/to practise words.=Öğrenciler kelime çalışmak için uygulamayı kullanır.
+N Don't use it to copy answers.=Cevap kopyalamak için kullanma.
+Q What do you use it for?=Onu ne için kullanıyorsun?
+P Click on + isim + to + fiil|...-mek için ...-e tıkla|Dijital yönerge|Click on X to Y|V X T|Yönerge
+Click on/the link/to join.=Katılmak için bağlantıya tıkla.
+Click on/the word/to hear it.=Duymak için kelimeye tıkla.
+Press/this button/to record.=Kaydetmek için düğmeye bas.
+Tap/the icon/to open the menu.=Menüyü açmak için simgeye dokun.
+Scroll down/the page/to find the form.=Formu bulmak için sayfayı kaydır.
+N Don't click on unknown links.=Bilinmeyen bağlantılara tıklama.
+Q Where should I click?=Nereye tıklamalıyım?
+P It doesn't + fiil; it just ...|... -mez; sadece ...|Sınır belirtme|It doesn't X; it just Y|S V X|Teknoloji
+The tool/doesn't think;/it just predicts words.=Araç düşünmez; sadece kelime tahmin eder.
+The app/doesn't teach;/it just reminds you.=Uygulama öğretmez; sadece hatırlatır.
+The robot/doesn't understand;/it just follows code.=Robot anlamaz; kodu izler.
+The filter/doesn't remove everything;/it just reduces noise.=Filtre her şeyi silmez, gürültüyü azaltır.
+The score/doesn't show ability;/it just shows one test.=Puan yeteneği değil tek sınavı gösterir.
+N It doesn't work offline.=Çevrim dışı çalışmaz.
+Q Does it really understand?=Gerçekten anlıyor mu?
+P Before you share it, check + isim|Paylaşmadan önce ...-i kontrol et|Güvenli kullanım|Before you + fiil, check X|C V X|Güvenlik
+Before you share it,/check/the source.=Paylaşmadan önce kaynağı kontrol et.
+Before you send it,/check/the address.=Göndermeden önce adresi kontrol et.
+Before you install it,/read/the permissions.=Kurmadan önce izinleri oku.
+Before you sign up,/read/the privacy rules.=Üye olmadan önce gizlilik kurallarını oku.
+Before you print,/preview/the page.=Yazdırmadan önce önizle.
+N Don't share it before checking.=Kontrol etmeden paylaşma.
+Q Did you check before sending?=Göndermeden kontrol ettin mi?
+P The problem with X is that ...|X'in sorunu ...|Eleştiri|The problem with X is that|S V X|Eleştiri
+The problem with/free apps/is that they collect data.=Ücretsiz uygulamaların sorunu veri toplamaları.
+The problem with/this method/is that it takes time.=Yöntemin sorunu zaman alması.
+The problem with/online tests/is that students can cheat.=Çevrim içi sınavın sorunu kopya.
+The problem with/long slides/is that nobody reads them.=Uzun slaytı kimse okumaz.
+The danger of/AI answers/is that they sound certain.=YZ cevaplarının tehlikesi emin görünmeleri.
+N The problem isn't the screen itself.=Sorun ekranın kendisi değil.
+Q What is the problem with it?=Bunun sorunu ne?
+P X allows us to + fiil|X ... -memizi sağlar|Yarar anlatma|X allows us to + fiil|S V X|Teknoloji
+The software/allows us to/analyse data quickly.=Yazılım veriyi hızlı çözümlememizi sağlar.
+Video calls/allow us to/meet from anywhere.=Görüntülü arama her yerden buluşturur.
+The cloud/allows us to/share files.=Bulut dosya paylaşımını sağlar.
+This setting/allows you to/slow the audio.=Bu ayar sesi yavaşlatır.
+The system/allows users to/choose a voice.=Sistem ses seçtirir.
+N It doesn't allow us to edit the file.=Dosyayı düzenletmiyor.
+Q Does it allow offline use?=Çevrim dışı kullanıma izin veriyor mu?
+P Is there a way to + fiil?|...-menin bir yolu var mı?|Teknik yardım isteme|Is there a way to + fiil|C V X|Soru
+Is there a way to/change/the language?=Dili değiştirmenin yolu var mı?
+Is there a way to/save/my progress?=İlerlememi kaydedebilir miyim?
+Is there a way to/make/the text bigger?=Yazıyı büyütebilir miyim?
+Is there a way to/recover/deleted files?=Silinen dosyayı kurtarabilir miyim?
+Is there a way to/turn off/notifications?=Bildirimleri kapatabilir miyim?
+N There is no way to undo it.=Geri almanın yolu yok.
+Q Is there any way to fix this?=Bunu düzeltmenin yolu var mı?
+P I'm not very familiar with + isim|...-e pek aşina değilim|Bilgi sınırını söyleme|I'm not familiar with X|S V X|Akademik
+I'm/not very familiar with/this software.=Bu yazılıma pek aşina değilim.
+I'm/not familiar with/that study.=O çalışmayı bilmiyorum.
+I'm/quite familiar with/the framework.=Çerçeveyi oldukça iyi biliyorum.
+She's/familiar with/both methods.=İki yöntemi de biliyor.
+We're/not familiar with/the local rules.=Yerel kurallara aşina değiliz.
+N I haven't heard of it.=Onu duymadım.
+Q Are you familiar with this term?=Bu terimi biliyor musunuz?
+P Unless you + fiil, ... will ...|... -mezsen ... -ecek|Olumsuz koşul|Unless + cümle, cümle|C S V|Koşul
+Unless you save it,/you/will lose it.=Kaydetmezsen kaybedersin.
+Unless you update,/the app/will not open.=Güncellemezsen uygulama açılmaz.
+Unless we check,/errors/will remain.=Kontrol etmezsek hatalar kalır.
+Unless the internet works,/we/can't start.=İnternet olmazsa başlayamayız.
+Unless you log in,/your answers/won't sync.=Giriş yapmazsan cevaplar eşitlenmez.
+N I won't share it unless you agree.=Onaylamazsan paylaşmam.
+Q Will it work unless I install it?=Kurmazsam çalışır mı?
+P Technology has made it + sıfat-er + to + fiil|Teknoloji ...-meyi daha ... hâle getirdi|Değişim anlatma|X has made it easier to Y|S V X|Teknoloji
+Technology/has made it easier to/find information.=Teknoloji bilgiye ulaşmayı kolaylaştırdı.
+The internet/has made it possible to/learn at home.=İnternet evde öğrenmeyi mümkün kıldı.
+Phones/have made it harder to/concentrate.=Telefonlar odaklanmayı zorlaştırdı.
+AI/has made it faster to/draft texts.=YZ taslak yazmayı hızlandırdı.
+Maps apps/have made it simpler to/travel.=Harita uygulamaları seyahati kolaylaştırdı.
+N It hasn't made it easier to think.=Düşünmeyi kolaylaştırmadı.
+Q Has it made your job easier?=İşini kolaylaştırdı mı?
+@25
+P AI can help + kişi + fiil|YZ ...-in ...-mesine yardım edebilir|Olanak belirtme|AI can help X do Y|S V X|Yapay zekâ
+AI can help/teachers/prepare materials.=YZ öğretmenlerin materyal hazırlamasına yardım edebilir.
+AI can help/students/practise speaking.=YZ öğrencilerin konuşma çalışmasına yardım edebilir.
+AI can help/researchers/summarise articles.=YZ araştırmacıların makale özetlemesine yardım edebilir.
+AI may help/schools/identify needs.=YZ okulların ihtiyaç belirlemesine yardım edebilir.
+AI can help/me/find examples.=YZ örnek bulmama yardım edebilir.
+N AI can't replace human judgement.=YZ insan yargısının yerini tutamaz.
+Q Can AI help you learn?=YZ öğrenmene yardım edebilir mi?
+P X is trained on + veri|X ... ile eğitilir|Model açıklama|X is trained on Y|S V X|Edilgen
+The model/is trained on/large amounts of text.=Model çok miktarda metinle eğitilir.
+The system/was trained on/old data.=Sistem eski veriyle eğitildi.
+These tools/are trained on/human writing.=Araçlar insan yazısıyla eğitilir.
+An image model/is trained on/many pictures.=Görsel modeli çok resimle eğitilir.
+The recogniser/is trained on/many voices.=Tanıyıcı çok sesle eğitilir.
+N It isn't trained on our school data.=Okul verimizle eğitilmedi.
+Q What was it trained on?=Neyle eğitildi?
+P It sounds + sıfat, but it may be + sıfat|... görünür ama ... olabilir|Uyarı|It sounds X but may be Y|S V X|Yapay zekâ
+The answer/sounds confident,/but it may be wrong.=Cevap emin görünür ama yanlış olabilir.
+The text/looks correct,/but it may be invented.=Metin doğru görünür ama uydurma olabilir.
+The image/seems real,/but it may be fake.=Görsel gerçek görünür ama sahte olabilir.
+The source/looks official,/but it may not exist.=Kaynak resmî görünür ama var olmayabilir.
+The summary/seems complete,/but it may miss details.=Özet tam görünür ama ayrıntı atlayabilir.
+N Fluent doesn't mean accurate.=Akıcı olmak doğru olmak değildir.
+Q How do you know it is true?=Doğru olduğunu nereden biliyorsun?
+P I asked it to + fiil|Ondan ...-mesini istedim|Kullanımı anlatma|I asked X to + fiil|S V X|Yapay zekâ
+I/asked it to/explain the word.=Kelimeyi açıklamasını istedim.
+I/asked it to/give three examples.=Üç örnek vermesini istedim.
+We/asked the chatbot to/check our grammar.=Sohbet robotundan dil bilgimizi denetlemesini istedik.
+She/asked it to/make the text simpler.=Metni sadeleştirmesini istedi.
+He/told it to/use formal language.=Resmî dil kullanmasını söyledi.
+N I didn't ask it to write my essay.=Ödevimi yazmasını istemedim.
+Q What did you ask it to do?=Ondan ne istedin?
+P Instead of replacing X, AI should + fiil|X'in yerini almak yerine YZ ...-meli|Konum belirtme|Instead of replacing X, AI should Y|C S V|Görüş
+Instead of replacing teachers,/AI should/support them.=YZ öğretmenin yerini almak yerine onu desteklemeli.
+Instead of replacing thinking,/AI should/provoke it.=Düşünmenin yerine geçmek yerine onu tetiklemeli.
+Instead of replacing practice,/AI should/guide it.=Pratiğin yerine geçmek yerine yön vermeli.
+Instead of replacing feedback,/AI should/add to it.=Geri bildirimin yerine değil yanına gelmeli.
+Instead of replacing books,/AI should/complement them.=Kitabın yerine değil tamamlayıcısı olmalı.
+N AI shouldn't decide alone.=YZ tek başına karar vermemeli.
+Q Should AI replace exams?=YZ sınavların yerini almalı mı?
+P X raises questions about + isim|X ... hakkında soru işaretleri doğuruyor|Tartışma açma|X raises questions about Y|S V X|Akademik
+AI/raises questions about/privacy.=YZ mahremiyet soruları doğuruyor.
+This study/raises questions about/assessment.=Çalışma ölçmeye dair sorular doğuruyor.
+The tool/raises concerns about/bias.=Araç yanlılık kaygısı doğuruyor.
+Automation/raises issues of/responsibility.=Otomasyon sorumluluk meselesi doğuruyor.
+The data/raise doubts about/the claim.=Veri iddia hakkında şüphe doğuruyor.
+N It doesn't raise any problem here.=Burada sorun doğurmuyor.
+Q What questions does it raise?=Hangi soruları doğuruyor?
+P We can't assume that ...|... olduğunu varsayamayız|Temkinli akıl yürütme|We can't assume that + cümle|C S X|Akademik
+We can't assume that/students/know how AI works.=Öğrencilerin YZ'nin nasıl çalıştığını bildiğini varsayamayız.
+We can't assume that/the output/is neutral.=Çıktının tarafsız olduğunu varsayamayız.
+We can't assume that/everyone/has access.=Herkesin erişimi olduğunu varsayamayız.
+We shouldn't assume that/newer/means better.=Yeninin daha iyi olduğunu varsaymamalıyız.
+We can't take for granted that/teachers/feel ready.=Öğretmenlerin hazır hissettiğini kesin sayamayız.
+N I don't assume it is always right.=Hep doğru olduğunu varsaymam.
+Q Can we assume that?=Bunu varsayabilir miyiz?
+P If students use AI, they should + fiil|Öğrenciler YZ kullanırsa ...-meli|Kural koyma|If X, they should Y|C S V|Kural
+If students use AI,/they should/say so.=Öğrenciler YZ kullanırsa bunu belirtmeli.
+If students use AI,/they should/check the facts.=Bilgileri doğrulamalı.
+If you use it,/you should/keep your own voice.=Kendi üslubunu korumalısın.
+If teachers use it,/they should/protect data.=Öğretmenler veriyi korumalı.
+If a tool is new,/schools should/test it first.=Okullar önce sınamalı.
+N If you use it, don't enter private data.=Kullanırsan özel veri girme.
+Q What should they do if it is wrong?=Yanlışsa ne yapmalılar?
+P X is becoming part of + isim|X ...-in parçası hâline geliyor|Eğilim|is becoming part of|S V X|Yapay zekâ
+AI/is becoming part of/daily life.=YZ günlük yaşamın parçası oluyor.
+Chatbots/are becoming part of/homework.=Sohbet robotları ödevin parçası oluyor.
+Coding/is becoming part of/the curriculum.=Kodlama programın parçası oluyor.
+Online meetings/have become part of/our work.=Çevrim içi toplantı işimizin parçası oldu.
+Data skills/are becoming part of/literacy.=Veri becerisi okuryazarlığın parçası oluyor.
+N It hasn't become part of every school.=Her okulun parçası olmadı.
+Q Is it becoming part of your class?=Dersinin parçası oluyor mu?
+P To what extent + yardımcı + özne + fiil?|Ne ölçüde ...?|Akademik soru|To what extent do/does X Y|C S V|Soru
+To what extent/do teachers/use AI?=Öğretmenler YZ'yi ne ölçüde kullanıyor?
+To what extent/does it/affect learning?=Öğrenmeyi ne ölçüde etkiliyor?
+To what extent/are students/aware of bias?=Öğrenciler yanlılığın ne kadar farkında?
+To what extent/can we/trust the output?=Çıktıya ne kadar güvenebiliriz?
+To what extent/is training/effective?=Eğitim ne ölçüde etkili?
+N We don't know to what extent it helps.=Ne ölçüde yardım ettiğini bilmiyoruz.
+Q To what extent do you agree?=Ne ölçüde katılıyorsunuz?

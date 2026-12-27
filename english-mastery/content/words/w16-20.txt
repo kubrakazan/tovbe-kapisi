@@ -1,0 +1,159 @@
+# 15|Gelecek planları|Future plans
+plan|n|plan|Do you have any plans for tonight?|Bu akşam için planın var mı?|We made a study plan.|Bir çalışma planı yaptık.|make a plan;study plan|scheme|
+goal|n|hedef|My goal is to speak with confidence.|Hedefim güvenle konuşmak.|Set a small goal for each day.|Her gün için küçük bir hedef koy.|set a goal;achieve a goal|aim|
+dream|n|hayal, rüya|It is my dream to present abroad.|Yurt dışında sunum yapmak hayalim.|I had a strange dream.|Tuhaf bir rüya gördüm.|follow your dream;dream job||
+hope|v|ummak|I hope to see you there.|Seni orada görmeyi umuyorum.|We hope the weather stays good.|Havanın güzel kalmasını umuyoruz.|hope to;I hope so|wish|despair
+intend|v|niyet etmek|I intend to apply for a grant.|Bir burs için başvurmayı düşünüyorum.|What do you intend to do next?|Sırada ne yapmayı düşünüyorsun?|intend to|plan|
+prepare|v|hazırlamak, hazırlanmak|I'm preparing for the conference.|Konferansa hazırlanıyorum.|She prepared the materials carefully.|Materyalleri özenle hazırladı.|prepare for;well prepared|get ready|
+improve|v|geliştirmek|I want to improve my listening.|Dinlememi geliştirmek istiyorum.|Feedback helps us improve.|Geri bildirim gelişmemize yardım eder.|improve skills;greatly improve|enhance|worsen
+achieve|v|başarmak, ulaşmak|You can achieve this with practice.|Bunu pratikle başarabilirsin.|The class achieved good results.|Sınıf iyi sonuçlar elde etti.|achieve a goal;achieve success|accomplish|fail
+succeed|v|başarılı olmak|If you work hard, you will succeed.|Çok çalışırsan başarılı olursun.|She succeeded in publishing her article.|Makalesini yayımlatmayı başardı.|succeed in|thrive|fail
+opportunity|n|fırsat|This is a great opportunity.|Bu harika bir fırsat.|I had the opportunity to meet experts.|Uzmanlarla tanışma fırsatım oldu.|take the opportunity;job opportunity|chance|
+chance|n|şans, olasılık|Is there a chance of rain?|Yağmur ihtimali var mı?|Give me another chance.|Bana bir şans daha ver.|by chance;a good chance|possibility|
+apply|v|başvurmak; uygulamak|I will apply for a visa.|Vizeye başvuracağım.|We apply this method in class.|Bu yöntemi sınıfta uyguluyoruz.|apply for;apply to|use|
+application|n|başvuru; uygulama|My application was accepted.|Başvurum kabul edildi.|The application of AI in schools is growing.|Okullarda yapay zekâ uygulamaları artıyor.|job application;application form|request|
+accept|v|kabul etmek|They accepted my poster.|Posterimi kabul ettiler.|I can't accept this gift.|Bu hediyeyi kabul edemem.|accept an offer;widely accepted|agree to|reject
+invite|v|davet etmek|I'd like to invite you to dinner.|Seni akşam yemeğine davet etmek isterim.|We invited a researcher to speak.|Konuşması için bir araştırmacı davet ettik.|invite someone to;be invited|ask|
+attend|v|katılmak|I will attend the conference in April.|Nisanda konferansa katılacağım.|All teachers must attend the training.|Tüm öğretmenler eğitime katılmalı.|attend a meeting;attend a class|go to|miss
+join|v|katılmak (gruba)|Would you like to join us?|Bize katılmak ister misin?|He joined our research team.|Araştırma ekibimize katıldı.|join a club;join in|enter|leave
+organize|v|düzenlemek|We are organizing a workshop.|Bir atölye düzenliyoruz.|I need to organize my notes.|Notlarımı düzenlemem lazım.|organize an event;well organized|arrange|
+arrange|v|ayarlamak|Can we arrange a meeting?|Bir görüşme ayarlayabilir miyiz?|She arranged the chairs in a circle.|Sandalyeleri daire şeklinde dizdi.|arrange a meeting;arrange to|organize|
+save|v|biriktirmek; kaydetmek|I'm saving money for the trip.|Gezi için para biriktiriyorum.|Don't forget to save your file.|Dosyanı kaydetmeyi unutma.|save money;save time|keep|spend
+spend|v|harcamak; geçirmek|I spend an hour on vocabulary.|Kelimeye bir saat ayırıyorum.|We spent the weekend in Bursa.|Hafta sonunu Bursa'da geçirdik.|spend time;spend money|use|save
+continue|v|devam etmek|Please continue.|Lütfen devam edin.|I will continue studying after April.|Nisandan sonra da çalışmaya devam edeceğim.|continue to;continue doing|carry on|stop
+stop|v|durmak, bırakmak|Stop talking, please.|Konuşmayı bırakın lütfen.|I stopped drinking coffee at night.|Gece kahve içmeyi bıraktım.|stop doing;stop to do|quit|continue
+try|v|denemek, çalışmak|I'll try my best.|Elimden geleni yapacağım.|Try to speak without translating.|Çevirmeden konuşmaya çalış.|try to;try doing|attempt|
+might|v|-ebilir (olasılık)|It might rain later.|Sonra yağmur yağabilir.|I might present in the morning session.|Sabah oturumunda sunum yapabilirim.|might be;might have|may|
+probably|adv|muhtemelen|I'll probably stay at home.|Muhtemelen evde kalırım.|The talk will probably be short.|Konuşma büyük ihtimalle kısa olacak.|most probably|likely|unlikely
+definitely|adv|kesinlikle|I will definitely come.|Kesinlikle geleceğim.|That was definitely the best talk.|Kesinlikle en iyi konuşmaydı.|definitely not|certainly|possibly
+maybe|adv|belki|Maybe we can meet on Friday.|Belki cuma buluşabiliriz.|Maybe I should speak more slowly.|Belki daha yavaş konuşmalıyım.|maybe later|perhaps|
+perhaps|adv|belki (resmî)|Perhaps you are right.|Belki haklısınız.|Perhaps we could discuss this later.|Belki bunu sonra konuşabiliriz.|perhaps not|maybe|
+certainly|adv|elbette|Certainly, I can help you.|Elbette, yardımcı olabilirim.|This will certainly take time.|Bu kesinlikle zaman alacak.|almost certainly|surely|
+possible|adj|mümkün|Is it possible to change the date?|Tarihi değiştirmek mümkün mü?|Speak as much as possible.|Mümkün olduğunca çok konuş.|as soon as possible;possible to|feasible|impossible
+necessary|adj|gerekli|Is a visa necessary?|Vize gerekli mi?|It is not necessary to be perfect.|Mükemmel olmak gerekmiyor.|if necessary;necessary for|essential|unnecessary
+ready|adj|hazır|Are you ready?|Hazır mısın?|My poster is almost ready.|Posterim neredeyse hazır.|get ready;ready for|prepared|
+sure|adj|emin|Are you sure?|Emin misin?|I'm not sure what this means.|Bunun ne demek olduğundan emin değilim.|sure about;make sure|certain|unsure
+excited|adj|heyecanlı|I'm excited about the trip.|Gezi için heyecanlıyım.|The students were excited about the project.|Öğrenciler proje için heyecanlıydı.|excited about|thrilled|bored
+forward|adv|ileri|We are moving forward.|İlerliyoruz.|I look forward to hearing from you.|Sizden haber bekliyorum.|look forward to;step forward|ahead|back
+promise|v|söz vermek|I promise to call you.|Seni arayacağıma söz veriyorum.|The new tool promises faster feedback.|Yeni araç daha hızlı geri bildirim vadediyor.|keep a promise;make a promise|pledge|
+suggest|v|önermek|I suggest we start now.|Hemen başlamamızı öneriyorum.|The results suggest a positive effect.|Sonuçlar olumlu bir etkiye işaret ediyor.|suggest doing;suggest that|propose|
+career|n|kariyer, meslek hayatı|She had a long teaching career.|Uzun bir öğretmenlik kariyeri oldu.|I want to develop my academic career.|Akademik kariyerimi geliştirmek istiyorum.|career goal;academic career|profession|
+# 16|Görüş bildirme|Giving opinions
+opinion|n|görüş, fikir|What is your opinion?|Senin fikrin ne?|In my opinion, practice is essential.|Bence pratik şart.|in my opinion;public opinion|view|fact
+idea|n|fikir|That's a good idea.|İyi fikir.|I have no idea where it is.|Nerede olduğuna dair hiçbir fikrim yok.|great idea;no idea|thought|
+agree|v|katılmak (fikre)|I agree with you.|Sana katılıyorum.|We all agreed on the date.|Hepimiz tarihte anlaştık.|agree with;agree on|accept|disagree
+disagree|v|katılmamak|I'm afraid I disagree.|Korkarım katılmıyorum.|Experts disagree about the effects.|Uzmanlar etkiler konusunda hemfikir değil.|strongly disagree|differ|agree
+believe|v|inanmak|I believe every child can learn.|Her çocuğun öğrenebileceğine inanıyorum.|I can't believe it!|İnanamıyorum!|believe in;hard to believe|trust|doubt
+prefer|v|tercih etmek|I prefer tea to coffee.|Çayı kahveye tercih ederim.|Would you prefer to sit here?|Burada oturmayı tercih eder misiniz?|prefer to;prefer doing|favor|
+reason|n|neden, sebep|What is the reason?|Sebebi ne?|There are three reasons for this.|Bunun üç nedeni var.|for this reason;main reason|cause|
+because|conj|çünkü|I study English because I need it.|İngilizce çalışıyorum çünkü ihtiyacım var.|We stayed home because it was raining.|Yağmur yağdığı için evde kaldık.|because of|since|
+however|adv|ancak, bununla birlikte|The test was hard. However, I passed.|Sınav zordu ama geçtim.|The method is useful; however, it takes time.|Yöntem yararlı, ancak zaman alıyor.|however much|nevertheless|
+although|conj|-e rağmen|Although I was tired, I studied.|Yorgun olmama rağmen çalıştım.|Although the sample is small, the results are interesting.|Örneklem küçük olsa da sonuçlar ilginç.|even although|though|
+so|conj|bu yüzden|It was late, so we left.|Geç olmuştu, o yüzden çıktık.|I was nervous, so I practised more.|Gergindim, bu yüzden daha çok prova yaptım.|so that;or so|therefore|
+also|adv|ayrıca, de/da|I also speak a little German.|Ayrıca biraz Almanca konuşuyorum.|The tool also gives feedback.|Araç aynı zamanda geri bildirim veriyor.|not only but also|too|
+too|adv|de/da; fazla|I like it too.|Ben de beğendim.|This text is too long for beginners.|Bu metin yeni başlayanlar için fazla uzun.|too much;me too|also|
+enough|adv|yeterince|Is this room big enough?|Bu oda yeterince büyük mü?|I don't have enough time.|Yeterli zamanım yok.|good enough;enough time|sufficiently|insufficiently
+really|adv|gerçekten|I really like your idea.|Fikrini gerçekten beğendim.|Is that really true?|Bu gerçekten doğru mu?|not really|truly|
+actually|adv|aslında|Actually, I'm a teacher.|Aslında ben öğretmenim.|It was actually easier than I expected.|Beklediğimden aslında daha kolaydı.|actually happen|in fact|
+especially|adv|özellikle|I like fruit, especially cherries.|Meyve severim, özellikle kiraz.|Listening is hard, especially with fast speakers.|Dinlemek zor, özellikle hızlı konuşanlarla.|especially when|particularly|
+generally|adv|genel olarak|Generally, students enjoy group work.|Genel olarak öğrenciler grup çalışmasını sever.|I generally agree with the authors.|Yazarlara genel olarak katılıyorum.|generally speaking|usually|
+useful|adj|yararlı|This app is very useful.|Bu uygulama çok yararlı.|She gave me some useful advice.|Bana yararlı tavsiyeler verdi.|useful for;find useful|helpful|useless
+interesting|adj|ilginç|What an interesting question!|Ne ilginç bir soru!|I found your poster very interesting.|Posterinizi çok ilginç buldum.|interesting point|fascinating|boring
+boring|adj|sıkıcı|The film was boring.|Film sıkıcıydı.|Repetition doesn't have to be boring.|Tekrar sıkıcı olmak zorunda değil.|boring lesson|dull|interesting
+better|adj|daha iyi|I feel better today.|Bugün daha iyiyim.|Practice makes my pronunciation better.|Pratik telaffuzumu iyileştiriyor.|better than;get better|superior|worse
+worse|adj|daha kötü|The traffic is worse today.|Trafik bugün daha kötü.|Things could be worse.|Daha kötü olabilirdi.|get worse;worse than||better
+best|adj|en iyi|This is the best café in town.|Burası şehrin en iyi kafesi.|What is the best way to learn words?|Kelime öğrenmenin en iyi yolu nedir?|the best way;do your best|finest|worst
+advantage|n|avantaj|One advantage is the low cost.|Bir avantajı düşük maliyet.|Take advantage of the library.|Kütüphaneden yararlan.|take advantage of;main advantage|benefit|disadvantage
+disadvantage|n|dezavantaj|The main disadvantage is time.|Ana dezavantaj zaman.|Some students are at a disadvantage.|Bazı öğrenciler dezavantajlı durumda.|at a disadvantage|drawback|advantage
+benefit|n|yarar, fayda|Reading has many benefits.|Okumanın birçok faydası var.|The benefits outweigh the risks.|Yararları risklerinden ağır basıyor.|health benefit;benefit from|advantage|harm
+compare|v|karşılaştırmak|Compare these two pictures.|Bu iki resmi karşılaştırın.|The study compares two teaching methods.|Çalışma iki öğretim yöntemini karşılaştırıyor.|compare with;compared to|contrast|
+difference|n|fark|What's the difference?|Farkı ne?|Teachers can make a big difference.|Öğretmenler büyük fark yaratabilir.|make a difference;tell the difference|distinction|similarity
+similar|adj|benzer|Our ideas are similar.|Fikirlerimiz benzer.|The two groups had similar scores.|İki grubun puanları benzerdi.|similar to|alike|different
+different|adj|farklı|Every class is different.|Her sınıf farklıdır.|This is different from what I expected.|Bu beklediğimden farklı.|different from|distinct|same
+same|adj|aynı|We are in the same school.|Aynı okuldayız.|The results were not the same.|Sonuçlar aynı değildi.|the same as;at the same time|identical|different
+example|n|örnek|Can you give an example?|Örnek verebilir misin?|For example, we use games.|Örneğin oyun kullanıyoruz.|for example;a good example|instance|
+fact|n|gerçek, olgu|This is a fact, not an opinion.|Bu bir görüş değil, olgu.|In fact, the opposite is true.|Aslında tam tersi doğru.|in fact;as a matter of fact|truth|fiction
+true|adj|doğru, gerçek|Is that true?|Bu doğru mu?|The same is true for adults.|Aynısı yetişkinler için de geçerli.|true story;come true|correct|false
+false|adj|yanlış, sahte|The statement is false.|İfade yanlış.|False information spreads quickly.|Yanlış bilgi hızla yayılır.|true or false;false information|untrue|true
+point|n|nokta, husus|That's a good point.|Bu iyi bir nokta.|What is the main point of the talk?|Konuşmanın ana fikri ne?|point of view;main point||
+discuss|v|tartışmak, görüşmek|Let's discuss this tomorrow.|Bunu yarın görüşelim.|We discussed the findings in groups.|Bulguları gruplarda tartıştık.|discuss a topic;discuss with|talk about|
+argue|v|savunmak; tartışmak (kavga)|The authors argue that AI literacy matters.|Yazarlar YZ okuryazarlığının önemli olduğunu savunuyor.|The children argued about the game.|Çocuklar oyun yüzünden tartıştı.|argue that;argue with|claim|agree
+# 17|Problem çözme|Solving problems
+solve|v|çözmek|We solved the problem together.|Sorunu birlikte çözdük.|Students solve puzzles in pairs.|Öğrenciler bulmacaları ikişerli çözer.|solve a problem|resolve|
+solution|n|çözüm|There is no easy solution.|Kolay bir çözüm yok.|We found a creative solution.|Yaratıcı bir çözüm bulduk.|find a solution|answer|problem
+issue|n|mesele, sorun|Privacy is an important issue.|Mahremiyet önemli bir mesele.|There was a technical issue with the screen.|Ekranla ilgili teknik bir sorun vardı.|technical issue;raise an issue|matter|
+trouble|n|dert, güçlük|I have trouble understanding fast speech.|Hızlı konuşmayı anlamakta zorlanıyorum.|The children got into trouble.|Çocukların başı derde girdi.|have trouble;in trouble|difficulty|
+difficulty|n|güçlük|She has difficulty with pronunciation.|Telaffuzda güçlük çekiyor.|We finished without difficulty.|Zorlanmadan bitirdik.|have difficulty;with difficulty|trouble|ease
+challenge|n|zorluk, meydan okuma|Listening is my biggest challenge.|En büyük zorluğum dinleme.|I accept the challenge.|Meydan okumayı kabul ediyorum.|face a challenge;big challenge|difficulty|
+manage|v|başarmak, idare etmek|I managed to finish on time.|Zamanında bitirmeyi başardım.|Good teachers manage time well.|İyi öğretmenler zamanı iyi yönetir.|manage to;manage time|handle|fail
+fix|v|onarmak, düzeltmek|Can you fix the printer?|Yazıcıyı tamir edebilir misin?|I fixed the errors in my slides.|Slaytlarımdaki hataları düzelttim.|fix a problem;fix an error|repair|break
+check|v|kontrol etmek|Please check your answers.|Lütfen cevaplarınızı kontrol edin.|Always check the source.|Kaynağı mutlaka kontrol et.|check in;double check|verify|
+change|v|değiştirmek|Can I change my appointment?|Randevumu değiştirebilir miyim?|The internet changed how we learn.|İnternet öğrenme biçimimizi değiştirdi.|change your mind;change clothes|alter|keep
+repair|v|onarmak|They repaired the air conditioner.|Klimayı onardılar.|The roof needs to be repaired.|Çatının onarılması gerek.|repair a car|mend|damage
+damage|n|hasar|The storm caused some damage.|Fırtına biraz hasara yol açtı.|There was no serious damage.|Ciddi hasar yoktu.|cause damage|harm|repair
+avoid|v|kaçınmak|Avoid translating every word.|Her kelimeyi çevirmekten kaçın.|We leave early to avoid traffic.|Trafikten kaçınmak için erken çıkarız.|avoid doing;avoid mistakes|prevent|face
+prevent|v|önlemek|Sleep can prevent tiredness.|Uyku yorgunluğu önleyebilir.|Clear rules prevent confusion.|Net kurallar karışıklığı önler.|prevent from|stop|cause
+cause|v|neden olmak|Heavy rain caused delays.|Şiddetli yağmur gecikmelere yol açtı.|What caused the change?|Değişime ne sebep oldu?|cause a problem|lead to|prevent
+result|n|sonuç|The results were surprising.|Sonuçlar şaşırtıcıydı.|As a result, we changed the plan.|Sonuç olarak planı değiştirdik.|as a result;exam results|outcome|cause
+advice|n|tavsiye|Can you give me some advice?|Bana tavsiye verebilir misin?|I followed her advice.|Tavsiyesine uydum.|a piece of advice;take advice|suggestion|
+should|v|-meli (tavsiye)|You should sleep more.|Daha çok uyumalısın.|What should I do next?|Sırada ne yapmalıyım?|you should;should have|ought to|
+must|v|-meli (zorunluluk)|You must wear a badge.|Yaka kartı takmalısın.|I must finish this today.|Bunu bugün bitirmeliyim.|must be;must not|have to|
+have to|phr|zorunda olmak|I have to go now.|Şimdi gitmem gerekiyor.|Do we have to register?|Kayıt olmak zorunda mıyız?|have to do|need to|
+can|v|-ebilmek|I can read English quite well.|İngilizceyi oldukça iyi okuyabiliyorum.|Can you help me with this form?|Bu formda bana yardım edebilir misin?|can I;as soon as you can|be able to|cannot
+could|v|-ebilirdi; rica|Could you speak more slowly?|Daha yavaş konuşabilir misiniz?|When I was a child, I could swim well.|Çocukken iyi yüzebiliyordum.|could you;could have|might|
+would|v|-erdi; kibar istek|I would like a coffee.|Bir kahve rica ediyorum.|Would you mind closing the door?|Kapıyı kapatır mısınız?|would like;would rather||
+may|v|-ebilir (izin)|May I come in?|Girebilir miyim?|The results may differ in other schools.|Sonuçlar başka okullarda farklı olabilir.|may I;may be|might|
+able|adj|-ebilen|Will you be able to come?|Gelebilecek misin?|I want to be able to discuss research.|Araştırma tartışabilmek istiyorum.|be able to|capable|unable
+decision|n|karar|It was a good decision.|İyi bir karardı.|We need to make a decision today.|Bugün karar vermemiz gerekiyor.|make a decision;final decision|choice|
+option|n|seçenek|We have two options.|İki seçeneğimiz var.|Online study is another option.|Çevrim içi çalışma bir başka seçenek.|best option;other options|choice|
+choice|n|tercih, seçim|You made the right choice.|Doğru seçimi yaptın.|Students like having a choice.|Öğrenciler seçim hakkı olmasını sever.|make a choice;first choice|option|
+step|n|adım|Take it one step at a time.|Adım adım ilerle.|The first step is to listen.|İlk adım dinlemek.|first step;step by step|stage|
+method|n|yöntem|This method works well for vocabulary.|Bu yöntem kelime için iyi işliyor.|We need a better method.|Daha iyi bir yönteme ihtiyacımız var.|teaching method;research method|technique|
+way|n|yol, biçim|This is the best way.|En iyi yol bu.|There are many ways to learn.|Öğrenmenin birçok yolu var.|by the way;in this way|manner|
+support|v|desteklemek|My family supports me.|Ailem beni destekliyor.|Pictures support understanding.|Görseller anlamayı destekler.|support an idea;support students|back|oppose
+share|v|paylaşmak|Let's share our ideas.|Fikirlerimizi paylaşalım.|I shared the file with my group.|Dosyayı grubumla paylaştım.|share with;share an experience|divide|keep
+borrow|v|ödünç almak|Can I borrow your charger?|Şarj aletini ödünç alabilir miyim?|I borrowed a book from the library.|Kütüphaneden kitap ödünç aldım.|borrow money;borrow a book||lend
+lend|v|ödünç vermek|Can you lend me a pen?|Bana kalem verir misin?|The library lends tablets to students.|Kütüphane öğrencilere tablet ödünç veriyor.|lend money;lend a hand|loan|borrow
+urgent|adj|acil|I have an urgent question.|Acil bir sorum var.|This email is not urgent.|Bu e-posta acil değil.|urgent need;urgent message|pressing|
+serious|adj|ciddi|It is not a serious problem.|Ciddi bir sorun değil.|Are you serious?|Ciddi misin?|serious problem;take seriously|grave|minor
+careful|adj|dikkatli|Be careful with the screen.|Ekrana dikkat et.|A careful reading shows the difference.|Dikkatli bir okuma farkı gösterir.|be careful;careful about|cautious|careless
+# 18|Duygular|Feelings
+feeling|n|duygu, his|I have a good feeling about this.|Bunun için içimde iyi bir his var.|It is hard to express feelings in another language.|Duyguları başka bir dilde ifade etmek zor.|hurt feelings;a feeling of|emotion|
+sad|adj|üzgün|Why are you sad?|Neden üzgünsün?|It was a sad story.|Hüzünlü bir hikâyeydi.|feel sad;sad news|unhappy|happy
+angry|adj|kızgın|He was angry about the delay.|Gecikmeye kızdı.|Please don't be angry with me.|Lütfen bana kızma.|angry with;angry about|mad|calm
+worried|adj|endişeli|I'm worried about my accent.|Aksanım için endişeliyim.|Her parents were worried.|Annesiyle babası endişeliydi.|worried about|anxious|relaxed
+nervous|adj|gergin, heyecanlı|I get nervous before presentations.|Sunumlardan önce gerilirim.|He gave a nervous smile.|Gergin bir gülümseme verdi.|feel nervous;nervous about|tense|calm
+calm|adj|sakin|Stay calm and speak slowly.|Sakin kal ve yavaş konuş.|The sea was calm.|Deniz sakindi.|keep calm;calm down|peaceful|nervous
+relaxed|adj|rahat, gevşemiş|I feel relaxed after a walk.|Yürüyüşten sonra rahatlarım.|Relaxed students speak more.|Rahat öğrenciler daha çok konuşur.|feel relaxed|at ease|stressed
+confident|adj|kendine güvenen|I want to feel confident when speaking.|Konuşurken kendime güvenmek istiyorum.|She is a confident presenter.|Kendinden emin bir sunucu.|confident about;feel confident|self-assured|shy
+shy|adj|utangaç|I was shy as a child.|Çocukken utangaçtım.|Shy students need more time.|Utangaç öğrenciler daha fazla zamana ihtiyaç duyar.|too shy to|timid|confident
+proud|adj|gururlu|I'm proud of you.|Seninle gurur duyuyorum.|We are proud of our students.|Öğrencilerimizle gurur duyuyoruz.|proud of||ashamed
+surprised|adj|şaşırmış|I was surprised by the news.|Habere şaşırdım.|Don't be surprised if it takes time.|Zaman alırsa şaşırma.|surprised by;surprised to see|amazed|
+afraid|adj|korkmuş|I'm afraid of speaking in public.|Topluluk önünde konuşmaktan korkuyorum.|I'm afraid we are closed.|Maalesef kapalıyız.|afraid of;I'm afraid|scared|brave
+brave|adj|cesur|It was brave of you to ask.|Sorman cesurcaydı.|Be brave and try to answer.|Cesur ol ve cevap vermeyi dene.|brave decision|courageous|afraid
+bored|adj|sıkılmış|The students look bored.|Öğrenciler sıkılmış görünüyor.|I get bored with long lectures.|Uzun derslerden sıkılırım.|bored with|uninterested|excited
+interested|adj|ilgili, meraklı|I'm interested in AI literacy.|Yapay zekâ okuryazarlığıyla ilgileniyorum.|Are you interested in joining?|Katılmakla ilgilenir misin?|interested in|curious|indifferent
+curious|adj|meraklı|Children are naturally curious.|Çocuklar doğal olarak meraklıdır.|I'm curious about your results.|Sonuçlarınızı merak ediyorum.|curious about|inquisitive|uninterested
+motivated|adj|motive, istekli|I feel motivated today.|Bugün kendimi istekli hissediyorum.|Motivated learners practise more.|Motive öğrenciler daha çok pratik yapar.|highly motivated|keen|unmotivated
+frustrated|adj|hayal kırıklığı yaşayan|I get frustrated when I can't understand.|Anlayamayınca sinirim bozuluyor.|He felt frustrated with the software.|Yazılım onu bunalttı.|feel frustrated;frustrated with|annoyed|satisfied
+satisfied|adj|memnun|I'm satisfied with my progress.|İlerlememden memnunum.|The customer was not satisfied.|Müşteri memnun değildi.|satisfied with|content|dissatisfied
+disappointed|adj|hayal kırıklığına uğramış|I was disappointed with the result.|Sonuç beni hayal kırıklığına uğrattı.|Don't be disappointed if you make mistakes.|Hata yaparsan üzülme.|disappointed with|let down|pleased
+pleased|adj|memnun, hoşnut|I'm pleased to meet you.|Tanıştığımıza memnun oldum.|We were pleased with the feedback.|Geri bildirimden memnun kaldık.|pleased with;pleased to|glad|disappointed
+lonely|adj|yalnız (hisseden)|He felt lonely in the new city.|Yeni şehirde yalnız hissetti.|Online learners can feel lonely.|Çevrim içi öğrenenler yalnız hissedebilir.|feel lonely|isolated|
+alone|adv|yalnız, tek başına|I live alone.|Yalnız yaşıyorum.|You are not alone in this.|Bu konuda yalnız değilsin.|leave alone;all alone|by yourself|together
+smile|v|gülümsemek|She smiled at me.|Bana gülümsedi.|Smile and take a breath before you start.|Başlamadan gülümse ve nefes al.|smile at;a big smile|grin|frown
+laugh|v|gülmek|We laughed a lot.|Çok güldük.|Nobody will laugh at your accent.|Kimse aksanına gülmeyecek.|laugh at;make someone laugh|giggle|cry
+cry|v|ağlamak|The baby cried all night.|Bebek bütün gece ağladı.|She almost cried with happiness.|Mutluluktan neredeyse ağlayacaktı.|cry out;start to cry|weep|laugh
+worry|v|endişelenmek|Don't worry about small mistakes.|Küçük hatalar için endişelenme.|I worry about my students.|Öğrencilerim için kaygılanırım.|worry about;don't worry|fret|relax
+relax|v|rahatlamak|I relax by reading.|Okuyarak rahatlarım.|Relax your shoulders when you speak.|Konuşurken omuzlarını gevşet.|relax at home|unwind|stress
+care|v|umursamak, önemsemek|I care about my students.|Öğrencilerimi önemsiyorum.|I don't care about the price.|Fiyat umurumda değil.|care about;take care of|mind|ignore
+mind|v|sakınca görmek|Do you mind if I sit here?|Buraya otursam sakıncası var mı?|I don't mind waiting.|Beklemek sorun değil.|never mind;do you mind|object|
+mood|n|ruh hâli|I'm in a good mood.|Keyfim yerinde.|Music changes my mood.|Müzik ruh hâlimi değiştirir.|good mood;in the mood for|temper|
+emotion|n|duygu|Voice carries emotion.|Ses duygu taşır.|Emotions affect memory.|Duygular belleği etkiler.|strong emotion;express emotions|feeling|
+fear|n|korku|I want to overcome my fear of speaking.|Konuşma korkumu yenmek istiyorum.|There is no reason for fear.|Korkmak için sebep yok.|fear of;overcome fear|anxiety|courage
+joy|n|sevinç|The children jumped for joy.|Çocuklar sevinçten zıpladı.|There is joy in learning.|Öğrenmekte neşe vardır.|full of joy;jump for joy|delight|sorrow
+patient|adj|sabırlı|Please be patient with me.|Lütfen bana karşı sabırlı ol.|A patient teacher listens first.|Sabırlı öğretmen önce dinler.|be patient;patient with|tolerant|impatient
+polite|adj|kibar|It is polite to say thank you.|Teşekkür etmek kibarlıktır.|He sent a polite email.|Kibar bir e-posta gönderdi.|polite request|courteous|rude
+rude|adj|kaba|It's rude to interrupt.|Söz kesmek kabalıktır.|I didn't mean to be rude.|Kabalık etmek istemedim.|rude to;rude behaviour|impolite|polite
+honest|adj|dürüst|To be honest, I was nervous.|Açıkçası gergindim.|We need honest feedback.|Dürüst geri bildirime ihtiyacımız var.|to be honest;honest opinion|truthful|dishonest
+enthusiastic|adj|hevesli|She is an enthusiastic teacher.|Hevesli bir öğretmen.|The audience was very enthusiastic.|Dinleyiciler çok coşkuluydu.|enthusiastic about|keen|indifferent

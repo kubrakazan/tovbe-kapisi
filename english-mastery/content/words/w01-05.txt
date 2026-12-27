@@ -1,0 +1,203 @@
+# 1|Tanışma ve kimlik|Meeting people and identity
+hello|phr|merhaba|Hello, my name is Elif.|Merhaba, benim adım Elif.|She said hello to everyone.|Herkese merhaba dedi.|say hello;hello there|hi|goodbye
+goodbye|phr|hoşça kal|Goodbye, see you tomorrow.|Hoşça kal, yarın görüşürüz.|He waved goodbye at the door.|Kapıda el sallayıp veda etti.|say goodbye;wave goodbye|bye|hello
+name|n|ad, isim|My name is Deniz.|Benim adım Deniz.|Could you spell your name, please?|Adınızı kodlayabilir misiniz lütfen?|first name;last name;full name||
+surname|n|soyadı|Her surname is Yilmaz.|Soyadı Yılmaz.|Please write your surname in capital letters.|Lütfen soyadınızı büyük harflerle yazın.|write your surname;maiden name|last name|
+introduce|v|tanıştırmak, tanıtmak|Let me introduce myself.|Kendimi tanıtayım.|She introduced me to her colleagues.|Beni iş arkadaşlarıyla tanıştırdı.|introduce yourself;introduce someone to|present|
+meet|v|tanışmak, buluşmak|Nice to meet you.|Tanıştığımıza memnun oldum.|We meet for coffee on Fridays.|Cuma günleri kahve için buluşuyoruz.|meet a friend;nice to meet you|get together|
+friend|n|arkadaş|Ayse is my best friend.|Ayşe benim en yakın arkadaşım.|I made a new friend at the course.|Kursta yeni bir arkadaş edindim.|best friend;make friends;old friend|pal|enemy
+neighbor|n|komşu|Our neighbor is very kind.|Komşumuz çok nazik.|I asked my neighbor for some sugar.|Komşumdan biraz şeker istedim.|next-door neighbor;good neighbor||
+country|n|ülke|Turkey is a beautiful country.|Türkiye güzel bir ülke.|Which country are you from?|Hangi ülkedensiniz?|home country;foreign country|nation|
+city|n|şehir|Istanbul is a big city.|İstanbul büyük bir şehir.|I live in a small city near the sea.|Denize yakın küçük bir şehirde yaşıyorum.|city center;capital city|town|village
+language|n|dil|English is an international language.|İngilizce uluslararası bir dildir.|I want to learn a new language.|Yeni bir dil öğrenmek istiyorum.|foreign language;native language;language course|tongue|
+nationality|n|uyruk, milliyet|What is your nationality?|Uyruğunuz nedir?|People of many nationalities live here.|Burada birçok milletten insan yaşıyor.|dual nationality;Turkish nationality|citizenship|
+age|n|yaş|My son started school at the age of six.|Oğlum altı yaşında okula başladı.|Age is not important for learning.|Öğrenmek için yaş önemli değildir.|at the age of;the same age||
+job|n|iş, meslek|I love my job.|İşimi seviyorum.|She is looking for a new job.|Yeni bir iş arıyor.|find a job;full-time job;part-time job|work|
+address|n|adres|What is your email address?|E-posta adresin nedir?|Please write your address here.|Lütfen adresinizi buraya yazın.|email address;home address||
+phone number|n|telefon numarası|Can I have your phone number?|Telefon numaranızı alabilir miyim?|I saved her phone number.|Onun telefon numarasını kaydettim.|mobile phone number;give your phone number||
+married|adj|evli|My sister is married.|Kız kardeşim evli.|They got married in June.|Haziranda evlendiler.|get married;married couple||single
+single|adj|bekâr; tek|He is still single.|Hâlâ bekâr.|I did not say a single word.|Tek bir kelime bile etmedim.|single person;single room|unmarried|married
+speak|v|konuşmak|I speak Turkish and some English.|Türkçe ve biraz İngilizce konuşuyorum.|Could you speak more slowly?|Daha yavaş konuşabilir misiniz?|speak English;speak slowly;speak up|talk|
+understand|v|anlamak|I don't understand this word.|Bu kelimeyi anlamıyorum.|Do you understand what I mean?|Ne demek istediğimi anlıyor musun?|understand clearly;easy to understand|comprehend|misunderstand
+repeat|v|tekrar etmek|Could you repeat that, please?|Tekrar edebilir misiniz lütfen?|Listen and repeat the sentence.|Cümleyi dinleyin ve tekrar edin.|repeat after me;repeat a question|say again|
+spell|v|harf harf söylemek, yazmak|How do you spell it?|Nasıl yazılıyor?|I can't spell this word correctly.|Bu kelimeyi doğru yazamıyorum.|spell a name;spell correctly||
+mean|v|anlamına gelmek|What does this word mean?|Bu kelime ne demek?|I mean the blue one.|Mavi olanı kastediyorum.|what do you mean;mean a lot|signify|
+question|n|soru|May I ask a question?|Bir soru sorabilir miyim?|That is a very good question.|Bu çok güzel bir soru.|ask a question;answer a question|query|answer
+answer|n|cevap|I don't know the answer.|Cevabı bilmiyorum.|Please answer my email.|Lütfen e-postama cevap ver.|the right answer;short answer|reply|question
+please|adv|lütfen|Please sit down.|Lütfen oturun.|Can I have some water, please?|Biraz su alabilir miyim lütfen?|yes please;please wait|kindly|
+thank you|phr|teşekkür ederim|Thank you for your help.|Yardımın için teşekkür ederim.|No, thank you, I'm fine.|Hayır, teşekkürler, böyle iyiyim.|thank you very much;thank you for coming|thanks|
+sorry|adj|üzgün; özür dilerim|I'm sorry I'm late.|Geç kaldığım için özür dilerim.|I am sorry to hear that.|Bunu duyduğuma üzüldüm.|sorry for;feel sorry|apologetic|
+excuse me|phr|affedersiniz|Excuse me, where is the station?|Affedersiniz, istasyon nerede?|Excuse me, may I pass?|İzninizle geçebilir miyim?|excuse me please|pardon|
+welcome|adj|hoş geldiniz|Welcome to our home.|Evimize hoş geldiniz.|You're welcome, it was nothing.|Rica ederim, önemli değil.|welcome to;warm welcome;you're welcome||unwelcome
+good morning|phr|günaydın|Good morning, everyone.|Herkese günaydın.|She always says good morning with a smile.|Her zaman gülümseyerek günaydın der.|say good morning|morning|good night
+good night|phr|iyi geceler|Good night and sleep well.|İyi geceler, iyi uykular.|He kissed the children good night.|Çocukları iyi geceler diye öptü.|say good night;kiss good night||good morning
+see you later|phr|sonra görüşürüz|I have to go, see you later.|Gitmem lazım, sonra görüşürüz.|See you later at the library.|Sonra kütüphanede görüşürüz.|see you soon;see you tomorrow|bye for now|
+how are you|phr|nasılsın|Hi Can, how are you?|Merhaba Can, nasılsın?|How are you feeling today?|Bugün kendini nasıl hissediyorsun?|how are you doing;how have you been|how's it going|
+fine|adj|iyi|I'm fine, thank you.|İyiyim, teşekkürler.|Friday is fine for me.|Cuma benim için uygun.|fine with me;feel fine|well|
+happy|adj|mutlu|I'm happy to meet you.|Seninle tanıştığıma sevindim.|The children look happy.|Çocuklar mutlu görünüyor.|happy birthday;happy to help|glad|unhappy
+teacher|n|öğretmen|I am a teacher.|Ben öğretmenim.|Our teacher explains everything clearly.|Öğretmenimiz her şeyi açıkça anlatır.|English teacher;head teacher|instructor|student
+student|n|öğrenci|She is a university student.|O bir üniversite öğrencisi.|My students ask great questions.|Öğrencilerim harika sorular sorar.|high school student;graduate student|learner|teacher
+live|v|yaşamak, oturmak|Where do you live?|Nerede oturuyorsun?|I live with my family.|Ailemle yaşıyorum.|live in a city;live alone|reside|
+from|prep|-den, -dan|I am from Ankara.|Ankaralıyım.|The letter is from my cousin.|Mektup kuzenimden.|come from;from Monday to Friday||to
+# 2|Aile ve insanlar|Family and people
+family|n|aile|I have a small family.|Küçük bir ailem var.|We spend Sundays with the family.|Pazar günlerini ailecek geçiririz.|family member;family dinner|household|
+mother|n|anne|My mother is a nurse.|Annem hemşire.|She is a mother of two children.|İki çocuk annesi.|single mother;mother tongue|mom|father
+father|n|baba|My father likes gardening.|Babam bahçe işlerini sever.|He became a father last year.|Geçen yıl baba oldu.|like father like son;new father|dad|mother
+parents|n|anne baba|My parents live in Izmir.|Annemle babam İzmir'de yaşıyor.|Parents should read to their children.|Ebeveynler çocuklarına kitap okumalı.|my parents' house;parents' meeting||children
+brother|n|erkek kardeş|I have one older brother.|Bir ağabeyim var.|My little brother is noisy.|Küçük erkek kardeşim gürültücü.|older brother;younger brother||sister
+sister|n|kız kardeş|My sister studies medicine.|Ablam tıp okuyor.|Do you have any sisters?|Hiç kız kardeşin var mı?|older sister;twin sister||brother
+son|n|oğul|Their son is five years old.|Oğulları beş yaşında.|She is proud of her son.|Oğluyla gurur duyuyor.|eldest son;only son||daughter
+daughter|n|kız evlat|Our daughter loves music.|Kızımız müziği seviyor.|He drives his daughter to school.|Kızını okula arabayla götürür.|only daughter;teenage daughter||son
+child|n|çocuk|Every child is different.|Her çocuk farklıdır.|She was a quiet child.|Sessiz bir çocuktu.|only child;child care|kid|adult
+baby|n|bebek|The baby is sleeping.|Bebek uyuyor.|They are expecting a baby.|Bebek bekliyorlar.|newborn baby;baby food|infant|
+husband|n|koca, eş|Her husband is a chef.|Eşi aşçı.|My husband and I share the housework.|Eşimle ev işlerini paylaşıyoruz.|husband and wife|spouse|wife
+wife|n|karı, eş|His wife works at a bank.|Eşi bankada çalışıyor.|He bought flowers for his wife.|Eşine çiçek aldı.|wife and children|spouse|husband
+grandmother|n|büyükanne|My grandmother tells wonderful stories.|Büyükannem harika hikâyeler anlatır.|We visit our grandmother every week.|Büyükannemizi her hafta ziyaret ederiz.|great-grandmother|grandma|grandfather
+grandfather|n|büyükbaba|My grandfather was a farmer.|Dedem çiftçiydi.|Grandfather reads the newspaper every morning.|Dedem her sabah gazete okur.|great-grandfather|grandpa|grandmother
+aunt|n|teyze, hala|My aunt lives abroad.|Teyzem yurt dışında yaşıyor.|Aunt Sema makes delicious cakes.|Sema Teyze nefis pastalar yapar.|aunt and uncle|auntie|uncle
+uncle|n|amca, dayı|My uncle has a bookshop.|Dayımın bir kitapçı dükkânı var.|We stayed at our uncle's house.|Amcamların evinde kaldık.|great-uncle||aunt
+cousin|n|kuzen|My cousin is the same age as me.|Kuzenim benimle aynı yaşta.|All my cousins came to the wedding.|Bütün kuzenlerim düğüne geldi.|first cousin;distant cousin||
+man|n|adam, erkek|The man at the door is our driver.|Kapıdaki adam şoförümüz.|A young man helped me with my bag.|Genç bir adam çantama yardım etti.|young man;old man|male|woman
+woman|n|kadın|That woman is our new principal.|Şu kadın yeni müdürümüz.|Many women work in this field.|Bu alanda birçok kadın çalışıyor.|businesswoman;young woman|female|man
+boy|n|oğlan, erkek çocuk|The boy is playing football.|Oğlan futbol oynuyor.|When I was a boy, we had a dog.|Küçükken bir köpeğimiz vardı.|little boy;schoolboy|lad|girl
+girl|n|kız|The girl is reading a book.|Kız kitap okuyor.|Three girls sat in the front row.|Ön sırada üç kız oturuyordu.|little girl;schoolgirl||boy
+person|n|kişi|She is a very patient person.|Çok sabırlı biridir.|Each person has one minute to speak.|Her kişinin konuşmak için bir dakikası var.|in person;a nice person|individual|
+people|n|insanlar|Many people enjoy podcasts.|Birçok insan podcast sever.|People here are friendly.|Buradaki insanlar cana yakın.|young people;a lot of people|folks|
+tall|adj|uzun boylu|My brother is very tall.|Ağabeyim çok uzun boylu.|There are tall buildings downtown.|Şehir merkezinde yüksek binalar var.|tall tree;tall and thin|high|short
+short|adj|kısa|She has short hair.|Kısa saçlı.|The film was very short.|Film çok kısaydı.|short break;short story|brief|long
+young|adj|genç|You look very young.|Çok genç görünüyorsun.|Young children learn fast.|Küçük çocuklar hızlı öğrenir.|young people;young adult|youthful|old
+old|adj|yaşlı; eski|An old man sat on the bench.|Yaşlı bir adam bankta oturuyordu.|I still use my old computer.|Hâlâ eski bilgisayarımı kullanıyorum.|old friend;how old|elderly|new
+kind|adj|nazik, iyi kalpli|It is very kind of you.|Çok naziksiniz.|Be kind to your classmates.|Sınıf arkadaşlarına karşı nazik ol.|kind of you;a kind heart|nice|unkind
+funny|adj|komik|My uncle tells funny jokes.|Dayım komik fıkralar anlatır.|Something funny happened today.|Bugün komik bir şey oldu.|funny story;look funny|amusing|serious
+quiet|adj|sessiz|Please be quiet in the library.|Lütfen kütüphanede sessiz olun.|We live on a quiet street.|Sakin bir sokakta yaşıyoruz.|quiet place;keep quiet|silent|noisy
+friendly|adj|cana yakın|The staff are very friendly.|Personel çok cana yakın.|She gave me a friendly smile.|Bana dostça gülümsedi.|friendly face;user-friendly|warm|unfriendly
+love|v|sevmek|I love my family.|Ailemi seviyorum.|We love walking by the sea.|Deniz kenarında yürümeyi severiz.|love doing something;fall in love|adore|hate
+like|v|hoşlanmak|I like tea more than coffee.|Çayı kahveden çok severim.|Would you like to join us?|Bize katılmak ister misin?|would like to;like very much|enjoy|dislike
+help|v|yardım etmek|Can you help me, please?|Bana yardım eder misin lütfen?|I help my parents at weekends.|Hafta sonları aileme yardım ederim.|help with;need help|assist|
+visit|v|ziyaret etmek|We visit our relatives in summer.|Yazın akrabalarımızı ziyaret ederiz.|You should visit the museum.|Müzeyi ziyaret etmelisin.|visit a friend;pay a visit|call on|
+relative|n|akraba|Most of my relatives live in Bursa.|Akrabalarımın çoğu Bursa'da yaşıyor.|A distant relative sent us a gift.|Uzak bir akraba bize hediye gönderdi.|close relative;distant relative|family member|stranger
+together|adv|birlikte|We cook together on Sundays.|Pazar günleri birlikte yemek yaparız.|Let's study together.|Birlikte çalışalım.|work together;get together|jointly|alone
+birthday|n|doğum günü|Happy birthday to you.|Doğum günün kutlu olsun.|Her birthday is in March.|Doğum günü martta.|birthday party;birthday cake||
+wedding|n|düğün|We are invited to a wedding.|Bir düğüne davetliyiz.|Their wedding was in the garden.|Düğünleri bahçedeydi.|wedding dress;wedding ring|marriage ceremony|
+# 3|Ev ve eşyalar|Home and objects
+house|n|ev|They bought a house with a garden.|Bahçeli bir ev aldılar.|Come to my house after work.|İşten sonra evime gel.|at my house;house keys|home|
+apartment|n|daire|Our apartment is on the third floor.|Dairemiz üçüncü katta.|She rents a small apartment.|Küçük bir daire kiralıyor.|apartment building;rent an apartment|flat|
+room|n|oda|My room is very bright.|Odam çok aydınlık.|Is there room for one more?|Bir kişi daha için yer var mı?|living room;classroom;make room|chamber|
+kitchen|n|mutfak|We have breakfast in the kitchen.|Kahvaltıyı mutfakta yaparız.|The kitchen smells wonderful.|Mutfak harika kokuyor.|kitchen table;fitted kitchen||
+bedroom|n|yatak odası|The bedroom is upstairs.|Yatak odası üst katta.|I keep my books in my bedroom.|Kitaplarımı yatak odamda tutuyorum.|master bedroom;bedroom window||
+bathroom|n|banyo, tuvalet|Where is the bathroom?|Tuvalet nerede?|I sing in the bathroom.|Banyoda şarkı söylerim.|bathroom mirror;use the bathroom|restroom|
+living room|n|oturma odası|We watch films in the living room.|Filmleri oturma odasında izleriz.|The living room needs new curtains.|Oturma odasına yeni perde lazım.|in the living room|lounge|
+garden|n|bahçe|There are roses in our garden.|Bahçemizde güller var.|Children are playing in the garden.|Çocuklar bahçede oynuyor.|back garden;vegetable garden|yard|
+door|n|kapı|Please close the door.|Lütfen kapıyı kapat.|Someone is knocking at the door.|Biri kapıyı çalıyor.|front door;open the door||
+window|n|pencere|Open the window, it's hot.|Pencereyi aç, sıcak oldu.|I like to sit by the window.|Pencere kenarında oturmayı severim.|window seat;look out of the window||
+wall|n|duvar|There is a map on the wall.|Duvarda bir harita var.|We painted the walls white.|Duvarları beyaza boyadık.|on the wall;brick wall||
+floor|n|zemin; kat|The keys are on the floor.|Anahtarlar yerde.|My office is on the second floor.|Ofisim ikinci katta.|ground floor;wooden floor|ground|ceiling
+stairs|n|merdiven|Take the stairs, not the lift.|Asansörü değil merdiveni kullan.|She ran down the stairs.|Merdivenlerden aşağı koştu.|go upstairs;climb the stairs|steps|
+table|n|masa|Put the plates on the table.|Tabakları masaya koy.|We reserved a table for two.|İki kişilik masa ayırttık.|set the table;coffee table||
+chair|n|sandalye|This chair is comfortable.|Bu sandalye rahat.|Pull up a chair and join us.|Bir sandalye çek, bize katıl.|armchair;office chair|seat|
+bed|n|yatak|I go to bed at eleven.|On birde yatarım.|The cat is sleeping on the bed.|Kedi yatakta uyuyor.|go to bed;make the bed||
+sofa|n|kanepe|We sat on the sofa and talked.|Kanepeye oturup konuştuk.|He fell asleep on the sofa.|Kanepede uyuyakaldı.|sofa bed;leather sofa|couch|
+desk|n|çalışma masası|My laptop is on the desk.|Dizüstü bilgisayarım masanın üstünde.|She organized her desk.|Çalışma masasını düzenledi.|at the desk;front desk||
+shelf|n|raf|The dictionary is on the top shelf.|Sözlük üst rafta.|He put up a new shelf.|Yeni bir raf taktı.|bookshelf;top shelf||
+lamp|n|lamba|Turn on the lamp, please.|Lambayı aç lütfen.|There is a small lamp next to the bed.|Yatağın yanında küçük bir lamba var.|desk lamp;street lamp|light|
+mirror|n|ayna|She looked at herself in the mirror.|Aynada kendine baktı.|We hung a mirror in the hall.|Antreye ayna astık.|look in the mirror;rear-view mirror||
+key|n|anahtar|I can't find my keys.|Anahtarlarımı bulamıyorum.|Practice is the key to success.|Pratik başarının anahtarıdır.|car key;the key to||
+clock|n|saat (duvar/masa)|The clock on the wall is slow.|Duvardaki saat geri kalıyor.|I set my alarm clock for seven.|Çalar saatimi yediye kurdum.|alarm clock;around the clock||
+television|n|televizyon|We don't watch much television.|Çok televizyon izlemeyiz.|Turn off the television.|Televizyonu kapat.|watch television;on television|TV|
+computer|n|bilgisayar|I work on my computer.|Bilgisayarımda çalışırım.|The computer is very slow today.|Bilgisayar bugün çok yavaş.|desktop computer;computer screen||
+refrigerator|n|buzdolabı|Put the milk in the refrigerator.|Sütü buzdolabına koy.|The refrigerator is almost empty.|Buzdolabı neredeyse boş.|refrigerator door|fridge|
+oven|n|fırın|The bread is in the oven.|Ekmek fırında.|Heat the oven to two hundred degrees.|Fırını iki yüz dereceye ısıt.|microwave oven;preheat the oven|stove|
+washing machine|n|çamaşır makinesi|The washing machine is broken.|Çamaşır makinesi bozuk.|I put my clothes in the washing machine.|Kıyafetlerimi çamaşır makinesine attım.|load the washing machine|washer|
+carpet|n|halı|We bought a red carpet for the hall.|Antre için kırmızı bir halı aldık.|There is coffee on the carpet.|Halıya kahve dökülmüş.|thick carpet;carpet cleaner|rug|
+curtain|n|perde|Close the curtains at night.|Geceleri perdeleri kapat.|The curtains match the sofa.|Perdeler kanepeyle uyumlu.|draw the curtains;shower curtain|drape|
+pillow|n|yastık|I need a soft pillow.|Yumuşak bir yastığa ihtiyacım var.|He put his head on the pillow.|Başını yastığa koydu.|pillow case|cushion|
+blanket|n|battaniye|Take a blanket, it's cold.|Battaniye al, hava soğuk.|The baby is wrapped in a blanket.|Bebek battaniyeye sarılı.|warm blanket|cover|
+towel|n|havlu|There are clean towels in the cupboard.|Dolapta temiz havlular var.|Dry your hands with this towel.|Ellerini bu havluyla kurula.|bath towel;beach towel||
+soap|n|sabun|Wash your hands with soap.|Ellerini sabunla yıka.|This soap smells like lavender.|Bu sabun lavanta kokuyor.|bar of soap;liquid soap||
+clean|v|temizlemek|I clean the house on Saturdays.|Cumartesileri evi temizlerim.|Could you clean the board?|Tahtayı silebilir misin?|clean up;clean the room|tidy|dirty
+rent|v|kiralamak|We rent this flat.|Bu daireyi kiralıyoruz.|You can rent a bike by the hour.|Saatlik bisiklet kiralayabilirsin.|rent a car;pay the rent|lease|
+move|v|taşınmak; hareket ettirmek|We are moving next month.|Gelecek ay taşınıyoruz.|Please don't move the chairs.|Lütfen sandalyeleri yerinden oynatma.|move house;move to|relocate|stay
+upstairs|adv|üst katta|The children are upstairs.|Çocuklar üst katta.|She went upstairs to sleep.|Uyumak için üst kata çıktı.|go upstairs;upstairs neighbor||downstairs
+comfortable|adj|rahat|This sofa is very comfortable.|Bu kanepe çok rahat.|I feel comfortable speaking with you.|Seninle konuşurken rahat hissediyorum.|feel comfortable;comfortable shoes|cozy|uncomfortable
+# 4|Yiyecek ve içecek|Food and drink
+food|n|yiyecek|Turkish food is delicious.|Türk yemekleri nefistir.|We need to buy some food.|Biraz yiyecek almamız lazım.|fast food;healthy food|meal|
+water|n|su|Drink plenty of water.|Bol su için.|Can I have a glass of water?|Bir bardak su alabilir miyim?|a glass of water;bottled water||
+bread|n|ekmek|I buy fresh bread every morning.|Her sabah taze ekmek alırım.|Would you like some bread with your soup?|Çorbanın yanında ekmek ister misin?|a slice of bread;brown bread||
+milk|n|süt|Do you take milk in your coffee?|Kahvene süt alır mısın?|The child drinks a glass of milk.|Çocuk bir bardak süt içiyor.|skimmed milk;fresh milk||
+cheese|n|peynir|We have cheese and olives for breakfast.|Kahvaltıda peynir ve zeytin yeriz.|This cheese is from Ezine.|Bu peynir Ezine'den.|white cheese;cheese sandwich||
+egg|n|yumurta|I'd like a boiled egg.|Haşlanmış yumurta alayım.|Add two eggs to the mixture.|Karışıma iki yumurta ekle.|fried egg;boiled egg||
+meat|n|et|He doesn't eat meat.|Et yemez.|The meat is well cooked.|Et iyi pişmiş.|red meat;meat dish||
+chicken|n|tavuk|We had chicken with rice.|Pilavla tavuk yedik.|There are chickens on the farm.|Çiftlikte tavuklar var.|roast chicken;chicken soup||
+fish|n|balık|Fish is good for your brain.|Balık beyne iyi gelir.|My father catches fish at the lake.|Babam gölde balık tutar.|grilled fish;fresh fish||
+rice|n|pirinç, pilav|Would you like rice or potatoes?|Pilav mı patates mi istersin?|She cooks rice with butter.|Pirinci tereyağıyla pişirir.|fried rice;brown rice||
+vegetable|n|sebze|Eat more vegetables.|Daha çok sebze ye.|This is a vegetable soup.|Bu bir sebze çorbası.|fresh vegetables;vegetable garden||
+fruit|n|meyve|I have fruit after dinner.|Akşam yemeğinden sonra meyve yerim.|Which fruit do you like best?|En çok hangi meyveyi seversin?|fruit juice;fresh fruit||
+apple|n|elma|An apple a day is a good habit.|Günde bir elma iyi bir alışkanlıktır.|She cut the apple into pieces.|Elmayı parçalara kesti.|apple juice;green apple||
+tomato|n|domates|Add a tomato to the salad.|Salataya bir domates ekle.|Tomatoes are cheap in summer.|Yazın domates ucuzdur.|tomato sauce;cherry tomato||
+potato|n|patates|I peeled the potatoes.|Patatesleri soydum.|Mashed potatoes are easy to make.|Patates püresi yapmak kolaydır.|baked potato;mashed potatoes||
+soup|n|çorba|Lentil soup is my favorite.|Mercimek çorbası en sevdiğimdir.|The soup is too hot to eat.|Çorba yenemeyecek kadar sıcak.|a bowl of soup;tomato soup||
+salad|n|salata|I'll have a green salad.|Yeşil salata alacağım.|She made a salad for lunch.|Öğle yemeği için salata yaptı.|fruit salad;salad dressing||
+salt|n|tuz|Could you pass the salt?|Tuzu uzatır mısın?|There is too much salt in the soup.|Çorbada çok fazla tuz var.|a pinch of salt;salt and pepper||pepper
+sugar|n|şeker|No sugar, thank you.|Şekersiz, teşekkürler.|I'm trying to eat less sugar.|Daha az şeker yemeye çalışıyorum.|brown sugar;sugar-free||
+coffee|n|kahve|I drink coffee every morning.|Her sabah kahve içerim.|Let's talk over a cup of coffee.|Bir fincan kahve eşliğinde konuşalım.|a cup of coffee;black coffee;make coffee||
+tea|n|çay|Turkish people drink a lot of tea.|Türkler çok çay içer.|Would you like some more tea?|Biraz daha çay ister misin?|green tea;make tea||
+juice|n|meyve suyu|Orange juice, please.|Portakal suyu lütfen.|The juice is freshly squeezed.|Meyve suyu taze sıkılmış.|orange juice;apple juice||
+breakfast|n|kahvaltı|What did you have for breakfast?|Kahvaltıda ne yedin?|Breakfast is served until ten.|Kahvaltı ona kadar servis edilir.|have breakfast;full breakfast||
+lunch|n|öğle yemeği|We have lunch at school.|Öğle yemeğini okulda yeriz.|Let's meet for lunch.|Öğle yemeğinde buluşalım.|have lunch;lunch break||
+dinner|n|akşam yemeği|Dinner is ready.|Akşam yemeği hazır.|We invited them to dinner.|Onları akşam yemeğine davet ettik.|have dinner;cook dinner|supper|
+meal|n|öğün, yemek|Breakfast is the most important meal for me.|Kahvaltı benim için en önemli öğündür.|The meal was excellent.|Yemek mükemmeldi.|main meal;enjoy your meal||
+eat|v|yemek|I usually eat at home.|Genellikle evde yerim.|Have you eaten anything today?|Bugün bir şey yedin mi?|eat out;eat healthily|consume|
+drink|v|içmek|What would you like to drink?|Ne içmek istersiniz?|He doesn't drink coffee at night.|Gece kahve içmez.|drink water;something to drink||
+cook|v|yemek pişirmek|My father cooks very well.|Babam çok iyi yemek yapar.|I'll cook pasta tonight.|Bu akşam makarna pişireceğim.|cook a meal;cook dinner|prepare|
+hungry|adj|aç|I'm hungry, let's eat.|Açım, yemek yiyelim.|The children are always hungry after school.|Çocuklar okuldan sonra hep aç olur.|feel hungry;hungry for|starving|full
+thirsty|adj|susamış|I'm very thirsty.|Çok susadım.|Running makes me thirsty.|Koşmak beni susatır.|feel thirsty||
+delicious|adj|lezzetli|This cake is delicious.|Bu kek çok lezzetli.|Thank you for a delicious dinner.|Lezzetli akşam yemeği için teşekkürler.|delicious food;smell delicious|tasty|awful
+sweet|adj|tatlı|This tea is too sweet.|Bu çay çok tatlı.|What a sweet little girl!|Ne tatlı bir kız!|sweet taste;sweet dreams|sugary|bitter
+fresh|adj|taze|We sell fresh fish.|Taze balık satıyoruz.|I need some fresh air.|Biraz temiz havaya ihtiyacım var.|fresh bread;fresh air|new|stale
+plate|n|tabak|Put the salad on your plate.|Salatayı tabağına koy.|He broke a plate.|Bir tabak kırdı.|dinner plate;paper plate|dish|
+glass|n|bardak; cam|Two glasses of water, please.|İki bardak su lütfen.|The table is made of glass.|Masa camdan yapılmış.|a glass of;wine glass||
+cup|n|fincan|I need a cup of tea.|Bir fincan çaya ihtiyacım var.|This cup was a gift from my students.|Bu fincan öğrencilerimin hediyesiydi.|coffee cup;cup of tea|mug|
+fork|n|çatal|Can I have a clean fork?|Temiz bir çatal alabilir miyim?|The fork is on the left of the plate.|Çatal tabağın solunda.|knife and fork||
+knife|n|bıçak|Be careful with that knife.|O bıçağa dikkat et.|I need a sharp knife for the bread.|Ekmek için keskin bir bıçak lazım.|sharp knife;bread knife|blade|
+spoon|n|kaşık|Eat your soup with a spoon.|Çorbanı kaşıkla iç.|Add a spoon of honey.|Bir kaşık bal ekle.|teaspoon;wooden spoon||
+# 5|Günlük rutin|Daily routine
+wake up|phr|uyanmak|I wake up at seven.|Yedide uyanırım.|The noise woke me up.|Gürültü beni uyandırdı.|wake up early;wake someone up|awaken|fall asleep
+get up|phr|yataktan kalkmak|I get up at quarter past seven.|Yediyi çeyrek geçe kalkarım.|It's hard to get up on Mondays.|Pazartesi kalkmak zor.|get up early;get up late|rise|go to bed
+shower|n|duş|I take a shower every morning.|Her sabah duş alırım.|The shower is not working.|Duş çalışmıyor.|take a shower;cold shower||
+brush|v|fırçalamak|Brush your teeth twice a day.|Dişlerini günde iki kez fırçala.|She is brushing her hair.|Saçını fırçalıyor.|brush your teeth;brush your hair||
+dress|v|giyinmek|I dress quickly in the morning.|Sabahları hızlı giyinirim.|The children can dress themselves.|Çocuklar kendi başlarına giyinebiliyor.|get dressed;dress warmly|put on|undress
+work|v|çalışmak|I work at a secondary school.|Bir ortaokulda çalışıyorum.|She works from home on Fridays.|Cumaları evden çalışır.|work hard;work as a teacher|labor|rest
+study|v|ders çalışmak|I study English every evening.|Her akşam İngilizce çalışırım.|He studied education at university.|Üniversitede eğitim okudu.|study hard;study for an exam|learn|
+start|v|başlamak|Lessons start at nine.|Dersler dokuzda başlar.|Let's start with a question.|Bir soruyla başlayalım.|start work;start doing|begin|finish
+finish|v|bitirmek|I finish work at five.|İşi beşte bitiririm.|Have you finished your homework?|Ödevini bitirdin mi?|finish work;finish doing|complete|start
+arrive|v|varmak|I arrive at school at eight.|Okula sekizde varırım.|The train arrived late.|Tren geç geldi.|arrive at;arrive on time|get there|leave
+leave|v|ayrılmak; bırakmak|I leave home at half past seven.|Evden yedi buçukta çıkarım.|Don't leave your bag here.|Çantanı burada bırakma.|leave home;leave a message|depart|arrive
+return|v|geri dönmek; iade etmek|I return home at six.|Eve altıda dönerim.|Please return the book by Friday.|Lütfen kitabı cumaya kadar iade edin.|return home;return a call|come back|
+rest|v|dinlenmek|I need to rest for a while.|Biraz dinlenmem lazım.|You should rest your eyes.|Gözlerini dinlendirmelisin.|take a rest;rest for a while|relax|work
+sleep|v|uyumak|I sleep for seven hours.|Yedi saat uyurum.|Did you sleep well?|İyi uyudun mu?|sleep well;go to sleep||wake
+read|v|okumak|I read before going to bed.|Yatmadan önce okurum.|Can you read this word aloud?|Bu kelimeyi yüksek sesle okuyabilir misin?|read a book;read aloud||
+write|v|yazmak|I write in my journal at night.|Geceleri günlüğüme yazarım.|Please write your name on the paper.|Lütfen kâğıda adını yaz.|write an email;write down||
+listen|v|dinlemek|I listen to podcasts on the bus.|Otobüste podcast dinlerim.|Listen carefully to the question.|Soruyu dikkatle dinle.|listen to music;listen carefully|hear|
+watch|v|izlemek|We watch a film on Saturday nights.|Cumartesi geceleri film izleriz.|Watch how I do it.|Nasıl yaptığıma bak.|watch TV;watch a film|view|
+walk|v|yürümek|I walk to school.|Okula yürüyerek giderim.|Let's go for a walk.|Yürüyüşe çıkalım.|go for a walk;walk home|stroll|
+run|v|koşmak|He runs in the park every morning.|Her sabah parkta koşar.|I have to run, I'm late.|Kaçmam lazım, geç kaldım.|go for a run;run fast|jog|
+drive|v|araba sürmek|I drive to work.|İşe arabayla giderim.|She is learning to drive.|Araba kullanmayı öğreniyor.|drive a car;drive home||
+wash|v|yıkamak|Wash your hands before dinner.|Yemekten önce ellerini yıka.|I wash the dishes after dinner.|Yemekten sonra bulaşıkları yıkarım.|wash the dishes;wash your face|clean|
+always|adv|her zaman|I always have breakfast.|Her zaman kahvaltı yaparım.|She is always on time.|Her zaman dakiktir.|almost always;as always|every time|never
+usually|adv|genellikle|I usually get up early.|Genellikle erken kalkarım.|We usually eat at seven.|Genellikle yedide yeriz.|more than usually|normally|rarely
+often|adv|sık sık|I often listen to music.|Sık sık müzik dinlerim.|How often do you exercise?|Ne sıklıkla spor yaparsın?|how often;very often|frequently|seldom
+sometimes|adv|bazen|I sometimes work at weekends.|Bazen hafta sonu çalışırım.|Sometimes it is hard to understand.|Bazen anlamak zor oluyor.|only sometimes|occasionally|
+never|adv|asla, hiç|I never smoke.|Hiç sigara içmem.|Have you never been to Canada?|Kanada'ya hiç gitmedin mi?|never mind;never again|not ever|always
+early|adv|erken|I go to bed early.|Erken yatarım.|She arrived ten minutes early.|On dakika erken geldi.|early in the morning;get up early||late
+late|adv|geç|Don't be late.|Geç kalma.|I stayed up late last night.|Dün gece geç saate kadar oturdum.|be late for;stay up late|behind time|early
+busy|adj|meşgul, yoğun|I'm busy this week.|Bu hafta yoğunum.|The streets are busy in the morning.|Sabahları sokaklar kalabalık.|busy day;busy with|occupied|free
+tired|adj|yorgun|I'm tired after work.|İşten sonra yorgun olurum.|You look tired today.|Bugün yorgun görünüyorsun.|feel tired;tired of|exhausted|rested
+exercise|n|egzersiz; alıştırma|Daily exercise keeps you healthy.|Günlük egzersiz sağlıklı tutar.|Do exercise three on page ten.|Onuncu sayfadaki üçüncü alıştırmayı yapın.|do exercise;morning exercise|workout|
+homework|n|ev ödevi|The students have some homework.|Öğrencilerin biraz ödevi var.|I check homework on Mondays.|Pazartesileri ödevleri kontrol ederim.|do homework;give homework|assignment|
+weekend|n|hafta sonu|What do you do at the weekend?|Hafta sonu ne yaparsın?|Have a nice weekend!|İyi hafta sonları!|at the weekend;long weekend||weekday
+morning|n|sabah|I study in the morning.|Sabahları ders çalışırım.|It was a cold morning.|Soğuk bir sabahtı.|in the morning;early morning||evening
+evening|n|akşam|I call my mother in the evening.|Akşamları annemi ararım.|We had a lovely evening.|Çok güzel bir akşam geçirdik.|in the evening;this evening||morning
+night|n|gece|I can't sleep at night.|Geceleri uyuyamıyorum.|The city is beautiful at night.|Şehir gece güzel.|at night;last night||day
+routine|n|rutin, düzen|English is part of my daily routine.|İngilizce günlük rutinimin parçası.|A morning routine helps me focus.|Sabah rutini odaklanmama yardım eder.|daily routine;morning routine|habit|
+break|n|ara, mola|Let's take a short break.|Kısa bir ara verelim.|We chat during the lunch break.|Öğle arasında sohbet ederiz.|take a break;coffee break|pause|
+every day|phr|her gün|I practice speaking every day.|Her gün konuşma pratiği yaparım.|She calls me almost every day.|Neredeyse her gün beni arar.|almost every day;every single day|daily|

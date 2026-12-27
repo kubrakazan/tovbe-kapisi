@@ -1,0 +1,154 @@
+# 22|Öğretmenlik|Teaching
+curriculum|n|öğretim programı|The new curriculum starts in September.|Yeni program eylülde başlıyor.|We added AI literacy to the curriculum.|Programa YZ okuryazarlığı ekledik.|national curriculum;school curriculum|syllabus|
+lesson plan|n|ders planı|I wrote my lesson plan on Sunday.|Ders planımı pazar günü yazdım.|A good lesson plan is flexible.|İyi ders planı esnektir.|prepare a lesson plan||
+objective|n|amaç, kazanım|The objective of the lesson is clear.|Dersin amacı net.|Write measurable learning objectives.|Ölçülebilir öğrenme kazanımları yazın.|learning objective;main objective|aim|
+activity|n|etkinlik|The next activity is in pairs.|Sıradaki etkinlik ikişerli.|Students enjoy hands-on activities.|Öğrenciler uygulamalı etkinlikleri sever.|group activity;classroom activity|task|
+task|n|görev|Your task is to describe the picture.|Görevin resmi betimlemek.|Real-life tasks make learning meaningful.|Gerçek yaşam görevleri öğrenmeyi anlamlı kılar.|complete a task;task-based|assignment|
+group|n|grup|Work in groups of four.|Dörderli gruplarla çalışın.|The control group used textbooks.|Kontrol grubu ders kitabı kullandı.|group work;control group|team|
+pair|n|çift, ikili|Practise the dialogue in pairs.|Diyaloğu ikişerli çalışın.|I bought a pair of gloves.|Bir çift eldiven aldım.|in pairs;a pair of|couple|
+instruction|n|yönerge; öğretim|Read the instructions carefully.|Yönergeleri dikkatle okuyun.|Direct instruction can be useful.|Doğrudan öğretim yararlı olabilir.|follow instructions;classroom instruction|direction|
+demonstrate|v|göstererek anlatmak|Let me demonstrate the activity.|Etkinliği göstereyim.|The results demonstrate a clear gain.|Sonuçlar net bir kazanım gösteriyor.|demonstrate how;clearly demonstrate|show|
+participate|v|katılmak|Every student should participate.|Her öğrenci katılmalı.|Forty teachers participated in the study.|Çalışmaya kırk öğretmen katıldı.|participate in;actively participate|take part|
+participation|n|katılım|Participation increased this term.|Bu dönem katılım arttı.|Thank you for your participation.|Katılımınız için teşekkürler.|class participation;voluntary participation|involvement|
+engage|v|ilgisini çekmek, katmak|Games engage young learners.|Oyunlar küçük öğrenenlerin ilgisini çeker.|We engaged parents in the project.|Velileri projeye dahil ettik.|engage students;engage in|involve|bore
+engagement|n|derse katılım, ilgi|Student engagement is very high.|Öğrenci ilgisi çok yüksek.|We measured engagement with a short survey.|Katılımı kısa bir anketle ölçtük.|student engagement;level of engagement|involvement|
+assess|v|değerlendirmek|We assess speaking with a rubric.|Konuşmayı dereceli puanlama anahtarıyla değerlendiririz.|How can we assess critical thinking?|Eleştirel düşünmeyi nasıl değerlendirebiliriz?|assess students;assess the impact|evaluate|
+assessment|n|ölçme-değerlendirme|There is an assessment every week.|Her hafta bir değerlendirme var.|Formative assessment guides teaching.|Biçimlendirici değerlendirme öğretime yön verir.|formative assessment;self-assessment|evaluation|
+rubric|n|dereceli puanlama anahtarı|The rubric has four criteria.|Puanlama anahtarında dört ölçüt var.|Share the rubric before the task.|Görevden önce ölçütleri paylaş.|scoring rubric|marking scheme|
+score|n|puan|Her score was excellent.|Puanı mükemmeldi.|The average score rose by ten points.|Ortalama puan on puan yükseldi.|test score;average score|mark|
+level|n|düzey|My level is around B1.|Seviyem B1 civarında.|Choose a text at the right level.|Doğru düzeyde bir metin seç.|high level;at this level|stage|
+beginner|n|yeni başlayan|This course is for beginners.|Bu kurs yeni başlayanlar için.|Even beginners can try shadowing.|Yeni başlayanlar bile gölgeleme deneyebilir.|complete beginner|novice|expert
+advanced|adj|ileri düzey|She attends an advanced class.|İleri düzey bir sınıfa gidiyor.|The tool uses advanced models.|Araç gelişmiş modeller kullanıyor.|advanced level;advanced technology||basic
+basic|adj|temel|Let's start with basic words.|Temel kelimelerle başlayalım.|Access to the internet is a basic need.|İnternete erişim temel bir ihtiyaç.|basic skills;basic knowledge|fundamental|advanced
+classroom management|n|sınıf yönetimi|Classroom management takes practice.|Sınıf yönetimi deneyim ister.|Technology affects classroom management.|Teknoloji sınıf yönetimini etkiler.|effective classroom management||
+discipline|n|disiplin; bilim dalı|Discipline helps me study daily.|Disiplin her gün çalışmama yardım ediyor.|The topic crosses many disciplines.|Konu birçok bilim dalını kesiyor.|self-discipline;academic discipline|field|
+inclusive|adj|kapsayıcı|We aim for an inclusive classroom.|Kapsayıcı bir sınıf hedefliyoruz.|Inclusive design helps every learner.|Kapsayıcı tasarım her öğrenene yardım eder.|inclusive education|comprehensive|exclusive
+differentiate|v|farklılaştırmak; ayırt etmek|I differentiate tasks for mixed levels.|Karışık seviyeler için görevleri farklılaştırırım.|Can you differentiate fact from opinion?|Olguyu görüşten ayırabilir misin?|differentiate between;differentiated instruction|distinguish|
+mentor|n|akıl hocası, mentör|My mentor gave me useful advice.|Mentörüm yararlı tavsiyeler verdi.|New teachers need a mentor.|Yeni öğretmenlerin mentöre ihtiyacı var.|act as a mentor|advisor|
+training|n|hizmet içi eğitim|We had a two-day training.|İki günlük bir eğitim aldık.|Teacher training should include AI.|Öğretmen eğitimi YZ'yi içermeli.|teacher training;training course|coaching|
+professional development|n|mesleki gelişim|Professional development never ends.|Mesleki gelişim bitmez.|The school funds professional development.|Okul mesleki gelişimi finanse ediyor.|professional development programme||
+material|n|materyal|I prepare my own materials.|Materyallerimi kendim hazırlarım.|The material is too difficult.|Materyal fazla zor.|teaching materials;raw material|resource|
+resource|n|kaynak|The website has free resources.|Sitede ücretsiz kaynaklar var.|Time is our most limited resource.|Zaman en kısıtlı kaynağımız.|online resources;natural resources|material|
+textbook|n|ders kitabı|Open your textbook.|Ders kitabınızı açın.|The textbook does not cover AI.|Ders kitabı YZ'yi kapsamıyor.|school textbook|coursebook|
+worksheet|n|çalışma kâğıdı|Complete the worksheet at home.|Çalışma kâğıdını evde tamamlayın.|I created a worksheet on verbs.|Fiiller üzerine bir çalışma kâğıdı hazırladım.|fill in a worksheet|handout|
+achievement|n|başarı, kazanım|We celebrate every achievement.|Her başarıyı kutlarız.|The study measured academic achievement.|Çalışma akademik başarıyı ölçtü.|academic achievement;sense of achievement|accomplishment|failure
+performance|n|performans, başarım|Her performance improved.|Performansı arttı.|Sleep affects performance.|Uyku performansı etkiler.|academic performance;high performance|achievement|
+observe|v|gözlemlemek|I observe how students work together.|Öğrencilerin birlikte nasıl çalıştığını gözlemlerim.|We observed twelve lessons.|On iki ders gözlemledik.|observe a lesson;observe behaviour|watch|
+reflect|v|derinlemesine düşünmek; yansıtmak|Take time to reflect on your lesson.|Dersin üzerine düşünmeye zaman ayır.|The results reflect the training.|Sonuçlar eğitimi yansıtıyor.|reflect on;reflect a change|consider|
+guidance|n|yönlendirme, rehberlik|Students need clear guidance.|Öğrencilerin net yönlendirmeye ihtiyacı var.|The ministry published guidance on AI.|Bakanlık YZ üzerine bir kılavuz yayımladı.|career guidance;provide guidance|direction|
+responsibility|n|sorumluluk|Teaching is a big responsibility.|Öğretmenlik büyük sorumluluktur.|Students take responsibility for their learning.|Öğrenciler öğrenmelerinin sorumluluğunu alır.|take responsibility;social responsibility|duty|
+# 23|Eğitim sistemi ve araştırmaya giriş|Education systems
+education|n|eğitim|Education changes lives.|Eğitim hayatları değiştirir.|She has a degree in education.|Eğitim alanında diploması var.|higher education;education system|schooling|
+educator|n|eğitimci|Many educators attend this conference.|Bu konferansa birçok eğitimci katılır.|Educators need time to learn new tools.|Eğitimcilerin yeni araçları öğrenmeye zamanı olmalı.|experienced educator|teacher|
+university|n|üniversite|He studies at Ankara University.|Ankara Üniversitesi'nde okuyor.|The university hosts the event.|Etkinliğe üniversite ev sahipliği yapıyor.|at university;university student|college|
+degree|n|derece, diploma|I have a master's degree.|Yüksek lisans derecem var.|It is twenty degrees today.|Bugün hava yirmi derece.|master's degree;a degree of|qualification|
+primary school|n|ilkokul|My daughter is at primary school.|Kızım ilkokulda.|I used to teach at a primary school.|Eskiden bir ilkokulda ders verirdim.|primary school teacher|elementary school|
+secondary school|n|ortaöğretim okulu|I teach at a secondary school.|Ortaöğretimde ders veriyorum.|The study was done in secondary schools.|Çalışma ortaöğretim okullarında yapıldı.|secondary school student|high school|
+term|n|dönem; terim|The spring term is busy.|Bahar dönemi yoğun.|Define this term for the audience.|Bu terimi dinleyiciler için tanımlayın.|in terms of;first term|semester|
+policy|n|politika|The school has a new phone policy.|Okulun yeni bir telefon kuralı var.|Education policy affects every classroom.|Eğitim politikası her sınıfı etkiler.|education policy;school policy|rule|
+system|n|sistem|The education system is complex.|Eğitim sistemi karmaşıktır.|The system records your answers.|Sistem cevaplarını kaydeder.|school system;operating system|structure|
+public|adj|kamu, halka açık|She works at a public school.|Devlet okulunda çalışıyor.|Speaking in public is a skill.|Topluluk önünde konuşmak bir beceridir.|public school;in public|state|private
+private|adj|özel|He took private lessons.|Özel ders aldı.|Keep student data private.|Öğrenci verisini gizli tut.|private school;private life|personal|public
+equity|n|hakkaniyet|Equity means giving what each learner needs.|Hakkaniyet her öğrenene ihtiyacını vermektir.|The theme of the session is equity.|Oturumun teması hakkaniyet.|educational equity|fairness|inequity
+access|n|erişim|Not every student has access to a computer.|Her öğrencinin bilgisayara erişimi yok.|Open access articles are free to read.|Açık erişimli makaleler ücretsiz okunur.|access to;open access|entry|
+quality|n|nitelik, kalite|The quality of the lesson matters.|Dersin niteliği önemlidir.|We collected high-quality data.|Nitelikli veri topladık.|high quality;quality education|standard|
+standard|n|standart, ölçüt|The school has high standards.|Okulun yüksek standartları var.|The test follows international standards.|Test uluslararası ölçütlere uyuyor.|academic standards;set standards|benchmark|
+reform|n|reform|The reform changed the exams.|Reform sınavları değiştirdi.|Teachers should be part of the reform.|Öğretmenler reformun parçası olmalı.|education reform|change|
+literacy|n|okuryazarlık|Literacy is the base of learning.|Okuryazarlık öğrenmenin temelidir.|My poster is about AI literacy.|Posterim yapay zekâ okuryazarlığı hakkında.|AI literacy;digital literacy||illiteracy
+competence|n|yeterlik|The course builds digital competence.|Ders dijital yeterlik kazandırıyor.|Competence grows with practice.|Yeterlik pratikle gelişir.|digital competence;teacher competence|competency|incompetence
+pedagogy|n|öğretim bilimi, pedagoji|Good pedagogy comes before technology.|İyi pedagoji teknolojiden önce gelir.|The framework links AI and pedagogy.|Çerçeve YZ ile pedagojiyi ilişkilendiriyor.|critical pedagogy|teaching methods|
+learner|n|öğrenen|Every learner has a different pace.|Her öğrenenin hızı farklıdır.|The app adapts to the learner.|Uygulama öğrenene uyum sağlıyor.|adult learner;language learner|student|teacher
+enrol|v|kaydolmak|I enrolled in an online course.|Çevrim içi bir kursa kaydoldum.|Fifty students enrolled this term.|Bu dönem elli öğrenci kaydoldu.|enrol in;enrol on|register|withdraw
+graduate|v|mezun olmak|She graduated in 2015.|2015'te mezun oldu.|Graduate students presented their work.|Lisansüstü öğrenciler çalışmalarını sundu.|graduate from;graduate student||enrol
+scholarship|n|burs|He won a scholarship to study abroad.|Yurt dışında okumak için burs kazandı.|Her scholarship covers the travel costs.|Bursu yol masraflarını karşılıyor.|apply for a scholarship|grant|
+grant|n|hibe, destek|We applied for a research grant.|Araştırma desteğine başvurduk.|The travel grant paid for my flight.|Seyahat desteği uçak biletimi karşıladı.|research grant;travel grant|funding|
+certificate|n|sertifika|You will receive a certificate.|Sertifika alacaksınız.|The certificate shows you attended.|Belge katıldığınızı gösterir.|course certificate|diploma|
+requirement|n|gereklilik|Check the entry requirements.|Giriş koşullarına bakın.|The poster meets all the requirements.|Poster tüm koşulları karşılıyor.|meet the requirements|condition|
+deadline|n|son teslim tarihi|The deadline is next Friday.|Son tarih gelecek cuma.|I submitted it before the deadline.|Son tarihten önce gönderdim.|meet a deadline;miss a deadline|due date|
+submit|v|sunmak, teslim etmek|Please submit your proposal online.|Lütfen önerinizi internetten gönderin.|I submitted my abstract in July.|Özetimi temmuzda gönderdim.|submit a proposal;submit an assignment|send in|withdraw
+evaluate|v|değerlendirmek|We evaluate the programme every year.|Programı her yıl değerlendiririz.|Teach students to evaluate AI answers.|Öğrencilere YZ cevaplarını değerlendirmeyi öğretin.|evaluate the results;critically evaluate|assess|
+evaluation|n|değerlendirme|The evaluation was positive.|Değerlendirme olumluydu.|We need an evaluation of the tool.|Aracın değerlendirilmesi gerekiyor.|programme evaluation|assessment|
+improvement|n|gelişme, iyileşme|There is a clear improvement.|Net bir gelişme var.|We suggest some improvements.|Bazı iyileştirmeler öneriyoruz.|room for improvement;significant improvement|progress|decline
+knowledge gap|n|bilgi boşluğu|The test shows my knowledge gaps.|Test bilgi boşluklarımı gösteriyor.|This study addresses a knowledge gap.|Bu çalışma bir bilgi boşluğunu ele alıyor.|fill a knowledge gap||
+project|n|proje|We are working on a project.|Bir proje üzerinde çalışıyoruz.|The project lasted eight weeks.|Proje sekiz hafta sürdü.|research project;school project|study|
+team|n|ekip|I work in a great team.|Harika bir ekipte çalışıyorum.|Our team designed the survey.|Anketi ekibimiz tasarladı.|team work;research team|group|
+cooperation|n|iş birliği|Thank you for your cooperation.|İş birliğiniz için teşekkürler.|The project needs cooperation between schools.|Proje okullar arası iş birliği gerektiriyor.|in cooperation with|collaboration|conflict
+collaborate|v|iş birliği yapmak|We collaborate with a university.|Bir üniversiteyle iş birliği yapıyoruz.|Students collaborate on digital posters.|Öğrenciler dijital posterlerde birlikte çalışır.|collaborate with;collaborate on|cooperate|compete
+community|n|topluluk|Our school is a small community.|Okulumuz küçük bir topluluk.|The research community is very active.|Araştırma topluluğu çok etkin.|school community;research community|society|
+society|n|toplum|Technology changes society.|Teknoloji toplumu dönüştürür.|Education prepares citizens for society.|Eğitim yurttaşları topluma hazırlar.|modern society;in society|community|
+# 24|Dijital araçlar|Digital tools
+digital|adj|dijital|We live in a digital world.|Dijital bir dünyada yaşıyoruz.|Digital skills are essential.|Dijital beceriler şart.|digital literacy;digital tool|electronic|analogue
+tool|n|araç|This is a helpful tool.|Bu yararlı bir araç.|Choose the tool that fits the goal.|Amaca uyan aracı seç.|digital tool;a useful tool|instrument|
+software|n|yazılım|The school bought new software.|Okul yeni yazılım aldı.|Update your software regularly.|Yazılımını düzenli güncelle.|install software|program|hardware
+program|n|program|I wrote a small program.|Küçük bir program yazdım.|The training program lasts a week.|Eğitim programı bir hafta sürüyor.|computer program;training program|software|
+computer science|n|bilgisayar bilimi|He studied computer science.|Bilgisayar bilimi okudu.|Computer science is now taught early.|Bilgisayar bilimi artık erken yaşta öğretiliyor.|study computer science|computing|
+code|n|kod|The students wrote simple code.|Öğrenciler basit kod yazdı.|Enter the code to join.|Katılmak için kodu girin.|write code;access code||
+robot|n|robot|The children built a robot.|Çocuklar robot yaptı.|A robot cannot replace a good teacher.|Robot iyi bir öğretmenin yerini tutamaz.|build a robot|machine|
+machine|n|makine|The coffee machine is broken.|Kahve makinesi bozuk.|The machine learns from examples.|Makine örneklerden öğrenir.|washing machine;machine learning|device|
+network|n|ağ|The network is down.|Ağ çöktü.|Conferences help you build a network.|Konferanslar çevre edinmeye yardım eder.|social network;professional network|web|
+server|n|sunucu|The server is not responding.|Sunucu yanıt vermiyor.|The data is stored on a secure server.|Veri güvenli bir sunucuda saklanıyor.|web server||
+cloud|n|bulut|There is one white cloud in the sky.|Gökyüzünde beyaz bir bulut var.|I save my files in the cloud.|Dosyalarımı bulutta saklıyorum.|cloud storage;in the cloud||
+database|n|veri tabanı|Search the database for articles.|Makaleler için veri tabanını tarayın.|The database contains 1200 words.|Veri tabanında 1200 kelime var.|online database;search a database||
+data|n|veri|We collected data from surveys.|Anketlerden veri topladık.|Student data must be protected.|Öğrenci verisi korunmalı.|collect data;data analysis|information|
+privacy|n|mahremiyet, gizlilik|Privacy matters online.|Çevrim içinde gizlilik önemlidir.|The tool raises privacy concerns.|Araç gizlilik kaygısı doğuruyor.|data privacy;protect privacy|confidentiality|
+security|n|güvenlik|Use two steps for security.|Güvenlik için iki adımlı doğrulama kullan.|Security is part of digital literacy.|Güvenlik dijital okuryazarlığın parçasıdır.|online security;security check|safety|
+protect|v|korumak|Protect your password.|Şifreni koru.|Laws protect children's data.|Yasalar çocukların verisini korur.|protect from;protect data|guard|expose
+install|v|kurmak, yüklemek|Install the app on your phone.|Uygulamayı telefonuna kur.|The technician installed the projector.|Teknisyen projeksiyonu kurdu.|install software|set up|remove
+update|v|güncellemek|Update the app before the lesson.|Dersten önce uygulamayı güncelle.|I updated my slides.|Slaytlarımı güncelledim.|software update;keep updated|upgrade|
+delete|v|silmek|I deleted the file by mistake.|Dosyayı yanlışlıkla sildim.|You can delete your data at any time.|Verilerini istediğin zaman silebilirsin.|delete a file|remove|save
+copy|v|kopyalamak|Don't copy without giving credit.|Kaynak göstermeden kopyalama.|Copy the link and send it.|Bağlantıyı kopyalayıp gönder.|copy and paste;make a copy|duplicate|
+print|v|yazdırmak|I need to print my poster.|Posterimi bastırmam lazım.|Print the handout for each table.|Her masaya bir kopya yazdır.|print out;print a copy||
+projector|n|projeksiyon cihazı|The projector is not working.|Projeksiyon çalışmıyor.|Connect your laptop to the projector.|Dizüstünü projeksiyona bağla.|projector screen||
+slide|n|slayt|Next slide, please.|Sonraki slayt lütfen.|Keep each slide simple.|Her slaytı sade tut.|slide show;presentation slide||
+design|v|tasarlamak|I designed the poster myself.|Posteri kendim tasarladım.|How do you design a fair test?|Adil bir test nasıl tasarlanır?|design a study;web design|plan|
+create|v|oluşturmak, yaratmak|Students create their own stories.|Öğrenciler kendi hikâyelerini yaratır.|AI can create images and text.|YZ görsel ve metin üretebilir.|create content;create an account|produce|destroy
+produce|v|üretmek|The model produces text.|Model metin üretir.|The farm produces olive oil.|Çiftlik zeytinyağı üretiyor.|produce results|generate|consume
+automatic|adj|otomatik|The door is automatic.|Kapı otomatik.|The app sends automatic reminders.|Uygulama otomatik hatırlatma gönderiyor.|automatic reply|automated|manual
+virtual|adj|sanal|We held a virtual meeting.|Sanal toplantı yaptık.|The virtual classroom was full.|Sanal sınıf doluydu.|virtual reality;virtual meeting|online|physical
+interactive|adj|etkileşimli|The lesson was interactive.|Ders etkileşimliydi.|Interactive tasks keep students active.|Etkileşimli görevler öğrenciyi etkin tutar.|interactive whiteboard||passive
+user|n|kullanıcı|The app has many users.|Uygulamanın çok kullanıcısı var.|Users can choose a provider.|Kullanıcılar sağlayıcı seçebilir.|user interface;user data||
+setting|n|ayar; ortam|Open the settings menu.|Ayarlar menüsünü aç.|The study took place in a school setting.|Çalışma okul ortamında yapıldı.|privacy settings;school setting|option|
+feature|n|özellik|This feature saves time.|Bu özellik zaman kazandırır.|A key feature of the model is speed.|Modelin temel özelliklerinden biri hız.|key feature;new feature|characteristic|
+function|n|işlev|What is the function of this button?|Bu düğmenin işlevi ne?|The function of feedback is to guide.|Geri bildirimin işlevi yol göstermektir.|main function|purpose|
+version|n|sürüm|I have the latest version.|Son sürüm bende.|This is the final version of my poster.|Posterimin son hâli bu.|latest version;final version|edition|
+error|n|hata|An error message appeared.|Bir hata mesajı çıktı.|The model can make factual errors.|Model olgusal hatalar yapabilir.|error message;human error|mistake|
+input|n|girdi|The output depends on the input.|Çıktı girdiye bağlıdır.|Learners need comprehensible input.|Öğrenenlerin anlaşılır girdiye ihtiyacı var.|comprehensible input;user input||output
+output|n|çıktı|Check the output carefully.|Çıktıyı dikkatle kontrol et.|Speaking and writing are output.|Konuşma ve yazma çıktıdır.|model output;output activity|product|input
+# 25|Yapay zekâ|Artificial intelligence
+artificial intelligence|n|yapay zekâ|Artificial intelligence is everywhere.|Yapay zekâ her yerde.|My research is about artificial intelligence in education.|Araştırmam eğitimde yapay zekâ üzerine.|artificial intelligence tools|AI|
+algorithm|n|algoritma|The algorithm plans your reviews.|Algoritma tekrarlarını planlar.|Students should know how algorithms affect them.|Öğrenciler algoritmaların onları nasıl etkilediğini bilmeli.|search algorithm||
+model|n|model|The model was trained on many texts.|Model birçok metinle eğitildi.|We propose a simple model of AI literacy.|Basit bir YZ okuryazarlığı modeli öneriyoruz.|language model;role model|framework|
+prompt|n|istem, komut|Write a clear prompt.|Net bir istem yaz.|A good prompt gives context.|İyi bir istem bağlam verir.|write a prompt;writing prompt||
+generate|v|üretmek|The tool can generate quiz questions.|Araç sınav sorusu üretebilir.|Solar panels generate electricity.|Güneş panelleri elektrik üretir.|generate text;generate ideas|produce|
+chatbot|n|sohbet robotu|I asked the chatbot a question.|Sohbet robotuna soru sordum.|A chatbot can sound confident and still be wrong.|Sohbet robotu emin konuşup yine de yanılabilir.|AI chatbot|virtual assistant|
+train|v|eğitmek (model, kişi)|They train the model on data.|Modeli veriyle eğitiyorlar.|We train teachers to use the tool.|Öğretmenleri aracı kullanmaları için eğitiyoruz.|train a model;train staff|teach|
+predict|v|tahmin etmek|The system predicts the next word.|Sistem sonraki kelimeyi tahmin eder.|It is hard to predict the future.|Geleceği kestirmek zor.|predict the outcome|forecast|
+pattern|n|örüntü, kalıp|I noticed a pattern in my mistakes.|Hatalarımda bir örüntü fark ettim.|The model finds patterns in data.|Model veride örüntü bulur.|sentence pattern;behaviour pattern|structure|
+intelligent|adj|zeki, akıllı|Dolphins are intelligent animals.|Yunuslar zeki hayvanlardır.|An intelligent tutor adapts to you.|Akıllı öğretici sana uyum sağlar.|intelligent system|smart|
+automate|v|otomatikleştirmek|We can automate simple tasks.|Basit işleri otomatikleştirebiliriz.|Don't automate the thinking.|Düşünmeyi otomatiğe bağlama.|automate a process|mechanise|
+automation|n|otomasyon|Automation changes many jobs.|Otomasyon birçok işi değiştiriyor.|Automation saves teachers time.|Otomasyon öğretmenlere zaman kazandırır.|office automation||
+human|n|insan|Only a human can care.|Yalnızca insan önemseyebilir.|Keep a human in the loop.|Süreçte insan denetimi bulunsun.|human being;human rights|person|machine
+machine learning|n|makine öğrenmesi|Machine learning uses examples.|Makine öğrenmesi örnek kullanır.|We introduced machine learning with games.|Makine öğrenmesini oyunlarla tanıttık.|machine learning model||
+recognise|v|tanımak|The app can recognise my voice.|Uygulama sesimi tanıyabiliyor.|I didn't recognise him at first.|İlk başta onu tanıyamadım.|recognise a voice;speech recognition|identify|
+translate|v|çevirmek|Can you translate this?|Bunu çevirebilir misin?|The tool translates the abstract quickly.|Araç özeti hızla çeviriyor.|translate into;translate from|interpret|
+translation|n|çeviri|The translation is not accurate.|Çeviri doğru değil.|Check machine translation carefully.|Makine çevirisini dikkatle kontrol edin.|machine translation||
+speech|n|konuşma, söz|She gave a short speech.|Kısa bir konuşma yaptı.|Speech recognition is not perfect.|Konuşma tanıma kusursuz değil.|give a speech;speech recognition|talk|
+image|n|görüntü, görsel|The image shows a classroom.|Görsel bir sınıfı gösteriyor.|AI can create realistic images.|YZ gerçekçi görseller üretebilir.|image generation;public image|picture|
+text|n|metin|Read the text twice.|Metni iki kez oku.|The system analyses student texts.|Sistem öğrenci metinlerini çözümlüyor.|written text;text message|passage|
+content|n|içerik|The content of the lesson is rich.|Dersin içeriği zengin.|Always verify AI-generated content.|YZ üretimi içeriği mutlaka doğrulayın.|content creation;table of contents|material|
+response|n|yanıt|I got a quick response.|Hızlı yanıt aldım.|The response sounded fluent but was wrong.|Yanıt akıcıydı ama yanlıştı.|in response to;quick response|reply|
+context|n|bağlam|Guess the word from context.|Kelimeyi bağlamdan tahmin et.|AI may miss the local context.|YZ yerel bağlamı kaçırabilir.|in context;social context|setting|
+reliable|adj|güvenilir|Is this source reliable?|Bu kaynak güvenilir mi?|We need a reliable internet connection.|Güvenilir bir bağlantı lazım.|reliable source;reliable data|trustworthy|unreliable
+limitation|n|sınırlılık|Every tool has limitations.|Her aracın sınırları var.|We discuss the limitations of the study.|Çalışmanın sınırlılıklarını tartışıyoruz.|main limitation;limitations of the study|restriction|
+potential|n|potansiyel|She has great potential.|Büyük bir potansiyeli var.|AI has potential to support teachers.|YZ'nin öğretmenlere destek olma potansiyeli var.|full potential;potential to|possibility|
+risk|n|risk|There is a risk of copying.|Kopyalama riski var.|We weigh the risks and benefits.|Risk ve yararları tartıyoruz.|take a risk;at risk|danger|safety
+powerful|adj|güçlü|This is a powerful computer.|Bu güçlü bir bilgisayar.|Questions are powerful learning tools.|Sorular güçlü öğrenme araçlarıdır.|powerful tool|strong|weak
+rapidly|adv|hızla|The field is changing rapidly.|Alan hızla değişiyor.|The number of users grew rapidly.|Kullanıcı sayısı hızla arttı.|grow rapidly|quickly|slowly
+emerging|adj|yeni gelişen|AI is an emerging field in schools.|YZ okullarda yeni gelişen bir alan.|The poster looks at emerging practices.|Poster yeni uygulamalara bakıyor.|emerging technology|developing|established
+integrate|v|bütünleştirmek|We integrate AI into science lessons.|YZ'yi fen derslerine entegre ediyoruz.|The app integrates listening and speaking.|Uygulama dinleme ve konuşmayı birleştiriyor.|integrate into;fully integrated|combine|separate
+adapt|v|uyum sağlamak, uyarlamak|Teachers adapt quickly.|Öğretmenler çabuk uyum sağlar.|The system adapts to your level.|Sistem seviyene uyum gösterir.|adapt to;adapt materials|adjust|
+personalise|v|kişiselleştirmek|The app personalises the plan.|Uygulama planı kişiselleştirir.|AI can personalise feedback.|YZ geri bildirimi kişiselleştirebilir.|personalised learning|tailor|
+assistant|n|asistan, yardımcı|The assistant answers simple questions.|Asistan basit soruları yanıtlar.|She is a research assistant.|O bir araştırma görevlisi.|teaching assistant;voice assistant|helper|
+decision-making|n|karar verme|Students practise decision-making.|Öğrenciler karar verme çalışır.|Who is responsible for automated decision-making?|Otomatik karar vermeden kim sorumlu?|decision-making process||
+innovation|n|yenilik|Innovation needs time.|Yenilik zaman ister.|The school supports innovation in teaching.|Okul öğretimde yeniliği destekliyor.|technological innovation|novelty|tradition
+future-ready|adj|geleceğe hazır|We want future-ready students.|Geleceğe hazır öğrenciler istiyoruz.|A future-ready school keeps learning.|Geleceğe hazır okul öğrenmeyi sürdürür.|future-ready skills||
