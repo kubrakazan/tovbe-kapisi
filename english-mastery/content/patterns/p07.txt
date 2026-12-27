@@ -459,3 +459,45 @@ N I didn't forget to call.=Aramayı unutmadım.
 Q Did you forget to lock it?=Kilitlemeyi unuttun mu?
 ! I forgot locking the door (yapmadım)>I forgot to lock the door.|Yapılmayan iş: forget to.
 ? Why is the front door open?=Ön kapı neden açık?
+
+P I want to talk to + kişi|Biriyle konuşmak istiyorum|Birine ulaşmak veya konuşmak istediğini söylemek|"talk" fiilinden sonra kişi gelmeden önce "to" gerekir|C X|Telefon görüşmeleri|A2
+I want to talk to/you.=Seninle konuşmak istiyorum.
+I need to talk to/my husband.=Eşimle konuşmam gerekiyor.
+Can I talk to/the teacher?=Öğretmenle konuşabilir miyim?
+I talked to/my friend yesterday.=Dün arkadaşımla konuştum.
+I will talk to/my manager tomorrow.=Yarın müdürümle konuşacağım.
+I want to talk to/him in English.=Onunla İngilizce konuşmak istiyorum.
+I would like to talk to/the doctor.=Doktorla konuşmak istiyorum.
+I have to talk to/my students.=Öğrencilerimle konuşmalıyım.
+May I talk to/the director?=Müdürle görüşebilir miyim?
+She wants to talk to/her mother.=Annesiyle konuşmak istiyor.
+Did you talk to/the parents?=Velilerle konuştun mu?
+I often talk to/my neighbours.=Sık sık komşularımla konuşurum.
+I am going to talk to/the publisher.=Yayıncıyla konuşacağım.
+It was nice to talk to/you.=Seninle konuşmak güzeldi.
+I'd love to talk to/more researchers.=Daha çok araştırmacıyla konuşmayı çok isterim.
+N I don't want to talk to/anyone right now.=Şu an kimseyle konuşmak istemiyorum.
+Q Do you want to talk to/me?=Benimle konuşmak ister misin?
+! I want to talk him.>I want to talk to him.|"talk" + kişi arasında "to" gerekir.
+? Who do you want to talk to?=Kiminle konuşmak istiyorsun?
+
+P I have difficulty + fiil-ing|…-mekte zorlanıyorum|Zorlandığın bir beceriyi anlatmak|"difficulty" sonrasında fiil -ing alır, "to" gelmez|C V X|Problem çözme|B1
+I have difficulty/speaking/English.=İngilizce konuşmakta zorlanıyorum.
+I have difficulty/understanding/people.=İnsanları anlamakta zorlanıyorum.
+I have difficulty/remembering/words.=Kelimeleri hatırlamakta zorlanıyorum.
+I have difficulty/expressing/my ideas.=Fikirlerimi ifade etmekte zorlanıyorum.
+I have difficulty/forming/sentences.=Cümle kurmakta zorlanıyorum.
+I have difficulty/following/podcasts.=Podcast'leri takip etmekte zorlanıyorum.
+I have difficulty/sleeping/at night.=Geceleri uyumakta zorlanıyorum.
+I have difficulty/finding/the right word.=Doğru kelimeyi bulmakta zorlanıyorum.
+I have difficulty/getting up/early.=Erken kalkmakta zorlanıyorum.
+I have difficulty/reading/long articles.=Uzun makaleleri okumakta zorlanıyorum.
+I have difficulty/pronouncing/this word.=Bu kelimeyi telaffuz etmekte zorlanıyorum.
+I have difficulty/answering/quickly.=Hızlı cevap vermekte zorlanıyorum.
+I have difficulty/using/prepositions.=Edatları kullanmakta zorlanıyorum.
+I have difficulty/managing/my time.=Zamanımı yönetmekte zorlanıyorum.
+I have difficulty/hearing/the difference.=Farkı duymakta zorlanıyorum.
+N I don't have difficulty/reading/English.=İngilizce okumakta zorlanmıyorum.
+Q Do you have difficulty/understanding/me?=Beni anlamakta zorlanıyor musun?
+! I have difficulty to speak English.>I have difficulty speaking English.|"difficulty"den sonra fiil -ing alır.
+? What do you find difficult in English?=İngilizcede neyi zor buluyorsun?

@@ -113,7 +113,7 @@ export const accuracy = (results: ResultEvent[]) => {
 /** Hata kayıtlarından öncelikli kalıplar: en çok tekrarlanan açık hata önce. */
 export function errorPatterns(errors: ErrorEntry[]): { id: string; count: number }[] {
   const m = new Map<string, number>()
-  for (const e of errors) if (!e.resolved && e.ref && /^p\d+$/.test(e.ref)) m.set(e.ref, (m.get(e.ref) ?? 0) + (e.count ?? 1))
+  for (const e of errors) if (!e.resolved && e.ref && /^[pc]\d/.test(e.ref)) m.set(e.ref, (m.get(e.ref) ?? 0) + (e.count ?? 1))
   return [...m].map(([id, count]) => ({ id, count })).sort((a, b) => b.count - a.count)
 }
 

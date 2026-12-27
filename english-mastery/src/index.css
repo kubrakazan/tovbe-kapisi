@@ -31,3 +31,9 @@ body { @apply bg-cream text-ink antialiased dark:bg-slate-950 dark:text-slate-10
 @keyframes bob { 50% { transform: translateY(-4px); } }
 @keyframes mouth { from { transform: scaleY(0.3); } to { transform: scaleY(1.1); } }
 @media (prefers-reduced-motion: reduce) { .bob, .mouth { animation: none; } }
+@media print {
+  .no-print, nav, button, header a { display: none !important; }
+  body { background: #fff !important; color: #000 !important; }
+  .card { box-shadow: none !important; break-inside: avoid; }
+  .chapter + .chapter { break-before: page; }
+}

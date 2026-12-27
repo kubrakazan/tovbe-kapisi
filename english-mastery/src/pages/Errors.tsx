@@ -20,7 +20,7 @@ export default function Errors() {
       : <Retry key={active.id} e={active} onClose={() => setActive(null)} />)}
     {!open.length && <p className="card">{t('Henüz açık hata yok.', 'No open mistakes.')}</p>}
     {!active && open.slice(0, 100).map((e) => <div key={e.id} className="card flex items-center gap-3 !p-3">
-      <div className="flex-1"><span className="chip">{e.module}</span>{(e.count ?? 1) > 1 && <span className="chip ml-1 !bg-amber-200 !text-amber-950">{e.count}× {t('tekrarlandı', 'repeated')}</span>}<p>{e.prompt}</p>
+      <div className="flex-1"><span className="chip">{e.module.split(':')[0]}</span>{(e.count ?? 1) > 1 && <span className="chip ml-1 !bg-amber-200 !text-amber-950">{e.count}× {t('tekrarlandı', 'repeated')}</span>}<p>{e.prompt}</p>
         {e.answer && <p className="text-sm text-rose-600">✗ {e.answer}</p>}<p className="text-sm text-emerald-700 dark:text-emerald-400">✓ {e.correct}</p>{e.note && <p className="muted text-sm">{e.note}</p>}
         <Related e={e} /></div>
       <button type="button" className="btn" onClick={() => setActive(e)}>{t('Tekrar çalış', 'Retry')}</button>

@@ -20,6 +20,13 @@ const RULES: [RegExp, (m: RegExpMatchArray) => string, string, string?][] = [
   [/\b(want|need|hope|plan|decide|would like) (go|be|learn|see|visit|study|speak|present|improve|do|have)\b/i, (m) => `${m[1]} to ${m[2]}`, 'Bu fiilden sonra "to" gerekir.'],
   [/\b(can|could|should|must|will|would|might) to\b/i, (m) => m[1], 'Modal fiilden sonra "to" gelmez.'],
   [/\bmarried with\b/i, () => 'married to', 'married to.'],
+  [/\b(talk|talks|talked|talking) (him|her|me|them|us|my \w+|the teacher|the manager)\b/i, (m) => `${m[1]} to ${m[2]}`, '"talk" + kişi arasında "to" gerekir.', 'I want to talk to + kişi'],
+  [/\bdifficulty to (speak|understand|remember|express|form|learn|read|write|follow|find)\b/i, (m) => `difficulty ${m[1].replace(/e$/, '')}ing`, '"difficulty"den sonra fiil -ing alır.', 'I have difficulty + fiil-ing'],
+  [/\b(say|said|says) (me|him|her|us|them)\b/i, (m) => `${({ say: 'tell', said: 'told', says: 'tells' } as Record<string, string>)[m[1].toLowerCase()]} ${m[2]}`, 'Kişi hemen arkadan geliyorsa "tell"; "say" ise "say to me" olur.'],
+  [/\b(make|makes|made) (homework|my homework|sport|the housework)\b/i, (m) => `${({ make: 'do', makes: 'does', made: 'did' } as Record<string, string>)[m[1].toLowerCase()]} ${m[2]}`, 'Ödev, spor, ev işi "do" ile kullanılır.'],
+  [/\b(do|does|did) (a mistake|a decision|a phone call|a plan)\b/i, (m) => `${({ do: 'make', does: 'makes', did: 'made' } as Record<string, string>)[m[1].toLowerCase()]} ${m[2]}`, 'Hata, karar, telefon, plan "make" ile kullanılır.'],
+  [/\b(hear|hearing) (music|the radio|a podcast|podcasts)\b/i, (m) => `listen to ${m[2]}`, 'Bilerek dinlemek "listen to"dur; "hear" kulağa gelmektir.'],
+  [/\b(teach|teaching|taught) (how )?(english|turkish|it) from\b/i, (m) => m[0].replace(/^teach/i, 'learn'), 'Birinden öğrenmek "learn from"dur; "teach" öğretmektir.'],
   [/\bdepends of\b/i, () => 'depends on', 'depend on.', 'It depends on + isim'],
   // yardımcı fiilsiz soru: "You think … ?" → "Do you think …?"
   [/^\s*you think\b(?=.*\?\s*$)/i, () => 'Do you think', 'Soru kurarken başa "Do" gelir.', 'Do you think + özne + fiil?'],

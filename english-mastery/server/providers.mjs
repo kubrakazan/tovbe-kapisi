@@ -11,23 +11,24 @@ export class ProviderError extends Error {
 }
 const need = (name) => { if (!configured()[name]) throw new ProviderError(`${name} anahtarı sunucuda yapılandırılmamış.`, 501) }
 const call = async (url, init) => {
-  const r = await fetch(url, { ...init, signal: AbortSignal.timeout(60_000) })
+  const r = await fetch(url, { ...init, signal: AbortSignal.timeout(180_000) })
   if (!r.ok) { console.error('provider', new URL(url).host, r.status, (await r.text()).slice(0, 500)); throw new ProviderError(`Servis hatası (${r.status}).`) }
   return r
 }
 
 let claude
-export async function llmJson(provider, system, messages, schema) {
+export async function llmJson(provider, system, messages, schema, maxTokens = 8000) {
   need(provider)
   if (provider === 'anthropic') {
     claude ??= new Anthropic()
     let res
     try {
-      res = await claude.beta.messages.create({
-        model: env.ANTHROPIC_MODEL || 'claude-opus-5-6', max_tokens: 8000, system, messages,
+      // uzun çıktılarda HTTP zaman aşımını önlemek için akışla alınır
+      res = await claude.beta.messages.stream({
+        model: env.ANTHROPIC_MODEL || 'claude-opus-5-6', max_tokens: maxTokens, system, messages,
         betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',
         output_config: { effort: 'low', format: { type: 'json_schema', schema } },
-      })
+      }).finalMessage()
     } catch (e) {
       if (e instanceof Anthropic.AuthenticationError) throw new ProviderError('Anthropic anahtarı geçersiz.')
       if (e instanceof Anthropic.RateLimitError) throw new ProviderError('Anthropic hız sınırı; biraz sonra deneyin.', 429)

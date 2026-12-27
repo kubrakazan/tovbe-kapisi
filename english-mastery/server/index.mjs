@@ -122,7 +122,7 @@ app.post('/api/chat', paid, async (req, res) => {
   const system = `You are an English speaking coach. Play this role: ${str(role, 200)}. The learner is a Turkish teacher and researcher; their speaking score is ${Number(level) || 30}/100, so match your vocabulary and sentence length to that level.
 "reply" is what you say next: react briefly, then ask exactly one question, and stop. Never correct mistakes inside "reply".
 "corrections" lists only the important errors in the learner's last message (ignore punctuation and capitalisation, which come from speech recognition); "why" is a short explanation in Turkish. "natural" is a more natural way to say their last message, or empty. "vocabulary" is one short comment in Turkish about their word choice.`
-  res.json(await P.llmJson(provider(req.body.provider), system, messages, obj({ reply: { type: 'string' }, corrections: fixes, natural: { type: 'string' }, vocabulary: { type: 'string' } })))
+  res.json(await P.llmJson(provider(req.body.provider), `${system}\n"replyTr" is the Turkish translation of "reply" (shown only if the learner asks).`, messages, obj({ reply: { type: 'string' }, replyTr: { type: 'string' }, corrections: fixes, natural: { type: 'string' }, vocabulary: { type: 'string' } })))
 })
 app.post('/api/feedback', paid, async (req, res) => {
   const text = str(req.body?.text, 1000), context = str(req.body?.context, 300)
@@ -130,6 +130,28 @@ app.post('/api/feedback', paid, async (req, res) => {
     'You check one sentence written by a Turkish learner of English. "correct" is true if it is grammatical and uses the target word or pattern properly. "corrected" is the corrected sentence. "explanation" is a short explanation in Turkish.',
     [{ role: 'user', content: `${context}\nSentence: ${text}` }],
     obj({ correct: { type: 'boolean' }, corrected: { type: 'string' }, explanation: { type: 'string' } })))
+})
+
+const str_ = { type: 'string' }, list = (items) => ({ type: 'array', items })
+const analysis = obj({
+  corrections: list(obj({ original: str_, corrected: str_, explanation: str_, important: { type: 'boolean' }, uncertain: { type: 'boolean' }, pattern: str_ })),
+  unclear: list(obj({ text: str_, interpretation: str_ })),
+  corrected: str_, natural: str_, simple: str_,
+  vocabulary: list(obj({ word: str_, tr: str_, example: str_ })),
+  confused: list(obj({ pair: str_, note: str_ })),
+  strengths: list(str_), nextStep: str_,
+  patterns: list(obj({ frame: str_, tr: str_, use: str_, logic: str_, category: str_, mistakeWrong: str_, mistakeWhy: str_, question: str_, questionTr: str_,
+    examples: list(obj({ fixed: str_, variable: str_, tr: str_ })) })),
+})
+app.post('/api/analyze', paid, async (req, res) => {
+  const text = str(req.body?.text, 6000), topic = str(req.body?.topic, 100)
+  const known = Array.isArray(req.body?.patterns) ? req.body.patterns.slice(0, 400).map((p) => str(p, 80)) : []
+  const system = `You are a personal English tutor for a Turkish teacher and textbook writer at about CEFR A2 (speaking score ${Number(req.body?.level) || 30}/100). The text is a transcript of free speech from speech recognition, so ignore punctuation and capitalisation. All explanations, "note", "interpretation", "strengths", "nextStep" and "tr" fields are in Turkish.
+corrections: every real mistake; "original" must be an exact substring of the transcript. If the intended meaning is unclear, do not guess a correction: add it to "unclear" with your interpretation, or set uncertain=true. "pattern" is the frame it practises: reuse one from the known list when it fits, otherwise a new frame like "Talk to + person", or empty.
+corrected: the whole speech, meaning preserved. natural: a more natural version. simple: an easier A2 version.
+patterns: at most 3 frames that are NOT in the known list and are worth practising. Each has 15 to 20 natural everyday examples; in each example "fixed" is the fixed part and "variable" the rest, so that fixed + " " + variable is the sentence.`
+  res.json(await P.llmJson(provider(req.body.provider), system,
+    [{ role: 'user', content: `Topic: ${topic}\nKnown patterns: ${known.join('; ')}\n\nTranscript:\n${text}` }], analysis, 32000))
 })
 
 /** Aynı içerik için ikinci kez ücretli çağrı yapılmaz. */

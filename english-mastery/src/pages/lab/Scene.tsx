@@ -34,11 +34,13 @@ export default function LabScene() {
   const day = Math.min(30, Math.max(1, Number(useParams().day) || app.day))
   const [params] = useSearchParams()
   const kind = params.get('kind') === 'podcast' ? 'podcast' : 'scene'
-  const lines = useMemo(() => compose(content.patterns.filter((p) => p.day === day), kind, day), [day, kind])
+  // ids verilirse kişisel dersin kalıpları kullanılır
+  const ids = params.get('ids')
+  const lines = useMemo(() => compose(ids ? ids.split(',').map((id) => content.patterns.find((p) => p.id === id)!).filter(Boolean) : content.patterns.filter((p) => p.day === day), kind, ids ? 0 : day), [day, kind, ids])
   const [en, setEn] = useState(true)
   const [tr, setTr] = useState(false)
   const [rate, setRate] = useState(0.9)
-  const [mode, setMode] = useState<'watch' | 'repeat' | 'role' | 'build'>('watch')
+  const [mode, setMode] = useState<'watch' | 'repeat' | 'role' | 'build'>(params.get('mode') === 'repeat' ? 'repeat' : 'watch')
   const [role, setRole] = useState<0 | 1>(1)
   const [waiting, setWaiting] = useState(false)
   const [said, setSaid] = useState('')
@@ -57,7 +59,7 @@ export default function LabScene() {
   const scene: Scene = { day, title: '', place: '', bg: PLACES[day % PLACES.length], speakers: ['Alex', 'Maya'], lines: [], seconds: 0 }
   const current = line.p ? line : lines.find((l, k) => k > i && l.p)
   const text = (l: Line) => <>{en ? <Marked line={l} /> : <span className="opacity-50">• • •</span>}{tr && <span className="block text-sm text-amber-500">{l.tr}</span>}</>
-  return <Page title={kind === 'scene' ? `🎬 ${t('Kalıp sahnesi', 'Pattern scene')}` : '🎙 Pattern Talk'} sub={`${t('Gün', 'Day')} ${day} · ${t('günün kalıplarıyla kısa soru-cevaplar', 'short Q&A with today’s patterns')}`} back={`/lab/day/${day}`}>
+  return <Page title={kind === 'scene' ? `🎬 ${t('Kalıp sahnesi', 'Pattern scene')}` : '🎙 Pattern Talk'} sub={ids ? t('Kişisel kalıplarınla kısa soru-cevaplar', 'Short Q&A with your patterns') : `${t('Gün', 'Day')} ${day} · ${t('günün kalıplarıyla kısa soru-cevaplar', 'short Q&A with today’s patterns')}`} back={ids ? '/tutor/today' : `/lab/day/${day}`}>
     <div className="card space-y-3">
       {kind === 'scene' && <><Stage scene={scene} speaker={line.who} talking={player.playing && !waiting} />
         <div className="min-h-16 rounded-xl bg-slate-900 p-3 text-center text-white" data-testid="subtitle">{waiting ? <b>🎤 {t('Sıra sende', 'Your turn')}: {line.tr}</b> : text(line)}</div>
@@ -82,6 +84,6 @@ export default function LabScene() {
       <button type="button" className="cursor-pointer" aria-label={`play line ${k + 1}`} onClick={() => { stopAll(); void player.play(k, true) }}>▶</button>
       <div><b>{l.who ? 'Maya' : 'Alex'}:</b> {text(l)}</div>
     </div>)}</div>
-    <button type="button" className="btn-green w-full" onClick={() => app.markDone(`lab${day}`, kind)}>✓ {t('Tamamladım', 'Done')}{app.days[`lab${day}`]?.[kind] && ' ✓'}</button>
+    <button type="button" className="btn-green w-full" onClick={() => app.markDone(ids ? `tutor-${app.today}` : `lab${day}`, kind)}>✓ {t('Tamamladım', 'Done')}{app.days[ids ? `tutor-${app.today}` : `lab${day}`]?.[kind] && ' ✓'}</button>
   </Page>
 }

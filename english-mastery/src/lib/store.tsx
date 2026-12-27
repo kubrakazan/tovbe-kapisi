@@ -6,7 +6,7 @@ import { newProgress, review, Rating, dueQueue } from './srs.ts'
 import { PATTERN_LADDER } from './lab.ts'
 import { currentDay, newWordTarget } from './planner.ts'
 import { setSpeechDefaults } from './speech.ts'
-import type { ActivityEvent, ErrorEntry, Evidence, ItemProgress, Profile, ResultEvent, Settings, Skill, Strand } from './types.ts'
+import type { ActivityEvent, ErrorEntry, Evidence, ItemProgress, Pattern, Profile, ResultEvent, Settings, Skill, Strand, TutorSession } from './types.ts'
 import { dateKey } from './util.ts'
 
 const DEFAULT_SETTINGS: Settings = {
@@ -22,20 +22,21 @@ interface Data {
   events: ActivityEvent[]; errors: ErrorEntry[]; results: ResultEvent[]; days: Record<string, Record<string, boolean>>
   personal: string[] // kişisel kalıp listesi
   seenEx: Set<string> // karşılaşılan örnek cümleler ("p1:3")
+  sessions: TutorSession[]; custom: Pattern[] // öğretmenin ürettiği kişisel kalıplar
 }
 
 async function loadData(): Promise<Data> {
   const d = await db()
-  const [settings, profile, days, words, patterns, events, errors, results, personal, seenEx] = await Promise.all([
+  const [settings, profile, days, words, patterns, events, errors, results, personal, seenEx, sessions, custom] = await Promise.all([
     d.get('kv', 'settings'), d.get('kv', 'profile'), d.get('kv', 'days'), d.getAll('words'), d.getAll('patterns'),
-    d.getAll('events'), d.getAll('errors'), d.getAll('results'), d.get('kv', 'personal'), d.get('kv', 'seenEx'),
+    d.getAll('events'), d.getAll('errors'), d.getAll('results'), d.get('kv', 'personal'), d.get('kv', 'seenEx'), d.get('kv', 'sessions'), d.get('kv', 'custom'),
   ])
   const p = profile ?? defaultProfile()
   if (!profile) await d.put('kv', p, 'profile')
   return {
     settings: { ...DEFAULT_SETTINGS, ...settings }, profile: p, days: days ?? {},
     words: new Map(words.map((w: ItemProgress) => [w.id, w])), patterns: new Map(patterns.map((w: ItemProgress) => [w.id, w])),
-    events, errors, results, personal: personal ?? [], seenEx: new Set<string>(seenEx ?? []),
+    events, errors, results, personal: personal ?? [], seenEx: new Set<string>(seenEx ?? []), sessions: sessions ?? [], custom: custom ?? [],
   }
 }
 
@@ -70,6 +71,31 @@ function makeActions(data: Data, bump: () => void) {
       return kv('personal', data.personal)
     },
     removePersonal: (id: string) => { data.personal = data.personal.filter((x) => x !== id); return kv('personal', data.personal) },
+    saveSession: (s: TutorSession) => {
+      data.sessions = [...data.sessions.filter((x) => x.id !== s.id), s]
+      return kv('sessions', data.sessions)
+    },
+    addCustom: (list: Pattern[]) => {
+      if (!list.length) return Promise.resolve()
+      data.custom = [...data.custom, ...list]
+      return kv('custom', data.custom)
+    },
+    /** Konuşmaları, ses kayıtlarını ve onlardan doğan hata kayıtlarını siler. ids verilmezse hepsi. */
+    deleteSessions: async (ids?: string[]) => {
+      const gone = data.sessions.filter((s) => !ids || ids.includes(s.id))
+      const d = await db()
+      for (const s of gone) if (s.audio) await d.delete('media', s.audio)
+      const mine = data.errors.filter((e) => (!ids && (e.module.startsWith('tutor') || e.module === 'coach' || e.module === 'lab')) || gone.some((s) => e.module === `tutor:${s.id}`))
+      for (const e of mine) await d.delete('errors', e.id!)
+      data.errors = data.errors.filter((e) => !mine.includes(e))
+      data.sessions = data.sessions.filter((s) => !gone.includes(s))
+      if (!ids) {
+        // kalıp kayıtlarında saklanan kendi cümlelerin de silinmesi
+        for (const p of data.patterns.values()) if (p.own.length) await put('patterns', { ...p, own: [] })
+        for (const k of await d.getAllKeys('media')) if (String(k).startsWith('rec:')) await d.delete('media', k)
+      }
+      await kv('sessions', data.sessions)
+    },
     markSeen: (keys: string[]) => {
       const fresh = keys.filter((k) => !data.seenEx.has(k))
       if (!fresh.length) return Promise.resolve()
@@ -129,10 +155,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const value = useMemo(() => {
     if (!content || !data || !actions.current) return null
+    const merged = data.custom.length ? { ...content, patterns: [...content.patterns, ...data.custom] } : content
     const today = dateKey()
     const due = dueQueue([...data.words.values()])
     return {
-      ...data, ...actions.current, content, today, version, reload, due,
+      ...data, ...actions.current, content: merged, today, version, reload, due,
       day: currentDay(data.profile.startDate, today),
       t: (tr: string, en: string) => (data.settings.uiLang === 'tr' ? tr : en),
       target: newWordTarget(data.settings.mode, data.results, due.length),

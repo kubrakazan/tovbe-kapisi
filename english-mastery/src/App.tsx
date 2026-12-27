@@ -18,10 +18,17 @@ import LabHub, { LabLibrary, LabProgress } from './pages/lab/Hub.tsx'
 import PatternStages from './pages/lab/Stages.tsx'
 import LabDay, { LabDrill, LabTalk, LabWords } from './pages/lab/Day.tsx'
 import LabScene from './pages/lab/Scene.tsx'
+import TutorHub from './pages/tutor/Hub.tsx'
+import Studio from './pages/tutor/Studio.tsx'
+import TutorTalk from './pages/tutor/Talk.tsx'
+import Book, { Chapter, Print } from './pages/tutor/Book.tsx'
+import ConfusedWords from './pages/tutor/Words.tsx'
+import Reflex from './pages/tutor/Reflex.tsx'
+import TutorToday, { TutorEval } from './pages/tutor/Today.tsx'
 import Settings from './pages/Settings.tsx'
 
-const NAV = [['/', '🏠', 'Bugün', 'Today'], ['/levels', '📦', 'Paketler', 'Packs'], ['/lab', '💬', 'Lab', 'Lab'], ['/coach', '🗣', 'Koç', 'Coach'], ['/more', '☰', 'Menü', 'Menu']] as const
-const MENU = [['/lab', '💬', 'Speaking Pattern Lab', 'Speaking Pattern Lab'], ['/words', '🗂', 'Yeni kelimeler', 'New words'], ['/review', '🔁', 'Aktif tekrar', 'Review'], ['/dictionary', '🔎', 'Kelime kütüphanesi', 'Word library'],
+const NAV = [['/', '🏠', 'Bugün', 'Today'], ['/levels', '📦', 'Paketler', 'Packs'], ['/lab', '💬', 'Lab', 'Lab'], ['/tutor', '🧑‍🏫', 'Öğretmenim', 'Tutor'], ['/more', '☰', 'Menü', 'Menu']] as const
+const MENU = [['/coach', '🗣', 'Konuşma koçu', 'Coach'], ['/tutor', '🧑‍🏫', 'AI İngilizce Öğretmenim', 'AI Tutor'], ['/lab', '💬', 'Speaking Pattern Lab', 'Speaking Pattern Lab'], ['/words', '🗂', 'Yeni kelimeler', 'New words'], ['/review', '🔁', 'Aktif tekrar', 'Review'], ['/dictionary', '🔎', 'Kelime kütüphanesi', 'Word library'],
   ['/patterns', '🧩', 'Cümle kalıpları', 'Patterns'], ['/grammar', '📐', 'Gramer', 'Grammar'], ['/cinema', '🎬', 'English Cinema', 'Cinema'], ['/podcast', '🎙', 'Podcast Studio', 'Podcasts'],
   ['/shadowing', '👥', 'Shadowing', 'Shadowing'], ['/assessment', '📝', 'Değerlendirme', 'Assessment'], ['/placement', '🎯', 'Seviye testi', 'Placement'], ['/errors', '📓', 'Hata defteri', 'Mistakes'], ['/settings', '⚙️', 'Ayarlar', 'Settings']] as const
 
@@ -86,13 +93,23 @@ function Shell() {
         <Route path="/lab/day/:day/drill" element={<LabDrill />} />
         <Route path="/lab/day/:day/talk" element={<LabTalk />} />
         <Route path="/lab/scene/:day" element={<LabScene />} />
+        <Route path="/tutor" element={<TutorHub />} />
+        <Route path="/tutor/speak" element={<Studio />} />
+        <Route path="/tutor/talk" element={<TutorTalk />} />
+        <Route path="/tutor/book" element={<Book />} />
+        <Route path="/tutor/book/print" element={<Print />} />
+        <Route path="/tutor/book/:id" element={<Chapter />} />
+        <Route path="/tutor/words" element={<ConfusedWords />} />
+        <Route path="/tutor/reflex" element={<Reflex />} />
+        <Route path="/tutor/today" element={<TutorToday />} />
+        <Route path="/tutor/today/eval" element={<TutorEval />} />
         <Route path="/errors" element={<Errors />} />
         <Route path="/settings" element={<Settings />} />
         <Route path="/more" element={<Menu />} />
         <Route path="*" element={<Home />} />
       </Routes>
     </main>
-    <nav className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
+    <nav className="no-print fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
       <div className="mx-auto flex max-w-3xl">{NAV.map(([to, icon, tr, en]) =>
         <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => `flex-1 py-2 text-center text-sm ${isActive ? 'font-bold text-brand' : 'muted'}`}><span className="block text-xl">{icon}</span>{t(tr, en)}</NavLink>)}</div>
     </nav>

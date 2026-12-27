@@ -24,7 +24,7 @@ Konuşma tanıma için Chrome veya Safari kullanın.
 | Ek seviye kelimesi (A1–C2) | 6176 |
 | Toplam | 7379 |
 | Fotoğraflı kart | 198 |
-| Cümle kalıbı / örnek | 300 / 1500 |
+| Cümle kalıbı / örnek (günlük programda 300) | 325 / 4.875 |
 | Podcast (30 günlük + 6 ileri) | 36 |
 | Sahne | 30 |
 | Gramer konusu | 14 |
@@ -79,6 +79,30 @@ npm run build && npm run e2e    # tarayıcıda uçtan uca (Playwright gerekir: n
 - **"Kalıcı öğrenildi":** en az iki ayrı günde hatırlama + dinleme + cümlede kullanma kanıtı ve uzun aralık gerekir.
 - **Four Strands:** 120 dakikalık planda her alan 30 dk; gerçek süre ölçülür ve geride kalan alan önerilir.
 - **Uyarlama:** yeni kelime hedefi tekrar başarısına ve birikmiş yüke göre, podcast hızı dinleme puanına göre değişir.
+
+## Speaking Pattern Lab (alt menü → Lab)
+
+- **Bugünün programı:** tekrar, 10 yeni kalıp, 35 kelime, 150 örnek (tanı 50, anla 50, hatırla 30, kullan 20), podcast, sahne, shadowing, soru-cevap, doğaçlama, gün sonu.
+- **Kalıp sayfası:** 8 aşama (keşfet, dinle, shadowing, kelime değiştir, hatırla, hızlı cevap, konuş, kalıcılık testi: 1/3/7/14/30 gün, FSRS ile uyarlanır).
+- "Öğrenildi" için farklı günlerde hatasız, bağımsız kullanım gerekir. Bazı kalıplar otomatik doğrulanamaz; uygulama bunu söyler.
+- Sahne ve podcastler, kalıpların yazılı soru-cevap çiftlerinden kurulur (bağlantılı bir hikâye değildir).
+
+## AI İngilizce Öğretmenim (alt menü → Öğretmenim)
+
+1. **Serbest konuşma stüdyosu:** konu seç, konuş veya yaz, "Bitirdim, analiz et".
+2. **Karşılıklı konuşma:** anında / sonda / yalnızca önemli hata düzeltme modu.
+3. **Benim İngilizce Kitabım:** bölümler, haftalık karşılaştırma, **PDF** (Yazdır → PDF olarak kaydet).
+4. **Karıştırılan kelimeler** (11 grup), **düşünme refleksi**, **bugünkü kişisel ders**.
+5. Silme: her bölümde ayrı, öğretmen ana sayfasında tümü (ses kayıtları dahil).
+
+| | Anahtarsız | Anahtarla (`ANTHROPIC_API_KEY` veya `OPENAI_API_KEY`, giriş gerekli) |
+|---|---|---|
+| Hata düzeltme | Sınırlı kural listesi; çoğu hatayı yakalayamaz | Yapay zekâ analizi (`/api/analyze`) |
+| Doğal / sade sürüm, kelime önerisi | Yok | Var |
+| Yeni kişisel kalıp (≥15 örnek) | Yok; kütüphanedeki kalıplara bağlanır | Üretilir, "yapay zekâ üretimi" diye işaretlenir |
+| Sohbet soruları | Hazır | Cevaba göre |
+
+Bu istekler ücretlidir. `claude-opus-5-6`: milyon girdi jetonu 4 $, çıktı 20 $ (Aralık 2026). Yapay zekâ yolu gerçek servisle henüz denenmedi; yalnızca taklit yanıtla test edildi.
 
 ## Bilinmesi gerekenler
 

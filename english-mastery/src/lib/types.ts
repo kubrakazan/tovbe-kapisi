@@ -58,3 +58,13 @@ export interface Profile {
   assessments: { day: number; date: string; scores: Partial<Record<Skill, number>> }[]
 }
 export interface DayState { done: Record<string, boolean> }
+
+export interface SessionFix { original: string; corrected: string; explanation: string; important: boolean; uncertain?: boolean; patternId?: string }
+/** Bir konuşma ve ondan üretilen ders ("Benim İngilizce Kitabım"ın bir bölümü). */
+export interface TutorSession {
+  id: string; ts: number; date: string; topic: string; kind: 'speech' | 'chat'; ai: boolean
+  original: string; corrected: string; natural?: string; simple?: string
+  fixes: SessionFix[]; unclear: { text: string; interpretation: string }[]
+  vocabulary: { word: string; tr: string; example: string }[]; confused: { pair: string; note: string }[]
+  strengths: string[]; nextStep: string; patternIds: string[]; audio?: string
+}
