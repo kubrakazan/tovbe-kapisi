@@ -7,12 +7,12 @@ import { canonical, shuffle } from '../lib/util.ts'
 import { checkSentence, frameAnchor } from '../lib/check.ts'
 import { isDue } from '../lib/srs.ts'
 import { api } from '../lib/api.ts'
+import { join } from '../lib/lab.ts'
 
 const ROLE: Record<string, [string, string, string]> = {
   S: ['bg-sky-200 text-sky-950', 'Özne', 'Subject'], V: ['bg-rose-200 text-rose-950', 'Fiil', 'Verb'], C: ['bg-violet-200 text-violet-950', 'Kalıp', 'Pattern'],
   X: ['bg-amber-200 text-amber-950', 'Tamamlayıcı', 'Complement'], T: ['bg-emerald-200 text-emerald-950', 'Zaman/Yer', 'Time/Place'],
 }
-const join = (parts: string[]) => parts.join(' ').replace(/\s+([,.?!;])/g, '$1')
 export const Parts = ({ parts, roles }: { parts: string[]; roles: string[] }) => (
   <span className="flex flex-wrap gap-1">{parts.map((p, i) => <span key={i} className={`rounded-lg px-2 py-0.5 ${ROLE[roles[i]]?.[0] ?? ''}`}>{p}</span>)}</span>
 )
@@ -68,6 +68,7 @@ export function PatternLab() {
   const next = content.patterns[content.patterns.indexOf(p) + 1]
   return (
     <Page key={p.id} title={p.frame} sub={p.tr} back={`/patterns/day/${p.day}`}>
+      <Link to={`/lab/p/${p.id}`} className="btn w-full">💬 {t('8 aşamalı konuşma laboratuvarı', '8-stage speaking lab')}</Link>
       <Info p={p} />
       <Order p={p} />
       <Complete p={p} />
@@ -145,8 +146,8 @@ function Gap({ answer, onResult, children }: { answer: string; onResult: (ok: bo
 function Complete({ p }: { p: Pattern }) {
   const { t, reviewPattern, result, addError } = useApp()
   const e = useMemo(() => p.ex[1 + Math.floor(Math.random() * (p.ex.length - 1))], [p.id])
-  const hole = e.parts.length - 1
-  const answer = e.parts[hole].replace(/[.?!]$/, '')
+  const hole = e.parts.reduce((last, x, k) => (/[a-z]/i.test(x) ? k : last), 0)
+  const answer = e.parts[hole].replace(/[.?!]+$/, '')
   return <section className="card"><h2>{t('Cümleyi tamamla', 'Complete the sentence')}</h2>
     <Gap answer={answer} onResult={(ok, given) => {
       void reviewPattern(p.id, ok); void result('sentence', ok)

@@ -9,6 +9,8 @@ export interface Word {
 export interface Pattern {
   id: string; day: number; frame: string; tr: string; use: string; logic: string; roles: string[]; cat: string
   ex: { parts: string[]; tr: string }[]; neg: [string, string]; q: [string, string]
+  topic: string; level: 'A2' | 'B1' | 'B2'; mistake: [wrong: string, right: string, why: string]
+  ask: [string, string]; ans: number // ask sorusunun örnek cevabı: ex[ans]
 }
 export interface Podcast { day: number; title: string; topic: string; lines: [string, string][]; qs: { q: string; opts: string[] }[]; talk: string[] }
 export interface Scene { day: number; title: string; place: string; bg: string; speakers: [string, string]; lines: [0 | 1, string, string][]; seconds: number }
@@ -36,8 +38,14 @@ export interface ActivityEvent { id?: number; ts: number; date: string; strand: 
 export interface ErrorEntry {
   id?: number; ts: number; module: string; kind: 'word' | 'pattern' | 'quiz' | 'speaking' | 'dictation'
   prompt: string; answer: string; correct: string; note?: string; ref?: string; resolved: number
+  count?: number // aynı hatanın kaç kez yapıldığı
 }
-export interface ResultEvent { id?: number; ts: number; date: string; skill: Skill; ok: boolean; review?: boolean }
+export interface ResultEvent {
+  id?: number; ts: number; date: string; skill: Skill; ok: boolean; review?: boolean
+  ref?: string // kalıp kimliği
+  ms?: number // cevap verme süresi
+  free?: boolean // öğrencinin kendi kurduğu cümle (dil bilgisi doğruluğu ölçümü)
+}
 
 export type StudyMode = 'intense' | 'standard' | 'quick'
 export interface Settings {

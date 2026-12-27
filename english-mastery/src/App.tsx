@@ -14,10 +14,14 @@ import Coach from './pages/Coach.tsx'
 import { GrammarList, GrammarPage } from './pages/Grammar.tsx'
 import { Assessment, Placement } from './pages/Test.tsx'
 import Errors from './pages/Errors.tsx'
+import LabHub, { LabLibrary, LabProgress } from './pages/lab/Hub.tsx'
+import PatternStages from './pages/lab/Stages.tsx'
+import LabDay, { LabDrill, LabTalk, LabWords } from './pages/lab/Day.tsx'
+import LabScene from './pages/lab/Scene.tsx'
 import Settings from './pages/Settings.tsx'
 
-const NAV = [['/', '🏠', 'Bugün', 'Today'], ['/levels', '📦', 'Paketler', 'Packs'], ['/coach', '🗣', 'Koç', 'Coach'], ['/more', '☰', 'Menü', 'Menu']] as const
-const MENU = [['/words', '🗂', 'Yeni kelimeler', 'New words'], ['/review', '🔁', 'Aktif tekrar', 'Review'], ['/dictionary', '🔎', 'Kelime kütüphanesi', 'Word library'],
+const NAV = [['/', '🏠', 'Bugün', 'Today'], ['/levels', '📦', 'Paketler', 'Packs'], ['/lab', '💬', 'Lab', 'Lab'], ['/coach', '🗣', 'Koç', 'Coach'], ['/more', '☰', 'Menü', 'Menu']] as const
+const MENU = [['/lab', '💬', 'Speaking Pattern Lab', 'Speaking Pattern Lab'], ['/words', '🗂', 'Yeni kelimeler', 'New words'], ['/review', '🔁', 'Aktif tekrar', 'Review'], ['/dictionary', '🔎', 'Kelime kütüphanesi', 'Word library'],
   ['/patterns', '🧩', 'Cümle kalıpları', 'Patterns'], ['/grammar', '📐', 'Gramer', 'Grammar'], ['/cinema', '🎬', 'English Cinema', 'Cinema'], ['/podcast', '🎙', 'Podcast Studio', 'Podcasts'],
   ['/shadowing', '👥', 'Shadowing', 'Shadowing'], ['/assessment', '📝', 'Değerlendirme', 'Assessment'], ['/placement', '🎯', 'Seviye testi', 'Placement'], ['/errors', '📓', 'Hata defteri', 'Mistakes'], ['/settings', '⚙️', 'Ayarlar', 'Settings']] as const
 
@@ -73,6 +77,15 @@ function Shell() {
         <Route path="/grammar/:id" element={<GrammarPage />} />
         <Route path="/assessment" element={<Assessment />} />
         <Route path="/placement" element={<Placement />} />
+        <Route path="/lab" element={<LabHub />} />
+        <Route path="/lab/library" element={<LabLibrary />} />
+        <Route path="/lab/progress" element={<LabProgress />} />
+        <Route path="/lab/p/:id" element={<PatternStages />} />
+        <Route path="/lab/day/:day" element={<LabDay />} />
+        <Route path="/lab/day/:day/words" element={<LabWords />} />
+        <Route path="/lab/day/:day/drill" element={<LabDrill />} />
+        <Route path="/lab/day/:day/talk" element={<LabTalk />} />
+        <Route path="/lab/scene/:day" element={<LabScene />} />
         <Route path="/errors" element={<Errors />} />
         <Route path="/settings" element={<Settings />} />
         <Route path="/more" element={<Menu />} />

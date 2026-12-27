@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
+import { join } from '../lib/lab.ts'
 import { useApp, useStudyTimer } from '../lib/store.tsx'
 import { Page, Say, Mic } from '../components/ui.tsx'
 import { Activity, pickKind } from '../components/activities.tsx'
@@ -18,10 +20,27 @@ export default function Errors() {
       : <Retry key={active.id} e={active} onClose={() => setActive(null)} />)}
     {!open.length && <p className="card">{t('Henüz açık hata yok.', 'No open mistakes.')}</p>}
     {!active && open.slice(0, 100).map((e) => <div key={e.id} className="card flex items-center gap-3 !p-3">
-      <div className="flex-1"><span className="chip">{e.module}</span><p>{e.prompt}</p>{e.note && <p className="muted text-sm">{e.note}</p>}</div>
+      <div className="flex-1"><span className="chip">{e.module}</span>{(e.count ?? 1) > 1 && <span className="chip ml-1 !bg-amber-200 !text-amber-950">{e.count}× {t('tekrarlandı', 'repeated')}</span>}<p>{e.prompt}</p>
+        {e.answer && <p className="text-sm text-rose-600">✗ {e.answer}</p>}<p className="text-sm text-emerald-700 dark:text-emerald-400">✓ {e.correct}</p>{e.note && <p className="muted text-sm">{e.note}</p>}
+        <Related e={e} /></div>
       <button type="button" className="btn" onClick={() => setActive(e)}>{t('Tekrar çalış', 'Retry')}</button>
     </div>)}
   </Page>
+}
+
+/** Hatanın ait olduğu kalıp + 10 yeni örnek (tekrar sayısı arttıkça farklı örnekler) + ek alıştırma. */
+function Related({ e }: { e: ErrorEntry }) {
+  const { content, t } = useApp()
+  const p = content.patterns.find((x) => x.id === e.ref)
+  if (!p) return null
+  const fresh = p.ex.map((x) => ({ en: join(x.parts), tr: x.tr })).filter((x) => canonical(x.en) !== canonical(e.correct))
+  const start = (((e.count ?? 1) - 1) * 10) % fresh.length
+  const ten = [...fresh.slice(start), ...fresh.slice(0, start)].slice(0, 10)
+  return <details className="mt-1"><summary className="cursor-pointer text-sm font-semibold">{p.frame} · 10 {t('yeni örnek', 'new examples')}</summary>
+    <ul className="space-y-1 py-2">{ten.map((x) => <li key={x.en} className="flex gap-2 text-sm"><Say text={x.en} /><span>{x.en}<span className="muted block">{x.tr}</span></span></li>)}</ul>
+    <div className="flex flex-wrap gap-2"><Link to={`/lab/p/${p.id}?stage=recall`} className="btn-soft">{t('Tekrar egzersizi', 'Exercise')}</Link>
+      {(e.count ?? 1) > 1 && <Link to={`/lab/p/${p.id}?stage=fast`} className="btn-soft">{t('Ek alıştırma (tekrarlanan hata)', 'Extra drill')}</Link>}</div>
+  </details>
 }
 
 function Retry({ e, onClose }: { e: ErrorEntry; onClose: () => void }) {

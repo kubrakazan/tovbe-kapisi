@@ -32,7 +32,7 @@ function Figure({ x, color, hair, talking, name }: { x: number; color: string; h
   )
 }
 
-const Stage = ({ scene, speaker, talking }: { scene: Scene; speaker: number; talking: boolean }) => {
+export const Stage = ({ scene, speaker, talking }: { scene: Scene; speaker: number; talking: boolean }) => {
   const [wall, floor, sign] = BG[scene.bg] ?? BG.home
   return (
     <svg viewBox="0 0 480 280" className="w-full rounded-2xl" role="img" aria-label={`${scene.place}: ${scene.speakers.join(', ')}`}>

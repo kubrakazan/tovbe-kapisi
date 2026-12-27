@@ -1,0 +1,780 @@
+#241
+? Can AI be useful at school?=Yapay zekâ okulda yararlı olabilir mi?
+AI can help/teachers/write quizzes.=Yapay zekâ öğretmenlerin sınav yazmasına yardım edebilir.
+AI can help/students/check their writing.=Öğrencilerin yazısını kontrol etmesine yardım edebilir.
+AI can help/parents/understand homework.=Velilerin ödevi anlamasına yardım edebilir.
+AI can help/schools/plan timetables.=Okulların program yapmasına yardım edebilir.
+AI can help/doctors/read images.=Doktorların görüntü okumasına yardım edebilir.
+AI can help/travellers/translate signs.=Gezginlerin tabela çevirmesine yardım edebilir.
+AI can help/me/practise conversations.=Konuşma pratiği yapmama yardım edebilir.
+AI can't help/you/build real friendships.=Gerçek dostluk kurmana yardım edemez.
+AI may help/us/save time.=Zaman kazanmamıza yardım edebilir.
+AI could help/farmers/predict the weather.=Çiftçilerin havayı tahminine yardım edebilir.
+! AI can help to teachers>AI can help teachers|help + kişi.
+#242
+? How does the program know so much?=Program bu kadar şeyi nasıl biliyor?
+The model/is trained on/millions of sentences.=Model milyonlarca cümleyle eğitiliyor.
+The app/is trained on/real conversations.=Uygulama gerçek konuşmalarla eğitiliyor.
+The system/is trained on/medical images.=Sistem tıbbi görüntülerle eğitiliyor.
+The filter/is trained on/spam emails.=Filtre istenmeyen e-postalarla eğitiliyor.
+The car/is trained on/road videos.=Araç yol videolarıyla eğitiliyor.
+These models/are trained on/public websites.=Bu modeller açık web siteleriyle eğitiliyor.
+The translator/was trained on/official documents.=Çeviri aracı resmî belgelerle eğitildi.
+Our staff/are trained on/the new system.=Personelimiz yeni sistem konusunda eğitiliyor.
+I/was trained on/classroom safety.=Sınıf güvenliği eğitimi aldım.
+The dog/is trained on/simple commands.=Köpek basit komutlarla eğitiliyor.
+! is trained with on>is trained on|trained on.
+#243
+? The computer says it is true.=Bilgisayar doğru olduğunu söylüyor.
+The story/sounds real,/but it may be false.=Hikâye gerçek gibi ama yanlış olabilir.
+The offer/sounds great,/but it may be a trick.=Teklif harika ama tuzak olabilir.
+The number/looks right,/but it may be old.=Sayı doğru görünüyor ama eski olabilir.
+The photo/looks natural,/but it may be edited.=Fotoğraf doğal ama oynanmış olabilir.
+The voice/sounds human,/but it may be a machine.=Ses insan gibi ama makine olabilir.
+The email/looks safe,/but it may not be.=E-posta güvenli görünüyor ama olmayabilir.
+The plan/sounds simple,/but it may take weeks.=Plan basit ama haftalar alabilir.
+The link/looks normal,/but it may be harmful.=Bağlantı normal ama zararlı olabilir.
+The quote/sounds familiar,/but it may be wrong.=Alıntı tanıdık ama yanlış olabilir.
+The price/seems low,/but it may not include tax.=Fiyat düşük ama vergi dahil olmayabilir.
+! sounds confidently>sounds confident|sounds + sıfat.
+#244
+? What did you do with the chatbot?=Sohbet aracıyla ne yaptın?
+I/asked it to/correct my sentence.=Cümlemi düzeltmesini istedim.
+I/asked it to/translate a word.=Bir kelime çevirmesini istedim.
+I/asked it to/speak slowly.=Yavaş konuşmasını istedim.
+I/asked it to/make a short list.=Kısa liste yapmasını istedim.
+I/asked her to/wait.=Ondan beklemesini istedim.
+I/asked him to/sign the form.=Ondan formu imzalamasını istedim.
+We/asked them to/be quiet.=Sessiz olmalarını istedik.
+She/asked me to/water the plants.=Çiçekleri sulamamı istedi.
+He/told us to/sit down.=Oturmamızı söyledi.
+They/asked the hotel to/change the room.=Otelden oda değiştirmesini istediler.
+! I asked to it explain>I asked it to explain|ask + kişi + to.
+#245
+? Will AI take teachers' jobs?=Yapay zekâ öğretmenlerin işini alacak mı?
+Instead of replacing nurses,/technology should/assist them.=Hemşirelerin yerini almak yerine destek olmalı.
+Instead of replacing reading,/summaries should/invite it.=Özetler okumanın yerini almamalı, teşvik etmeli.
+Instead of replacing friends,/phones should/connect us.=Telefonlar arkadaşın yerini almamalı, bağlamalı.
+Instead of replacing effort,/tools should/reward it.=Araçlar çabanın yerini almamalı.
+Instead of banning phones,/schools should/teach good use.=Yasaklamak yerine doğru kullanım öğretilmeli.
+Instead of copying answers,/students should/discuss them.=Kopyalamak yerine tartışmalılar.
+Instead of fearing AI,/we should/understand it.=Korkmak yerine anlamalıyız.
+Instead of doing everything,/AI should/offer options.=Her şeyi yapmak yerine seçenek sunmalı.
+Instead of giving answers,/the app should/ask questions.=Cevap vermek yerine soru sormalı.
+Instead of working alone,/the machine should/work with people.=Makine insanlarla birlikte çalışmalı.
+! Instead of replace>Instead of replacing|instead of + -ing.
+#246
+? Cameras in classrooms: what do you think?=Sınıfta kamera: ne dersin?
+This plan/raises questions about/privacy.=Bu plan gizlilik sorusu doğuruyor.
+This case/raises questions about/safety.=Bu olay güvenlik soruları doğuruyor.
+The new rule/raises questions about/fairness.=Yeni kural adalet soruları doğuruyor.
+The app/raises concerns about/data use.=Uygulama veri kullanımı kaygısı doğuruyor.
+Face recognition/raises concerns about/freedom.=Yüz tanıma özgürlük kaygısı doğuruyor.
+The price rise/raises concerns about/access.=Zam erişim kaygısı doğuruyor.
+Deepfakes/raise issues of/trust.=Sahte videolar güven sorunu doğuruyor.
+Online exams/raise issues of/honesty.=Çevrimiçi sınavlar dürüstlük sorunu doğuruyor.
+The results/raise doubts about/the method.=Sonuçlar yöntemle ilgili kuşku doğuruyor.
+His answer/raised more questions about/the budget.=Cevabı bütçe hakkında daha çok soru doğurdu.
+! raise questions about of>raise questions about|about.
+#247
+? Everyone is good with computers now.=Artık herkes bilgisayardan anlıyor.
+We can't assume that/young people/are all experts.=Gençlerin hepsinin uzman olduğunu varsayamayız.
+We can't assume that/every home/has internet.=Her evde internet olduğunu varsayamayız.
+We can't assume that/the answer/is correct.=Cevabın doğru olduğunu varsayamayız.
+We can't assume that/parents/speak English.=Velilerin İngilizce bildiğini varsayamayız.
+We can't assume that/silence/means agreement.=Sessizliğin onay olduğunu varsayamayız.
+We shouldn't assume that/price/means quality.=Fiyatın kalite demek olduğunu varsaymamalıyız.
+You can't assume that/he/knows.=Bildiğini varsayamazsın.
+I can't assume that/the bus/will be on time.=Otobüsün zamanında geleceğini varsayamam.
+We can't just assume that/it/is safe.=Güvenli olduğunu öylece varsayamayız.
+It is risky to assume that/they/agree.=Katıldıklarını varsaymak riskli.
+! assume about that>assume that|assume that.
+#248
+? Can students use AI for homework?=Öğrenciler ödevde yapay zekâ kullanabilir mi?
+If students use it,/they should/explain how.=Kullanırlarsa nasıl kullandıklarını açıklamalılar.
+If students use phones,/they should/follow the rules.=Telefon kullanırlarsa kurallara uymalılar.
+If you borrow a book,/you should/return it on time.=Kitap alırsan zamanında getirmelisin.
+If you drive,/you should/rest every two hours.=Araba sürersen iki saatte bir dinlenmelisin.
+If people share photos,/they should/ask first.=Fotoğraf paylaşırlarsa önce sormalılar.
+If a visitor comes,/they should/sign in.=Ziyaretçi gelirse kayıt olmalı.
+If you feel ill,/you should/stay at home.=Hasta hissedersen evde kalmalısın.
+If the data are personal,/we should/remove names.=Veri kişiselse adları silmeliyiz.
+If the task is unclear,/students should/ask.=Etkinlik net değilse sormalılar.
+If you use a source,/you should/cite it.=Kaynak kullanırsan belirtmelisin.
+! If students will use>If students use|if sonrası will yok.
+#249
+? Do you shop online a lot?=İnternetten çok alışveriş yapar mısın?
+Online shopping/is becoming part of/everyday life.=İnternet alışverişi günlük hayatın parçası oluyor.
+Video calls/are becoming part of/family life.=Görüntülü arama aile hayatının parçası oluyor.
+Digital payment/is becoming part of/city life.=Dijital ödeme şehir hayatının parçası oluyor.
+Podcasts/are becoming part of/my routine.=Podcast rutinimin parçası oluyor.
+Recycling/is becoming part of/our culture.=Geri dönüşüm kültürümüzün parçası oluyor.
+AI tools/are becoming part of/office work.=Yapay zekâ araçları ofis işinin parçası oluyor.
+Remote work/has become part of/many jobs.=Uzaktan çalışma birçok işin parçası oldu.
+Exercise/has become part of/my morning.=Egzersiz sabahımın parçası oldu.
+Screens/have become part of/childhood.=Ekranlar çocukluğun parçası oldu.
+English/is becoming part of/my day.=İngilizce günümün parçası oluyor.
+! is becoming a part from>is becoming part of|part of.
+#250
+? Do your students use translators?=Öğrencilerin çeviri aracı kullanıyor mu?
+To what extent/do they/rely on them?=Onlara ne ölçüde güveniyorlar?
+To what extent/do parents/help with homework?=Veliler ödeve ne ölçüde yardım ediyor?
+To what extent/does sleep/affect memory?=Uyku belleği ne ölçüde etkiliyor?
+To what extent/do you/agree?=Ne ölçüde katılıyorsun?
+To what extent/is this/true?=Bu ne ölçüde doğru?
+To what extent/are teachers/ready?=Öğretmenler ne ölçüde hazır?
+To what extent/can habits/be changed?=Alışkanlıklar ne ölçüde değiştirilebilir?
+To what extent/does price/influence choice?=Fiyat seçimi ne ölçüde etkiliyor?
+To what extent/did the course/help you?=Kurs sana ne ölçüde yardım etti?
+To what extent/should schools/control devices?=Okullar cihazları ne ölçüde denetlemeli?
+! To what extend>To what extent|extent (isim).
+#251
+? What exactly is AI literacy?=Yapay zekâ okuryazarlığı tam olarak nedir?
+AI literacy means/being able to/judge an answer.=Bir cevabı değerlendirebilmek demek.
+AI literacy means/being able to/protect your data.=Verini koruyabilmek demek.
+AI literacy means/being able to/ask good questions.=İyi soru sorabilmek demek.
+AI literacy means/being able to/decide when not to use it.=Ne zaman kullanmayacağına karar verebilmek.
+Media literacy means/being able to/check the news.=Medya okuryazarlığı haberi doğrulayabilmek.
+Reading literacy means/being able to/understand a text.=Okuryazarlık metni anlayabilmek.
+Fluency means/being able to/speak without long pauses.=Akıcılık uzun duraksamadan konuşabilmek.
+Independence means/being able to/solve problems alone.=Bağımsızlık sorunu tek başına çözebilmek.
+Health literacy means/being able to/understand a label.=Sağlık okuryazarlığı etiketi anlayabilmek.
+Being a good listener means/being able to/wait.=İyi dinleyici olmak bekleyebilmek.
+! means to be able of>means being able to|able to.
+#252
+? What should schools do about AI?=Okullar yapay zekâ için ne yapmalı?
+It is essential that/parents/be informed.=Velilerin bilgilendirilmesi şart.
+It is essential that/we/protect children.=Çocukları korumamız şart.
+It is essential that/everyone/has access.=Herkesin erişimi olması şart.
+It is important that/you/arrive on time.=Zamanında gelmen önemli.
+It is important that/students/feel heard.=Öğrencilerin dinlendiğini hissetmesi önemli.
+It is crucial that/the rules/are clear.=Kuralların net olması çok önemli.
+It is crucial that/we/check the facts.=Bilgileri doğrulamamız çok önemli.
+It is vital that/patients/take their medicine.=Hastaların ilacını alması hayati.
+It is necessary that/all members/attend.=Tüm üyelerin katılması gerekli.
+It is not essential that/you/finish today.=Bugün bitirmen şart değil.
+! It is essential students to know>It is essential that students know|essential that.
+#253
+? Something went wrong with the order.=Siparişte bir şeyler ters gitti.
+Who is/responsible for/this order?=Bu siparişten kim sorumlu?
+Who is/responsible for/the keys?=Anahtarlardan kim sorumlu?
+Who is/responsible for/cleaning the lab?=Laboratuvar temizliğinden kim sorumlu?
+Who was/responsible for/the delay?=Gecikmeden kim sorumluydu?
+Who will be/responsible for/the children?=Çocuklardan kim sorumlu olacak?
+I am/responsible for/the timetable.=Ders programından ben sorumluyum.
+She is/responsible for/new teachers.=Yeni öğretmenlerden o sorumlu.
+We are/responsible for/our choices.=Seçimlerimizden sorumluyuz.
+He is/responsible for/answering emails.=E-postaları yanıtlamaktan o sorumlu.
+Are you/responsible for/this group?=Bu gruptan sen mi sorumlusun?
+! responsible of>responsible for|responsible for.
+#254
+? The app shows only boys as engineers.=Uygulama mühendis olarak yalnız erkek gösteriyor.
+Such examples/may reinforce/gender stereotypes.=Bu örnekler cinsiyet kalıp yargılarını pekiştirebilir.
+These adverts/may reinforce/old ideas.=Bu reklamlar eski fikirleri pekiştirebilir.
+Strict ranking/may reinforce/fear of failure.=Katı sıralama başarısızlık korkusunu pekiştirebilir.
+Social media/may reinforce/our opinions.=Sosyal medya görüşlerimizi pekiştirebilir.
+Unequal access/may reinforce/the gap.=Eşitsiz erişim farkı pekiştirebilir.
+Regular review/can reinforce/new words.=Düzenli tekrar yeni kelimeleri pekiştirir.
+Kind words/can reinforce/confidence.=Güzel sözler özgüveni pekiştirir.
+Routines/can reinforce/a sense of safety.=Rutinler güven duygusunu pekiştirir.
+Daily reading/can reinforce/spelling.=Günlük okuma yazımı pekiştirir.
+Rewards/can reinforce/bad habits too.=Ödüller kötü alışkanlığı da pekiştirebilir.
+! may reinforces>may reinforce|may + yalın.
+#255
+? Should children have more homework?=Çocuklara daha çok ödev verilmeli mi?
+We need to/balance/study and play.=Ders ile oyunu dengelemeliyiz.
+We need to/balance/work and family.=İş ile aileyi dengelemeliyiz.
+We need to/balance/screen time and sport.=Ekran ile sporu dengelemeliyiz.
+We need to/balance/the budget.=Bütçeyi dengelemeliyiz.
+We must/balance/rules and trust.=Kural ile güveni dengelemeliyiz.
+I need to/balance/my time.=Zamanımı dengelemeliyim.
+Good lessons/balance/input and output.=İyi ders girdi ile çıktıyı dengeler.
+It is hard to/balance/quality and price.=Kalite ile fiyatı dengelemek zor.
+Parents try to/balance/help and independence.=Veliler yardım ile bağımsızlığı dengelemeye çalışır.
+How do you/balance/two jobs?=İki işi nasıl dengeliyorsun?
+! balance between work with family>balance work and family|balance X and Y.
+#256
+? Is the internet really necessary?=İnternet gerçekten gerekli mi?
+Without a map,/we/would get lost.=Harita olmadan kayboluruz.
+Without practice,/you/forget quickly.=Pratik olmadan çabuk unutursun.
+Without coffee,/I/can't think.=Kahve olmadan düşünemiyorum.
+Without a ticket,/you/cannot enter.=Biletsiz giremezsiniz.
+Without sleep,/nobody/can concentrate.=Uykusuz kimse odaklanamaz.
+Without my glasses,/I/can't read.=Gözlüksüz okuyamıyorum.
+Without good rules,/games/become chaos.=İyi kural olmadan oyun karmaşaya döner.
+Without evidence,/we/shouldn't decide.=Kanıt olmadan karar vermemeliyiz.
+Without your advice,/I/would have failed.=Tavsiyen olmasa başaramazdım.
+Without music,/life/would be dull.=Müziksiz hayat sıkıcı olurdu.
+! Without to train>Without training|without + isim/-ing.
+#257
+? Why do we forget new words?=Yeni kelimeleri neden unutuyoruz?
+We/tend to/review too late.=Genelde çok geç tekrar ediyoruz.
+I/tend to/speak fast when nervous.=Gerginken hızlı konuşma eğilimim var.
+I/tend to/forget names.=İsimleri unutmaya yatkınım.
+I/tend to/wake up early.=Genelde erken uyanırım.
+Children/tend to/copy adults.=Çocuklar yetişkinleri taklit etme eğilimindedir.
+Prices/tend to/rise in summer.=Fiyatlar yazın yükselme eğiliminde.
+He/tends to/interrupt.=Sözü kesme huyu var.
+She/tends to/work late.=Genelde geç çalışır.
+Learners/tend to/translate word by word.=Öğrenenler kelime kelime çevirme eğiliminde.
+People/tend to/trust their friends.=İnsanlar arkadaşlarına güvenme eğiliminde.
+! tend to trusting>tend to trust|tend to + yalın.
+#258
+? Is living in a big city good?=Büyük şehirde yaşamak iyi mi?
+On the one hand,/there/are many jobs.=Bir yandan çok iş var.
+On the other hand,/rent/is very high.=Öte yandan kira çok yüksek.
+On the one hand,/I/love my job.=Bir yandan işimi seviyorum.
+On the other hand,/it/is very tiring.=Öte yandan çok yorucu.
+On the one hand,/online lessons/save time.=Bir yandan çevrimiçi ders zaman kazandırır.
+On the other hand,/students/feel alone.=Öte yandan öğrenciler yalnız hisseder.
+On the one hand,/the flat/is cheap.=Bir yandan ev ucuz.
+On the other hand,/it/is far from work.=Öte yandan işe uzak.
+On the one hand,/phones/are useful.=Bir yandan telefonlar yararlı.
+On the other hand,/they/distract us.=Öte yandan dikkatimizi dağıtır.
+! In the other hand>On the other hand|on kullanılır.
+#259
+? Should we ban AI in class?=Sınıfta yapay zekâyı yasaklamalı mıyız?
+The question is not whether/to ban it,/but how to guide it.=Soru yasaklamak değil, nasıl yönlendireceğimiz.
+The question is not whether/we can,/but whether we should.=Soru yapabilir miyiz değil, yapmalı mıyız.
+The question is not whether/he is clever,/but whether he works.=Mesele zekâsı değil, çalışması.
+The question is not whether/it is new,/but whether it helps.=Mesele yeniliği değil, yararı.
+The issue is not whether/to move,/but where.=Mesele taşınmak değil, nereye.
+The issue is not whether/it costs money,/but how much.=Mesele paralı olması değil, ne kadar.
+The point is not whether/you make mistakes,/but whether you learn.=Mesele hata değil, ders almak.
+The point is not finding/who is wrong,/but solving it.=Amaç suçlu bulmak değil, çözmek.
+The challenge is not starting,/but continuing/every day.=Zorluk başlamak değil, sürdürmek.
+The problem is not collecting/data,/but using it.=Sorun veri toplamak değil, kullanmak.
+! not if but how (resmî)>not whether, but how|whether kullanılır.
+#260
+? How should teachers use test scores?=Öğretmenler sınav puanını nasıl kullanmalı?
+Scores/should be used to help,/not to shame.=Puanlar utandırmak değil yardım için kullanılmalı.
+Cameras/should be used to protect,/not to spy.=Kameralar gözetlemek için değil koruma için.
+Homework/should be used to practise,/not to punish.=Ödev ceza değil pratik için.
+Rules/should be used to guide,/not to control.=Kurallar denetlemek değil yol göstermek için.
+Phones/should be used to learn,/not to copy.=Telefon kopya değil öğrenme için.
+Money/should be used to improve,/not to decorate.=Para süs değil gelişim için.
+Questions/should be used to think,/not to trap.=Sorular tuzak değil düşünme için.
+Mistakes/should be used to teach,/not to judge.=Hatalar yargılamak değil öğretmek için.
+Public data/should be used to serve,/not to sell.=Kamu verisi satmak değil hizmet için.
+This room/should be used to study,/not to chat.=Bu oda sohbet değil çalışma için.
+! should be use to>should be used to|be + V3.
+#261
+? What is your research about?=Araştırman ne hakkında?
+This study/aims to/measure teachers' confidence.=Çalışma öğretmen özgüvenini ölçmeyi amaçlıyor.
+This study/aims to/examine classroom practice.=Sınıf uygulamasını incelemeyi amaçlıyor.
+This study/aims to/understand student choices.=Öğrenci tercihlerini anlamayı amaçlıyor.
+Our project/aims to/train fifty teachers.=Projemiz elli öğretmeni eğitmeyi amaçlıyor.
+The course/aims to/improve speaking.=Ders konuşmayı geliştirmeyi amaçlıyor.
+My thesis/aims to/test a new method.=Tezim yeni bir yöntemi sınamayı amaçlıyor.
+The survey/aims to/reveal common problems.=Anket yaygın sorunları ortaya koymayı amaçlıyor.
+The workshop/aims to/share good practice.=Atölye iyi uygulama paylaşmayı amaçlıyor.
+This paper/aims to/propose a framework.=Makale bir çerçeve önermeyi amaçlıyor.
+We/aim to/finish by June.=Hazirana kadar bitirmeyi hedefliyoruz.
+! aims to exploring>aims to explore|aim to + yalın.
+#262
+? How did you collect your data?=Veriyi nasıl topladın?
+We/conducted/a focus group with parents.=Velilerle odak grup yaptık.
+We/conducted/an online questionnaire.=Çevrimiçi anket uyguladık.
+We/ran/two training sessions.=İki eğitim oturumu yaptık.
+I/observed/ten English lessons.=On İngilizce dersi gözlemledim.
+I/interviewed/eight head teachers.=Sekiz okul müdürüyle görüştüm.
+We/collected/samples of student work.=Öğrenci çalışmalarından örnek topladık.
+We/recorded/all the discussions.=Tüm tartışmaları kaydettik.
+They/analysed/the lesson plans.=Ders planlarını incelediler.
+The team/tested/the scale with a small group.=Ekip ölçeği küçük grupla denedi.
+We/kept/a research diary.=Araştırma günlüğü tuttuk.
+! We made interviews>We conducted interviews|conduct / do.
+#263
+? What happened to the answers?=Cevaplara ne oldu?
+Participants/were invited/by email.=Katılımcılar e-postayla davet edildi.
+Participants/were asked/to sign a form.=Katılımcılardan form imzalamaları istendi.
+Participants/were divided/into two groups.=Katılımcılar iki gruba ayrıldı.
+The answers/were saved/on a secure server.=Cevaplar güvenli sunucuda saklandı.
+The interviews/were recorded/with permission.=Görüşmeler izinle kaydedildi.
+The recordings/were transcribed/word for word.=Kayıtlar kelimesi kelimesine yazıya döküldü.
+The data/were coded/in two stages.=Veri iki aşamada kodlandı.
+The themes/were checked/by a colleague.=Temalar bir meslektaşça kontrol edildi.
+The questions/were translated/into Turkish.=Sorular Türkçeye çevrildi.
+Incomplete forms/were excluded/from the analysis.=Eksik formlar analiz dışı bırakıldı.
+! Participants selected from schools.>Participants were selected from schools.|Edilgende be gerekir.
+#264
+? What did you want to find out?=Neyi öğrenmek istedin?
+Our question/is how/students check information.=Sorumuz öğrencilerin bilgiyi nasıl doğruladığı.
+Our question/is why/some teachers feel unsure.=Sorumuz bazı öğretmenlerin neden emin olmadığı.
+Our question/is whether/short lessons help.=Sorumuz kısa derslerin yararlı olup olmadığı.
+Our question/is what/parents expect.=Sorumuz velilerin ne beklediği.
+My question/is how often/pupils use it.=Sorum öğrencilerin ne sıklıkla kullandığı.
+The question/is which/method works.=Soru hangi yöntemin işlediği.
+I/wanted to know how/they prepare.=Nasıl hazırlandıklarını bilmek istedim.
+I/wanted to know if/it saves time.=Zaman kazandırıp kazandırmadığını bilmek istedim.
+We/asked why/they stopped.=Neden bıraktıklarını sorduk.
+We/studied how/habits change.=Alışkanlıkların nasıl değiştiğini inceledik.
+! Our question is how do teachers…>Our question is how teachers …|Dolaylı soruda düz sıra.
+#265
+? Why did you use observations?=Neden gözlem kullandın?
+We/chose observation/because we wanted real behaviour.=Gerçek davranış istediğimiz için gözlemi seçtik.
+We/chose an online form/because it was fast.=Hızlı olduğu için çevrimiçi formu seçtik.
+We/chose this school/because it was nearby.=Yakın olduğu için bu okulu seçtik.
+We/used two raters/because scoring can differ.=Puanlama değişebildiği için iki puanlayıcı kullandık.
+We/used Turkish/because participants felt comfortable.=Katılımcılar rahat etsin diye Türkçe kullandık.
+I/interviewed volunteers/because time was limited.=Zaman dar olduğu için gönüllülerle görüştüm.
+I/changed the order/because students were confused.=Öğrenciler karıştırdığı için sırayı değiştirdim.
+They/repeated the test/because the first data were weak.=İlk veri zayıf olduğu için testi tekrarladılar.
+We/kept it short/because teachers are busy.=Öğretmenler meşgul olduğu için kısa tuttuk.
+We/added pictures/because the text was difficult.=Metin zor olduğu için resim ekledik.
+! because of we wanted>because we wanted|because + cümle.
+#266
+? Are your results reliable?=Sonuçların güvenilir mi?
+One limitation/is that/it was a short study.=Sınırlılıklardan biri çalışmanın kısa olması.
+One limitation/is that/all teachers volunteered.=Tüm öğretmenlerin gönüllü olması.
+One limitation/is that/we had no control group.=Kontrol grubumuzun olmaması.
+One limitation/is that/the scale is new.=Ölçeğin yeni olması.
+One limitation/is/the low response rate.=Düşük yanıt oranı.
+Another limitation/is that/observations were brief.=Gözlemlerin kısa olması.
+A second limitation/is/a possible bias.=Olası yanlılık.
+The main weakness/is that/answers were self-reported.=Cevapların öz bildirim olması.
+These findings/may not be/true everywhere.=Bulgular her yerde geçerli olmayabilir.
+The sample/does not include/private schools.=Örneklem özel okulları içermiyor.
+! One limitation is that because>One limitation is that|that + cümle.
+#267
+? Is there any research on this?=Bu konuda araştırma var mı?
+Previous research has shown that/sleep/supports memory.=Önceki araştırmalar uykunun belleği desteklediğini gösterdi.
+Previous research has shown that/retrieval/beats rereading.=Hatırlama çalışmasının tekrar okumadan üstün olduğunu gösterdi.
+Previous research has shown that/class size/is not everything.=Sınıf mevcudunun her şey olmadığını gösterdi.
+Previous studies suggest that/play/supports language.=Oyunun dili desteklediğine işaret ediyor.
+Previous studies suggest that/feedback/should be timely.=Geri bildirimin zamanında olması gerektiğine işaret ediyor.
+Earlier work indicates that/motivation/changes over time.=Motivasyonun zamanla değiştiğini gösteriyor.
+Earlier work found that/training/was often too short.=Eğitimin çoğu kez kısa olduğunu buldu.
+Recent studies show that/use/is growing.=Kullanımın arttığını gösteriyor.
+The literature suggests that/context/matters.=Alanyazın bağlamın önemli olduğunu söylüyor.
+Some authors argue that/the risks/are exaggerated.=Bazı yazarlar risklerin abartıldığını savunuyor.
+! Researches show>Research shows|research sayılamaz.
+#268
+? Why is your topic important?=Konun neden önemli?
+Little/is known about/parents' views.=Velilerin görüşleri hakkında az şey biliniyor.
+Little/is known about/primary teachers.=İlkokul öğretmenleri hakkında az şey biliniyor.
+Little/is known about/this method in Turkey.=Bu yöntem hakkında Türkiye'de az şey biliniyor.
+Little/is known about/how habits form.=Alışkanlığın nasıl oluştuğu az biliniyor.
+Very little/has been written on/this topic.=Bu konuda çok az yazıldı.
+Much less/is known about/speaking than reading.=Konuşma, okumadan çok daha az biliniyor.
+Not enough/is known about/the long term.=Uzun vade yeterince bilinmiyor.
+More research/is needed on/adult learners.=Yetişkin öğrenenler üzerine araştırma gerek.
+A lot/is known about/children's reading.=Çocuk okuması hakkında çok şey biliniyor.
+What/is known about/this so far?=Bu konuda şimdiye dek ne biliniyor?
+! Few is known>Little is known|Sayılamayan için little.
+#269
+? Why did you remove the names?=Adları neden sildin?
+In order to/keep it anonymous,/we used codes.=Anonim kalsın diye kod kullandık.
+In order to/compare groups,/we used the same test.=Grupları karşılaştırmak için aynı testi kullandık.
+In order to/learn fast,/I practise daily.=Hızlı öğrenmek için her gün çalışıyorum.
+In order to/arrive early,/we left at six.=Erken varmak için altıda çıktık.
+In order to/save money,/I cook at home.=Para biriktirmek için evde pişiriyorum.
+In order to/sleep well,/I avoid coffee.=İyi uyumak için kahveden kaçınıyorum.
+In order to/join,/you need a code.=Katılmak için kod gerekiyor.
+In order to/avoid mistakes,/check it twice.=Hatadan kaçınmak için iki kez bak.
+In order to/support her,/he changed his hours.=Ona destek için saatlerini değiştirdi.
+In order to/be heard,/speak clearly.=Duyulmak için net konuş.
+! In order to protecting>In order to protect|to + yalın.
+#270
+? Where did the research take place?=Araştırma nerede yapıldı?
+The study/was carried out/in two villages.=Çalışma iki köyde yürütüldü.
+The study/was carried out/over one term.=Bir dönem boyunca yürütüldü.
+The test/was carried out/last May.=Test geçen mayısta yapıldı.
+The research/was carried out/by three teachers.=Araştırma üç öğretmence yürütüldü.
+The observations/were made/in the mornings.=Gözlemler sabahları yapıldı.
+The pilot/was conducted/at our school.=Pilot okulumuzda yapıldı.
+The meetings/were held/online.=Toplantılar çevrimiçi yapıldı.
+The data/were collected/in March.=Veri martta toplandı.
+The course/was run/twice.=Ders iki kez verildi.
+The repairs/were carried out/quickly.=Onarım hızlıca yapıldı.
+! The study carried out in Ankara.>The study was carried out in Ankara.|Edilgen: was.
+#271
+? What did you find?=Ne buldun?
+The results show that/practice/helped.=Sonuçlar pratiğin yardımcı olduğunu gösteriyor.
+The results show that/girls and boys/scored similarly.=Kız ve erkeklerin benzer puan aldığını gösteriyor.
+The results show that/speaking time/doubled.=Konuşma süresinin ikiye katlandığını gösteriyor.
+Our data suggest that/short tasks/work well.=Kısa etkinliklerin işe yaradığına işaret ediyor.
+Our data suggest that/anxiety/went down.=Kaygının azaldığına işaret ediyor.
+The findings indicate that/teachers/want examples.=Öğretmenlerin örnek istediğini gösteriyor.
+The survey reveals that/few/read the rules.=Az kişinin kuralları okuduğunu ortaya koyuyor.
+The interviews reveal that/trust/is low.=Güvenin düşük olduğunu ortaya koyuyor.
+The numbers show that/attendance/improved.=Sayılar devamın arttığını gösteriyor.
+Nothing suggests that/the tool/caused harm.=Aracın zarar verdiğine dair işaret yok.
+! The results shows>The results show|Çoğul özne: show.
+#272
+? How did the numbers change?=Sayılar nasıl değişti?
+The number of users/increased from/ten to fifty.=Kullanıcı sayısı ondan elliye çıktı.
+The price/rose from/twenty to thirty.=Fiyat yirmiden otuza yükseldi.
+The temperature/went up from/five to fifteen.=Sıcaklık beşten on beşe çıktı.
+Attendance/fell from/90 to 70 percent.=Katılım yüzde 90'dan 70'e düştü.
+My study time/grew from/ten minutes to an hour.=Çalışma sürem on dakikadan bir saate çıktı.
+Waiting time/dropped from/an hour to ten minutes.=Bekleme bir saatten on dakikaya indi.
+The class size/decreased from/forty to thirty.=Mevcut kırktan otuza düştü.
+Sales/doubled from/100 to 200.=Satış 100'den 200'e katlandı.
+The error rate/went down from/high to low.=Hata oranı yüksekten düşüğe indi.
+His score/improved from/60 to 85.=Puanı 60'tan 85'e yükseldi.
+! increased from 58 until 74>increased from 58 to 74|from … to.
+#273
+? Did the teachers have training?=Öğretmenler eğitim almış mıydı?
+Almost half of the students/had/no computer.=Öğrencilerin neredeyse yarısının bilgisayarı yoktu.
+About a quarter of parents/joined/the meeting.=Velilerin yaklaşık dörtte biri toplantıya katıldı.
+Most teachers/said/they needed time.=Öğretmenlerin çoğu zaman gerektiğini söyledi.
+The majority/preferred/face-to-face lessons.=Çoğunluk yüz yüze dersi tercih etti.
+Only a few/knew/the rules.=Yalnız birkaçı kuralları biliyordu.
+Nobody/reported/a serious problem.=Kimse ciddi sorun bildirmedi.
+One in five/used/it every day.=Beşte biri her gün kullandı.
+Three quarters of the group/passed/the test.=Grubun dörtte üçü testi geçti.
+Over half of us/walk/to work.=Yarımızdan fazlası işe yürüyor.
+None of them/had tried/it before.=Hiçbiri daha önce denememişti.
+! Most of teachers>Most teachers / most of the teachers|of'tan sonra the gerekir.
+#274
+? Can you explain your poster?=Posterini açıklar mısın?
+As you can see on the left,/these/are our questions.=Solda gördüğünüz gibi sorularımız.
+As you can see in the photo,/the class/is very small.=Fotoğrafta gördüğünüz gibi sınıf çok küçük.
+As you can see in Table 2,/the groups/differ.=Tablo 2'de gruplar farklı.
+As this graph shows,/interest/grew.=Grafiğin gösterdiği gibi ilgi arttı.
+As the map shows,/the school/is rural.=Haritadaki gibi okul kırsalda.
+If you look here,/you'll/see the steps.=Buraya bakarsanız adımları görürsünüz.
+If you look at the chart,/the blue bar/is higher.=Grafikte mavi sütun yüksek.
+At the top,/you can see/our aim.=Üstte amacımızı görüyorsunuz.
+In the middle,/there is/the method.=Ortada yöntem var.
+At the bottom,/you can find/the references.=Altta kaynakça var.
+! As you can see from here in the figure>As you can see in the figure|in the figure.
+#275
+? Were the two groups the same?=İki grup aynı mıydı?
+There was a big difference/in their confidence./=Özgüvenlerinde büyük fark vardı.
+There was no difference/in reading scores./=Okuma puanlarında fark yoktu.
+There was a small difference/between the schools./=Okullar arasında küçük fark vardı.
+There was a strong link/between sleep and scores./=Uyku ile puan arasında güçlü bağ vardı.
+There was a weak link/between age and use./=Yaş ile kullanım arasında zayıf bağ vardı.
+There was a slight rise/in the second month./=İkinci ayda hafif artış oldu.
+There was a sharp fall/in attendance./=Devamda sert düşüş oldu.
+There was a clear pattern/in the answers./=Cevaplarda net örüntü vardı.
+There was little change/in the control group./=Kontrol grubunda az değişim vardı.
+There were no reports/of harm./=Zarar bildirimi yoktu.
+! difference among two groups>difference between two groups|İki şey için between.
+#276
+? Did anything surprise you?=Seni şaşırtan bir şey oldu mu?
+Interestingly,/parents/asked for training too.=İlginç olarak veliler de eğitim istedi.
+Interestingly,/the shy students/wrote more.=İlginç olarak utangaç öğrenciler daha çok yazdı.
+Surprisingly,/the youngest group/did best.=Şaşırtıcı biçimde en küçük grup en iyiydi.
+Surprisingly,/nobody/complained.=Şaşırtıcı biçimde kimse şikâyet etmedi.
+Notably,/two teachers/stopped using it.=Dikkat çekici: iki öğretmen bıraktı.
+Unexpectedly,/the price/did not matter.=Beklenmedik biçimde fiyat önemli değildi.
+Unfortunately,/some data/were lost.=Ne yazık ki veri kaybı oldu.
+Fortunately,/everyone/finished.=Neyse ki herkes bitirdi.
+As expected,/practice/helped.=Beklendiği gibi pratik yaradı.
+Overall,/the mood/was positive.=Genel olarak hava olumluydu.
+! It was surprisingly that>Surprisingly / It was surprising that|Zarf ve sıfatı ayır.
+#277
+? What do your results mean?=Sonuçların ne anlama geliyor?
+This suggests that/short lessons/are enough.=Bu kısa derslerin yeterli olduğunu düşündürüyor.
+This suggests that/parents/want to help.=Velilerin yardım etmek istediğini düşündürüyor.
+This suggests that/the task/was too hard.=Etkinliğin çok zor olduğunu düşündürüyor.
+This may indicate that/time/is the problem.=Sorunun zaman olduğunu gösterebilir.
+This may mean that/we/need another test.=Başka test gerektiği anlamına gelebilir.
+These findings suggest that/support/matters.=Desteğin önemli olduğunu düşündürüyor.
+These results imply that/training/should be practical.=Eğitimin uygulamalı olması gerektiğini ima ediyor.
+It seems that/students/enjoy it.=Öğrenciler keyif alıyor gibi.
+It appears that/the change/was small.=Değişim küçük görünüyor.
+This does not mean that/the tool/is useless.=Bu aracın yararsız olduğu anlamına gelmez.
+! This suggest that>This suggests that|This + suggests.
+#278
+? What did people say most?=İnsanlar en çok ne dedi?
+The most common answer/was/"I need examples".=En sık cevap: "Örnek lazım".
+The most common problem/was/a weak connection.=En sık sorun zayıf bağlantıydı.
+The most common reason/was/lack of time.=En sık sebep zaman yokluğu.
+The most popular activity/was/the quiz.=En sevilen etkinlik yarışmaydı.
+The most frequent mistake/was/the missing "s".=En sık hata eksik "s".
+The least popular task/was/the long essay.=En az sevilen uzun yazıydı.
+The most useful tool/was/the shared board.=En yararlı araç ortak tahtaydı.
+The second most common answer/was/cost.=İkinci sık cevap maliyetti.
+The biggest concern/was/safety.=En büyük kaygı güvenlikti.
+The top choice/was/group work.=İlk tercih grup çalışmasıydı.
+! The most common answer were>The most common answer was|Tekil özne.
+#279
+? Is it better than last year?=Geçen yıldan iyi mi?
+Compared with last month,/I/speak faster.=Geçen aya göre hızlı konuşuyorum.
+Compared with my old job,/this one/is easier.=Eski işime göre bu kolay.
+Compared with the city,/the village/is quiet.=Şehre göre köy sessiz.
+Compared with 2020,/prices/are higher.=2020'ye göre fiyatlar yüksek.
+Compared with group A,/group B/improved more.=A grubuna göre B daha çok gelişti.
+Compared with reading,/listening/is harder for me.=Okumaya göre dinleme bana zor.
+In contrast,/younger pupils/liked games.=Buna karşılık küçükler oyunu sevdi.
+In comparison,/the second test/was fairer.=Kıyasla ikinci sınav adildi.
+Unlike my brother,/I/love mornings.=Kardeşimin aksine sabahı severim.
+Unlike last year,/this term/is calm.=Geçen yılın aksine bu dönem sakin.
+! Compared than>Compared with/to|than değil.
+#280
+? So, was the course a success?=Peki kurs başarılı mıydı?
+Overall, we can say that/the plan/worked.=Genel olarak plan işledi.
+Overall, we can say that/students/benefited.=Öğrenciler yararlandı diyebiliriz.
+Overall,/the trip/was wonderful.=Genel olarak gezi harikaydı.
+Overall,/I/am satisfied.=Genel olarak memnunum.
+In general,/people/liked it.=Genelde insanlar beğendi.
+In general,/the service/is good.=Genelde hizmet iyi.
+All in all,/we/had a good year.=Sonuç olarak iyi bir yıldı.
+On the whole,/the results/are encouraging.=Genel olarak sonuçlar umut verici.
+To summarise,/more time/is needed.=Özetle daha çok zaman gerek.
+In short,/yes,/it was worth it.=Kısacası evet, değdi.
+! Overall of the course was good.>Overall, the course was good.|Overall tek başına zarf.
+#281
+? Why did you write this paper?=Bu makaleyi neden yazdın?
+The purpose of this paper/is to/review recent work.=Makalenin amacı yeni çalışmaları gözden geçirmek.
+The purpose of this poster/is to/invite feedback.=Posterin amacı geri bildirim almak.
+The purpose of this study/is to/compare methods.=Çalışmanın amacı yöntemleri karşılaştırmak.
+The purpose of this meeting/is to/plan the term.=Toplantının amacı dönemi planlamak.
+The purpose of the form/is to/collect contacts.=Formun amacı iletişim bilgisi toplamak.
+The aim of this chapter/is to/explain the model.=Bölümün amacı modeli açıklamak.
+The goal of the project/is to/help new teachers.=Projenin amacı yeni öğretmenlere yardım.
+The focus of my talk/is to/show examples.=Konuşmamın odağı örnek göstermek.
+This article/seeks to/answer one question.=Makale bir soruyu yanıtlamayı amaçlıyor.
+The purpose of this email/is to/confirm the date.=E-postanın amacı tarihi onaylamak.
+! is for describe>is to describe|is to + fiil.
+#282
+? Exams are the best way to measure learning.=Sınav öğrenmeyi ölçmenin en iyi yolu.
+It could be argued that/projects/show more.=Projelerin daha çok şey gösterdiği savunulabilir.
+It could be argued that/scores/hide effort.=Puanların çabayı gizlediği savunulabilir.
+It could be argued that/speaking/is more important.=Konuşmanın daha önemli olduğu savunulabilir.
+It could be argued that/pressure/harms learning.=Baskının öğrenmeye zarar verdiği savunulabilir.
+One could argue that/both/are needed.=İkisinin de gerekli olduğu savunulabilir.
+One could say that/the question/is too simple.=Sorunun fazla basit olduğu söylenebilir.
+It might be that/some students/enjoy exams.=Bazı öğrenciler sınavı seviyor olabilir.
+It may be that/we/measure the wrong thing.=Yanlış şeyi ölçüyor olabiliriz.
+Some would say that/tradition/matters.=Kimileri geleneğin önemli olduğunu söyler.
+Others might claim that/it/saves money.=Başkaları para kazandırdığını öne sürebilir.
+! It could argued>It could be argued|be + V3.
+#283
+? Your sample was very small.=Örneklemin çok küçüktü.
+While I accept that/it was small,/I would argue it is useful.=Küçük olduğunu kabul etsem de yararlı olduğunu savunurum.
+While I accept that/it takes time,/I believe it is worth it.=Zaman aldığını kabul etsem de değer.
+While I agree that/rules matter,/I think trust matters more.=Kurallar önemli ama güven daha önemli.
+While I agree that/it is popular,/I doubt it is effective.=Popüler ama etkili olduğundan kuşkuluyum.
+While it is true that/phones distract,/they also teach.=Telefonlar dağıtır ama öğretir de.
+While it is true that/the cost is high,/the benefit is higher.=Maliyet yüksek ama yarar daha yüksek.
+While some doubt it,/the evidence/is growing.=Kimileri kuşkulu olsa da kanıt artıyor.
+While I see the risk,/I/would still try.=Riski görsem de denerdim.
+I take your point;/however,/we had few options.=Haklısın; ancak seçeneğimiz azdı.
+That is a fair concern;/even so,/the trend is clear.=Haklı kaygı; yine de eğilim net.
+! While … but I would>While …, I would|while ile but yok.
+#284
+? Many schools now use AI for marking.=Birçok okul not vermede yapay zekâ kullanıyor.
+This raises the question of/who/checks the marks.=Notu kimin kontrol edeceği sorusu doğuyor.
+This raises the question of/whether/it is fair.=Adil olup olmadığı sorusu doğuyor.
+This raises the question of/how/errors are found.=Hataların nasıl bulunacağı sorusu doğuyor.
+This raises the question of/what/we should teach.=Ne öğretmemiz gerektiği sorusu doğuyor.
+This brings us to/the issue of/cost.=Bu bizi maliyet konusuna getiriyor.
+This brings me to/the topic of/training.=Bu beni eğitim konusuna getiriyor.
+This leads to/a new problem:/who pays?=Bu yeni soruna yol açıyor: kim ödeyecek?
+That takes us to/the next point/about access.=Bu bizi erişimle ilgili sıradaki noktaya götürüyor.
+That brings me to/my final slide/on ethics.=Bu beni etikle ilgili son slayta getiriyor.
+Which leads us to/ask/what comes next.=Bu da sırada ne var diye sordurur.
+! This rises the question>This raises the question|raise (nesne alır).
+#285
+? I don't quite follow your last point.=Son noktanızı tam anlamadım.
+In other words,/we/should slow down.=Başka deyişle yavaşlamalıyız.
+In other words,/practice/beats theory.=Yani pratik teoriyi yener.
+In other words,/it/is not ready.=Yani hazır değil.
+That is to say,/nobody/was trained.=Yani kimse eğitilmemişti.
+To put it simply,/more input/helps.=Basitçe: daha çok girdi yarar.
+To put it another way,/students/learn by doing.=Başka deyişle yaparak öğrenirler.
+Put differently,/the tool/is only a helper.=Farklı söylersek araç yalnız yardımcı.
+What I mean is,/we/need patience.=Demek istediğim sabır gerekiyor.
+Simply put,/it/doesn't work yet.=Kısaca henüz çalışmıyor.
+Let me rephrase that:/the goal/is understanding.=Yeniden söyleyeyim: amaç anlamak.
+! In another words>In other words|other (çoğulla in other words).
+#286
+? What do you mean by "fluency"?="Akıcılık"tan neyi kastediyorsun?
+Fluency/refers to/speed and ease.=Akıcılık hız ve rahatlığı ifade eder.
+Literacy/is defined as/the ability to read and write.=Okuryazarlık okuma yazma yetisi diye tanımlanır.
+Motivation/can be defined as/a reason to act.=Motivasyon eyleme geçme nedeni diye tanımlanabilir.
+Privacy/refers to/control over your data.=Gizlilik veri üzerindeki denetimdir.
+Feedback/is defined as/information about performance.=Geri bildirim performans bilgisidir.
+By "practice",/we mean/using the language.=Pratik derken dili kullanmayı kastediyoruz.
+By "teacher",/we mean/anyone who guides.=Öğretmen derken yol gösteren herkesi kastediyoruz.
+The word "input"/is used to describe/what you hear.=Girdi sözü duyduklarını anlatır.
+This term/is used for/short online lessons.=Bu terim kısa çevrimiçi dersler için kullanılır.
+In this study, "use"/means/at least once a week.=Bu çalışmada kullanım haftada en az bir demek.
+! Fluency refers as>Fluency refers to|refer to.
+#287
+? Is your study finished?=Çalışman bitti mi?
+Further research/is needed to/explain the reasons.=Nedenleri açıklamak için araştırma gerek.
+Further research/is needed to/test other ages.=Başka yaşları sınamak için araştırma gerek.
+Further work/is needed to/improve the scale.=Ölçeği geliştirmek için çalışma gerek.
+Future studies/could/include more schools.=Gelecek çalışmalar daha çok okul içerebilir.
+Future studies/should/last longer.=Gelecek çalışmalar daha uzun sürmeli.
+We/plan to/interview parents next.=Sırada velilerle görüşmeyi planlıyoruz.
+We/hope to/expand the project.=Projeyi genişletmeyi umuyoruz.
+The next step/is to/publish the results.=Sıradaki adım sonuçları yayımlamak.
+It would be useful to/follow/these students.=Bu öğrencileri izlemek yararlı olur.
+It remains to be seen/whether/the effect lasts.=Etkinin sürüp sürmediği görülecek.
+! Further researches>Further research|research sayılamaz.
+#288
+? Where does that idea come from?=Bu fikir nereden geliyor?
+As Ellis points out,/input/must be understood.=Ellis'in belirttiği gibi girdi anlaşılmalı.
+As Swain argues,/output/also matters.=Swain'in savunduğu gibi çıktı da önemli.
+As the author notes,/context/is important.=Yazarın belirttiği gibi bağlam önemli.
+As the report states,/funding/is limited.=Raporda belirtildiği gibi kaynak sınırlı.
+As the guidelines say,/consent/is required.=Kılavuzda dendiği gibi onam gerekli.
+According to the study,/breaks/help.=Çalışmaya göre molalar yarar.
+As mentioned earlier,/the course/is short.=Daha önce söylendiği gibi ders kısa.
+As shown above,/use/is rising.=Yukarıda görüldüğü gibi kullanım artıyor.
+In the words of one teacher,/"it changed my lesson"./=Bir öğretmenin sözüyle: "Dersimi değiştirdi."
+As my advisor suggested,/we/narrowed the topic.=Danışmanımın önerisiyle konuyu daralttık.
+! As Nation point out>As Nation points out|Tekil: points.
+#289
+? Why is change difficult?=Değişim neden zor?
+First,/people/like habits.=Birincisi insanlar alışkanlığı sever.
+Second,/change/needs time.=İkincisi değişim zaman ister.
+Third,/results/are not immediate.=Üçüncüsü sonuçlar hemen gelmez.
+Finally,/money/is limited.=Son olarak para sınırlı.
+To begin with,/there is/no clear plan.=Öncelikle net plan yok.
+Next,/we/look at the data.=Ardından veriye bakıyoruz.
+Then,/I/will show two examples.=Sonra iki örnek göstereceğim.
+In addition,/staff/are busy.=Ayrıca personel meşgul.
+Moreover,/the rules/keep changing.=Üstelik kurallar değişip duruyor.
+Last but not least,/trust/is essential.=Son ama önemli: güven şart.
+! At first, teachers lack time (sıralama)>First, teachers lack time.|at first = başlangıçta.
+#290
+? What is the value of your work?=Çalışmanın değeri ne?
+In conclusion, this study/contributes to/our understanding.=Sonuç olarak çalışma anlayışımıza katkı sağlıyor.
+This research/contributes to/better practice.=Araştırma daha iyi uygulamaya katkı sağlıyor.
+This project/adds to/what we know.=Proje bildiklerimize ekleme yapıyor.
+Our survey/adds to/the discussion.=Anketimiz tartışmaya katkı yapıyor.
+The results/offer insight into/student thinking.=Sonuçlar öğrenci düşüncesine ışık tutuyor.
+The interviews/offer insight into/daily problems.=Görüşmeler günlük sorunlara ışık tutuyor.
+The model/provides a basis for/further study.=Model ileri çalışmaya temel sağlıyor.
+This work/opens the door to/new questions.=Çalışma yeni sorulara kapı açıyor.
+We/hope this informs/school policy.=Bunun okul politikasına ışık tutmasını umuyoruz.
+Finally, it/highlights the need for/training.=Son olarak eğitim ihtiyacını vurguluyor.
+! contributes on>contributes to|contribute to.
+#291
+? Hi! What is your poster about?=Merhaba! Posterin ne hakkında?
+My poster/is about/how teachers use AI.=Posterim öğretmenlerin yapay zekâ kullanımı hakkında.
+My poster/looks at/classroom questions.=Posterim sınıf sorularını inceliyor.
+My poster/presents/a small pilot study.=Posterim küçük bir pilot çalışma sunuyor.
+Our study/focuses on/primary schools.=Çalışmamız ilkokullara odaklanıyor.
+Our study/explores/teacher confidence.=Çalışmamız öğretmen özgüvenini araştırıyor.
+This project/deals with/online safety.=Proje çevrimiçi güvenlikle ilgileniyor.
+This talk/covers/three main ideas.=Konuşma üç ana fikri kapsıyor.
+The work/is based on/forty interviews.=Çalışma kırk görüşmeye dayanıyor.
+The research/is part of/a larger project.=Araştırma daha büyük bir projenin parçası.
+It/shows/what students find difficult.=Öğrencilerin neyi zor bulduğunu gösteriyor.
+! My poster is about of>My poster is about|about.
+#292
+? I only have two minutes.=Sadece iki dakikam var.
+Would you like me to/give/the short version?=Kısa versiyonu anlatmamı ister misiniz?
+Would you like me to/start/with the results?=Sonuçlardan başlamamı ister misiniz?
+Would you like me to/show/an example?=Örnek göstermemi ister misiniz?
+Would you like me to/email/you the paper?=Makaleyi e-postayla göndereyim mi?
+Would you like me to/speak/more slowly?=Daha yavaş konuşayım mı?
+Would you like me to/open/the window?=Camı açayım mı?
+Would you like me to/call/a taxi?=Taksi çağırayım mı?
+Would you like me to/help/you with your bags?=Çantalarınıza yardım edeyim mi?
+Would you like me to/write/it down?=Yazayım mı?
+Would you like me to/wait/outside?=Dışarıda bekleyeyim mi?
+! Would you like that I explain?>Would you like me to explain?|like + me to.
+#293
+? What is the one thing to remember?=Akılda kalacak tek şey ne?
+In a nutshell, we found that/examples/matter.=Özetle örneklerin önemli olduğunu bulduk.
+In a nutshell, we found that/teachers/want practice.=Öğretmenlerin pratik istediğini bulduk.
+In a nutshell,/it/works if teachers feel safe.=Kısaca öğretmen güvende hissederse işliyor.
+In short,/support/beats equipment.=Kısaca destek donanımdan önemli.
+The take-home message/is/start small.=Ana mesaj: küçük başla.
+The bottom line/is/we need more time.=Sonuç: daha çok zaman gerek.
+The key point/is that/questions drive learning.=Kilit nokta: öğrenmeyi sorular yürütür.
+If you remember one thing,/remember/to check sources.=Tek şey hatırlayacaksanız kaynak kontrolü.
+Our main message/is that/training matters.=Ana mesajımız eğitimin önemli olduğu.
+To sum it up,/curiosity/is the goal.=Toparlarsak amaç merak.
+! In nutshell>In a nutshell|a gerekir.
+#294
+? How did you measure confidence?=Özgüveni nasıl ölçtün?
+Great question. In our study,/we/used a five-point scale.=Güzel soru. Beşli ölçek kullandık.
+Great question. In our case,/we/asked before and after.=Güzel soru. Önce ve sonra sorduk.
+Thanks for asking. In our sample,/most/were new teachers.=Sorduğunuz için teşekkürler. Çoğu yeni öğretmendi.
+Good point. In this phase,/we/only piloted it.=Haklısınız. Bu aşamada yalnız pilotladık.
+Good question. To be honest,/we/didn't test that.=Güzel soru. Açıkçası bunu sınamadık.
+Interesting. So far,/nobody/has dropped out.=İlginç. Şimdiye dek ayrılan olmadı.
+That's a fair point,/and we/plan to address it.=Haklı bir nokta, ele almayı planlıyoruz.
+If I understand correctly,/you're/asking about age.=Doğru anladıysam yaşı soruyorsunuz.
+To answer that,/let me/show this table.=Cevap için şu tabloyu göstereyim.
+I'm glad you asked./That/is our next study.=Sorduğunuza sevindim. Sıradaki çalışmamız o.
+! Great question. In our study we measure it last year.>In our study, we measured it.|Geçmiş çalışma: past.
+#295
+? Did you compare it with other countries?=Başka ülkelerle karşılaştırdın mı?
+We/haven't done that yet,/but we would like to.=Henüz yapmadık ama isteriz.
+We/haven't tested it yet,/but it is planned.=Henüz sınamadık ama planda.
+We/didn't look at that,/but it is a good point.=Ona bakmadık ama iyi nokta.
+I/can't say for sure,/but I suspect so.=Kesin diyemem ama sanırım öyle.
+I/don't know the answer,/but I can find out.=Cevabı bilmiyorum ama öğrenebilirim.
+I'm/not certain,/but I think yes.=Emin değilim ama bence evet.
+I'd/need to check the data,/but probably not.=Veriye bakmam gerek ama muhtemelen hayır.
+That's/outside my area,/but I can ask a colleague.=Alanımın dışında ama meslektaşıma sorabilirim.
+Good idea./We/will consider it.=İyi fikir. Değerlendireceğiz.
+Not yet,/though/it would be interesting.=Henüz değil ama ilginç olurdu.
+! We didn't analyse it yet.>We haven't analysed it yet.|yet ile present perfect.
+#296
+? I also study teacher training.=Ben de öğretmen eğitimi çalışıyorum.
+How does/your study/compare with mine?=Çalışman benimkiyle nasıl kıyaslanır?
+How does/your approach/differ from ours?=Yaklaşımın bizimkinden nasıl ayrılıyor?
+How did/you/choose your topic?=Konunu nasıl seçtin?
+How long/have you/worked on it?=Üzerinde ne zamandır çalışıyorsun?
+What/are you/planning next?=Sırada ne planlıyorsun?
+What/do you/find most difficult?=En zor bulduğun ne?
+Where/do you/teach?=Nerede ders veriyorsun?
+Which/methods do/you use?=Hangi yöntemleri kullanıyorsun?
+Have you/published/anything on this?=Bu konuda yayın yaptın mı?
+Would you/be interested in/working together?=Birlikte çalışmak ister misin?
+! How does your work relates>How does your work relate|does + yalın.
+#297
+? Could you share your questionnaire?=Anketinizi paylaşır mısınız?
+I'd/be happy to/send it tonight.=Bu akşam seve seve gönderirim.
+I'd/be happy to/explain more.=Seve seve daha açıklarım.
+I'd/be happy to/help.=Seve seve yardım ederim.
+I'd/be happy to/join your project.=Projenize seve seve katılırım.
+I'd/be happy to/visit your school.=Okulunuzu seve seve ziyaret ederim.
+We'd/be happy to/answer emails.=E-postaları seve seve yanıtlarız.
+We'd/be happy to/meet again.=Seve seve yine görüşürüz.
+I'd/be glad to/review your draft.=Taslağını seve seve incelerim.
+I'd/be delighted to/speak at your event.=Etkinliğinizde konuşmaktan mutluluk duyarım.
+I'm/always happy to/talk about it.=Bunu konuşmaktan hep mutlu olurum.
+! happy to sharing>happy to share|happy to + yalın.
+#298
+? How can I contact you?=Sizinle nasıl iletişim kurarım?
+Here's/my business card./Write anytime.=Buyurun kartım. İstediğiniz zaman yazın.
+Here's/my email./I reply quickly.=E-postam. Hızlı yanıt veririm.
+Here's/a copy of the poster./It's yours.=Posterin bir kopyası. Sizde kalsın.
+Here's/the link./It has all the data.=Bağlantı. Tüm veri orada.
+Here's/a QR code/you can scan.=Okutabileceğiniz bir kare kod.
+Here's/the address/of our website.=Sitemizin adresi.
+Here's/my number./Call me later.=Numaram. Sonra arayın.
+Here's/a pen/if you need one.=İsterseniz bir kalem.
+Here's/your ticket./Enjoy the show.=Biletiniz. İyi seyirler.
+Here's/the key./Room five is upstairs.=Anahtar. Beş numara yukarıda.
+! Here is my cards>Here is my card / Here are my cards|Tekil-çoğul uyumu.
+#299
+? I really enjoyed your poster.=Posterinizi gerçekten beğendim.
+Thank you so much;/I appreciate/your kind words.=Çok teşekkürler; güzel sözleriniz için minnettarım.
+Thank you for coming;/I appreciate/your support.=Geldiğiniz için teşekkürler; desteğinize minnettarım.
+Thank you for asking;/I appreciate/the question.=Sorduğunuz için teşekkürler.
+Thanks for the idea;/I appreciate/it.=Fikir için teşekkürler; minnettarım.
+Thanks for your patience;/we appreciate/it.=Sabrınız için teşekkürler.
+That means a lot;/I appreciate/your interest.=Bu benim için çok değerli.
+Thank you for the advice;/I appreciate/your help.=Tavsiye için teşekkürler; yardımınız değerli.
+It was kind of you to wait;/I appreciate/that.=Beklemeniz nezaketti; minnettarım.
+Thank you for your email;/I appreciate/the update.=E-postanız için teşekkürler.
+Thank you, everyone;/I appreciate/your attention.=Herkese teşekkürler; ilginiz için minnettarım.
+! Thank you for stop by>Thank you for stopping by|for + -ing.
+#300
+? I have to go to the next session.=Sıradaki oturuma gitmeliyim.
+Before you go,/could I ask you/one question?=Gitmeden bir soru sorabilir miyim?
+Before you go,/could I ask you/to sign the list?=Gitmeden listeyi imzalamanızı rica edebilir miyim?
+Before you go,/could I ask you/for your email?=Gitmeden e-postanızı alabilir miyim?
+Before you go,/could I ask you/where you work?=Gitmeden nerede çalıştığınızı sorabilir miyim?
+Before you go,/would you/like a copy?=Gitmeden bir kopya ister misiniz?
+Before you go,/may I/take a photo?=Gitmeden fotoğraf çekebilir miyim?
+Before you go,/let me/give you my card.=Gitmeden kartımı vereyim.
+Before you go,/don't forget/your bag.=Gitmeden çantanı unutma.
+Before we finish,/are there/any questions?=Bitirmeden soru var mı?
+Before we finish,/I'd like to/thank my team.=Bitirmeden ekibime teşekkür etmek isterim.
+! could I ask you what do you think?>could I ask you what you think?|Dolaylı soruda düz sıra.

@@ -1,0 +1,780 @@
+#121
+? I need some medicine.=İlaca ihtiyacım var.
+Is there a/pharmacy/on this road?=Bu yolda eczane var mı?
+Is there a/toilet/near here?=Yakında tuvalet var mı?
+Is there a/cash machine/inside?=İçeride bankamatik var mı?
+Is there a/supermarket/nearby?=Yakında süpermarket var mı?
+Is there a/bus stop/around here?=Buralarda durak var mı?
+Is there a/quiet room/in this building?=Binada sessiz oda var mı?
+Is there a/hospital/close to the hotel?=Otele yakın hastane var mı?
+Is there a/café/at the station?=İstasyonda kafe var mı?
+Is there a/park/within walking distance?=Yürüme mesafesinde park var mı?
+Is there a/problem/with my card?=Kartımda sorun mu var?
+! Is there pharmacy?>Is there a pharmacy?|a gerekir.
+#122
+? Where exactly is the café?=Kafe tam nerede?
+It's/across from/the bank.=Bankanın karşısında.
+It's/near/the entrance.=Girişin yakınında.
+It's/at/the end of the corridor.=Koridorun sonunda.
+It's/on/the second floor.=İkinci katta.
+It's/under/the stairs.=Merdivenin altında.
+It's/inside/the shopping centre.=Alışveriş merkezinin içinde.
+It's/around/the corner.=Köşeyi dönünce.
+It's/past/the post office.=Postaneyi geçince.
+It's/beside/the fountain.=Çeşmenin yanında.
+It's/above/the bakery.=Fırının üstünde.
+! It's in front the school.>It's in front of the school.|in front of.
+#123
+? Can I help you? You look lost.=Yardım edeyim mi?
+I'm/trying to find/platform four.=Dört numaralı peronu arıyorum.
+I'm/trying to find/room 210.=210 numaralı odayı arıyorum.
+I'm/trying to find/a good dentist.=İyi bir dişçi bulmaya çalışıyorum.
+I'm/trying to find/my seat.=Koltuğumu arıyorum.
+I'm/trying to find/the right word.=Doğru kelimeyi arıyorum.
+I'm/trying to find/a solution.=Çözüm arıyorum.
+I'm/trying to find/this book.=Bu kitabı arıyorum.
+We're/trying to find/the registration desk.=Kayıt masasını arıyoruz.
+He's/trying to find/a job.=İş bulmaya çalışıyor.
+They're/trying to find/more participants.=Daha çok katılımcı arıyorlar.
+! I'm trying find it.>I'm trying to find it.|try to.
+#124
+? Is the tower hard to find?=Kuleyi bulmak zor mu?
+You can't/miss/the sign.=Tabelayı kaçıramazsın.
+You can't/miss/the red building.=Kırmızı binayı kaçıramazsın.
+You can't/miss/the main gate.=Ana kapıyı kaçıramazsın.
+You'll/see/a big statue.=Büyük bir heykel göreceksin.
+You'll/see/the sea in front of you.=Önünde denizi göreceksin.
+You'll/find/the lift on your right.=Asansör sağında olacak.
+You'll/notice/a blue door.=Mavi bir kapı göreceksin.
+You/can't get/lost.=Kaybolman imkânsız.
+You/can reach/it by tram.=Tramvayla ulaşabilirsin.
+You/will arrive/in no time.=Hemen varırsın.
+! You can't to miss it.>You can't miss it.|can't + yalın fiil.
+#125
+? How far do I walk?=Ne kadar yürüyeyim?
+Go/along this street/until you see a mosque.=Camiyi görene kadar bu sokaktan git.
+Walk/along the coast/until you reach the port.=Limana varana kadar sahilden yürü.
+Drive/along this road/until the petrol station.=Benzinciye kadar bu yoldan sür.
+Go/straight ahead/until the road ends.=Yol bitene kadar düz git.
+Continue/past the school/until you see us.=Bizi görene kadar okulu geçip devam et.
+Walk/down the hall/until room five.=Beşinci odaya kadar koridorda yürü.
+Go/up the hill/until the old tower.=Eski kuleye kadar yokuşu çık.
+Follow/the river/until the second bridge.=İkinci köprüye kadar nehri izle.
+Stay/on this bus/until the last stop.=Son durağa kadar otobüste kal.
+Keep/walking/until you hear the music.=Müziği duyana kadar yürü.
+! until you will see>until you see|until sonrası geniş zaman.
+#126
+? Why do tourists go there?=Turistler neden oraya gider?
+This castle/is/the oldest in the region.=Bu kale bölgenin en eskisi.
+Our school/is/the biggest in the district.=Okulumuz ilçenin en büyüğü.
+This street/is/the longest in town.=Bu cadde şehrin en uzunu.
+That hotel/is/the cheapest in the area.=Şu otel çevrenin en ucuzu.
+This market/is/the liveliest in the city.=Bu pazar şehrin en canlısı.
+Friday/is/the busiest day in the week.=Cuma haftanın en yoğun günü.
+This bakery/is/the best in our neighbourhood.=Bu fırın mahallenin en iyisi.
+Listening/is/the hardest skill in my opinion.=Bence en zor beceri dinleme.
+This room/is/the quietest in the library.=Bu oda kütüphanenin en sessizi.
+The lake/is/the most beautiful spot in the park.=Göl parkın en güzel yeri.
+! the most old>the oldest|Kısa sıfat -est alır.
+#127
+? How has your town changed?=Şehrin nasıl değişti?
+There used to be/a market/here.=Eskiden burada pazar vardı.
+There used to be/a school/on this street.=Bu sokakta eskiden okul vardı.
+There used to be/a river/behind the houses.=Evlerin arkasında dere vardı.
+There used to be/fewer cars/in the city.=Eskiden şehirde daha az araba vardı.
+There used to be/a library/in this building.=Bu binada eskiden kütüphane vardı.
+There used to be/a train/to our village.=Köyümüze eskiden tren vardı.
+There used to be/more birds/in the garden.=Bahçede eskiden daha çok kuş vardı.
+There used to be/a factory/near the coast.=Sahilde eskiden fabrika vardı.
+There used to be/a playground/next to us.=Yanımızda eskiden oyun parkı vardı.
+There used to be/no internet/at home.=Eskiden evde internet yoktu.
+! There use to be>There used to be|used to (d ile).
+#128
+? We need to get out of here.=Buradan çıkmamız lazım.
+Which way/is/the main entrance?=Ana giriş ne tarafta?
+Which way/is/the station?=İstasyon ne tarafta?
+Which way/is/the toilet?=Tuvalet ne tarafta?
+Which way/is/the lift?=Asansör ne tarafta?
+Which way/is/the old town?=Eski şehir ne tarafta?
+Which way/is/the car park?=Otopark ne tarafta?
+Which way/is/the poster hall?=Poster salonu ne tarafta?
+Which way/is/the harbour?=Liman ne tarafta?
+Which way/is/room B?=B salonu ne tarafta?
+Which way/is/the way out?=Çıkış ne yönde?
+! Which way the exit is?>Which way is the exit?|Soruda is özneden önce.
+#129
+? How do you go to school?=Okula nasıl gidiyorsun?
+I/live near the station,/so I take the train.=İstasyona yakınım, trene binerim.
+I/live near my office,/so I go home for lunch.=Ofise yakınım, öğlen eve giderim.
+I/live far from the centre,/so I drive.=Merkeze uzağım, arabayla giderim.
+I/live near a park,/so I jog daily.=Parka yakınım, her gün koşarım.
+I/live far from my family,/so I call often.=Aileme uzağım, sık ararım.
+We/live near the sea,/so we swim a lot.=Denize yakınız, çok yüzeriz.
+He/lives near a market,/so he cooks fresh food.=Pazara yakın, taze pişirir.
+She/lives far from school,/so she gets up early.=Okula uzak, erken kalkar.
+They/live near us,/so we meet often.=Bize yakınlar, sık görüşürüz.
+I/live on a busy road,/so it is noisy.=İşlek yoldayım, gürültülü.
+! near to from school>near the school|near + yer.
+#130
+? Do you know Cappadocia?=Kapadokya'yı bilir misin?
+I've/been to/Cappadocia once.=Kapadokya'ya bir kez gittim.
+I've/been to/London twice.=Londra'ya iki kez gittim.
+I've/been to/that restaurant before.=O restorana daha önce gittim.
+I've/been to/three conferences this year.=Bu yıl üç konferansa gittim.
+I've/been to/the doctor already.=Doktora gittim bile.
+We've/been to/the sea this summer.=Bu yaz denize gittik.
+He's/been to/every museum here.=Buradaki her müzeye gitti.
+She's/been to/Japan for work.=İş için Japonya'ya gitti.
+I've/never been to/a football match.=Hiç maça gitmedim.
+They've/been to/our house many times.=Evimize çok geldiler.
+! I've been in London twice.>I've been to London twice.|Ziyaret için been to.
+#131
+? How was your first day?=İlk günün nasıldı?
+I/was/very nervous.=Çok gergindim.
+I/was/tired but happy.=Yorgun ama mutluydum.
+I/was/in a meeting at three.=Saat üçte toplantıdaydım.
+I/was/a shy child.=Utangaç bir çocuktum.
+I/was/surprised by the news.=Habere şaşırdım.
+He/was/late again.=Yine geç kaldı.
+She/was/the best in the class.=Sınıfın en iyisiydi.
+We/were/in Antalya last summer.=Geçen yaz Antalya'daydık.
+You/were/right.=Haklıydın.
+The lessons/were/really useful.=Dersler çok yararlıydı.
+! I was tire.>I was tired.|Sıfat hâli kullanılır.
+#132
+? What did you do yesterday?=Dün ne yaptın?
+I/cleaned the house/yesterday.=Dün evi temizledim.
+I/met a friend/yesterday evening.=Dün akşam arkadaşımla buluştum.
+I/taught four lessons/yesterday.=Dün dört ders verdim.
+I/went to bed early/last night.=Dün gece erken yattım.
+We/visited a museum/last week.=Geçen hafta müze gezdik.
+He/bought a new phone/last month.=Geçen ay telefon aldı.
+She/made a cake/yesterday morning.=Dün sabah kek yaptı.
+They/played football/last Saturday.=Geçen cumartesi futbol oynadılar.
+I/read an article/last night.=Dün gece makale okudum.
+We/took an exam/last Friday.=Geçen cuma sınava girdik.
+! I go there yesterday.>I went there yesterday.|Geçmişte V2.
+#133
+? Were you always so confident?=Hep bu kadar özgüvenli miydin?
+I/used to/hate speaking in public.=Eskiden topluluk önünde konuşmaktan nefret ederdim.
+I/used to/get up late.=Eskiden geç kalkardım.
+I/used to/play the piano.=Eskiden piyano çalardım.
+I/used to/eat a lot of sweets.=Eskiden çok tatlı yerdim.
+I/used to/live with my parents.=Eskiden ailemle yaşardım.
+We/used to/spend summers in the village.=Yazları köyde geçirirdik.
+He/used to/smoke.=Eskiden sigara içerdi.
+She/used to/work in a bank.=Eskiden bankada çalışırdı.
+They/used to/be neighbours.=Eskiden komşuydular.
+I/didn't use to/like coffee.=Eskiden kahve sevmezdim.
+! I use to play.>I used to play.|Geçmiş alışkanlık: used to.
+#134
+? What did you love as a child?=Çocukken neyi severdin?
+When I was a child,/I/climbed trees.=Çocukken ağaca tırmanırdım.
+When I was little,/I/was afraid of dogs.=Küçükken köpekten korkardım.
+When I was six,/I/started school.=Altı yaşında okula başladım.
+When I was a student,/I/read a lot.=Öğrenciyken çok okurdum.
+When I was at university,/I/lived in a dorm.=Üniversitede yurtta kaldım.
+When I was new,/my colleagues/helped me.=Yeniyken meslektaşlarım yardım etti.
+When I was twenty,/I/travelled alone.=Yirmi yaşında tek başıma gezdim.
+When I was ill,/my mother/made soup.=Hastayken annem çorba yapardı.
+When I was younger,/I/never cooked.=Gençken hiç yemek yapmazdım.
+When I was there,/it/was very cold.=Oradayken hava çok soğuktu.
+! When I was a child, I was love it.>When I was a child, I loved it.|Fiil cümlesinde "was" eklenmez.
+#135
+? How did you meet your friend?=Arkadaşınla nasıl tanıştın?
+While I was waiting for the bus,/she/started talking.=Otobüs beklerken konuşmaya başladı.
+While I was studying,/the lights/went out.=Çalışırken elektrik gitti.
+While I was driving,/I/heard the news.=Araba sürerken haberi duydum.
+While I was sleeping,/my phone/rang.=Uyurken telefonum çaldı.
+While I was shopping,/I/lost my wallet.=Alışverişte cüzdanımı kaybettim.
+While we were eating,/a guest/arrived.=Yerken misafir geldi.
+While he was running,/he/fell.=Koşarken düştü.
+While she was teaching,/the bell/rang.=Ders anlatırken zil çaldı.
+While I was reading,/I/found a mistake.=Okurken hata buldum.
+While they were talking,/I/took notes.=Onlar konuşurken not aldım.
+! While I walking>While I was walking|while + was/were + -ing.
+#136
+? Do you remember your first flight?=İlk uçuşunu hatırlıyor musun?
+The first time I flew abroad,/I/couldn't sleep.=Yurt dışına ilk uçuşumda uyuyamadım.
+The first time I drove,/I/was very slow.=İlk araba sürüşümde çok yavaştım.
+The first time I cooked,/I/burned the rice.=İlk yemeğimde pilavı yaktım.
+The first time I presented,/my hands/shook.=İlk sunumumda ellerim titredi.
+The first time I saw snow,/I/was amazed.=Karı ilk gördüğümde hayran kaldım.
+The first time I swam,/my father/held me.=İlk yüzüşümde babam tuttu.
+The first time I taught online,/nothing/worked.=İlk çevrimiçi dersimde hiçbir şey çalışmadı.
+The first time we travelled,/we/got lost.=İlk gezimizde kaybolduk.
+The first time I tried sushi,/I/loved it.=İlk suşimi çok sevdim.
+The first time I heard him,/I/understood nothing.=Onu ilk duyduğumda hiçbir şey anlamadım.
+! The first time when I was fly>The first time I flew|Basit geçmiş kullanılır.
+#137
+? Did you solve the problem?=Sorunu çözdün mü?
+In the end,/we/fixed it.=Sonunda hallettik.
+In the end,/I/took a taxi.=Sonunda taksiye bindim.
+In the end,/we/stayed at home.=Sonunda evde kaldık.
+In the end,/he/said yes.=Sonunda evet dedi.
+In the end,/the meeting/was cancelled.=Sonunda toplantı iptal oldu.
+In the end,/I/found my keys.=Sonunda anahtarlarımı buldum.
+In the end,/they/won the match.=Sonunda maçı kazandılar.
+In the end,/it/wasn't so bad.=Sonunda o kadar da kötü değildi.
+In the end,/she/bought both.=Sonunda ikisini de aldı.
+In the end,/the lesson/went well.=Sonunda ders iyi geçti.
+! At the end, we left (sonunda)>In the end, we left.|"Sonuçta" = in the end.
+#138
+? What is your earliest memory?=En eski anın ne?
+I/remember/sitting on my father's shoulders.=Babamın omzunda oturduğumu hatırlıyorum.
+I/remember/learning to ride a bike.=Bisiklet öğrendiğimi hatırlıyorum.
+I/remember/seeing the sea.=Denizi gördüğümü hatırlıyorum.
+I/remember/my grandmother's songs.=Büyükannemin şarkılarını hatırlıyorum.
+I/remember/locking the door.=Kapıyı kilitlediğimi hatırlıyorum.
+I/remember/reading that book.=O kitabı okuduğumu hatırlıyorum.
+I/remember/my first salary.=İlk maaşımı hatırlıyorum.
+I/don't remember/saying that.=Onu söylediğimi hatırlamıyorum.
+She/remembers/playing in the snow.=Karda oynadığını hatırlıyor.
+They/remember/visiting us.=Bizi ziyaret ettiklerini hatırlıyorlar.
+! I remember to meet him (geçmiş)>I remember meeting him.|Geçmiş anı: remember + -ing.
+#139
+? How was your trip to Rome?=Roma gezin nasıldı?
+It was/the nicest holiday/I have ever had.=Yaşadığım en güzel tatildi.
+It was/the worst coffee/I have ever drunk.=İçtiğim en kötü kahveydi.
+It was/the funniest film/I have ever seen.=İzlediğim en komik filmdi.
+It was/the most difficult question/I have ever heard.=Duyduğum en zor soruydu.
+It was/the coldest winter/I have ever seen.=Gördüğüm en soğuk kıştı.
+He was/the best teacher/I have ever had.=Gördüğüm en iyi öğretmendi.
+This is/the most useful book/I have ever read.=Okuduğum en yararlı kitap.
+It is/the biggest city/I have ever visited.=Gezdiğim en büyük şehir.
+It was/the happiest day/I have ever known.=Bildiğim en mutlu gündü.
+It was/the strangest dream/I have ever had.=Gördüğüm en tuhaf rüyaydı.
+! the best I ever see>the best I have ever seen|ever + V3.
+#140
+? I had a great weekend.=Harika bir hafta sonu geçirdim.
+Did you/go/anywhere nice?=Güzel bir yere gittin mi?
+Did you/watch/the match?=Maçı izledin mi?
+Did you/finish/your homework?=Ödevini bitirdin mi?
+Did you/get/my message?=Mesajımı aldın mı?
+Did you/have/breakfast?=Kahvaltı yaptın mı?
+Did you/meet/anyone new?=Yeni biriyle tanıştın mı?
+Did you/like/the food?=Yemeği beğendin mi?
+Did you/find/your keys?=Anahtarlarını buldun mu?
+Did you/read/the article?=Makaleyi okudun mu?
+Did you/talk/to your students?=Öğrencilerinle konuştun mu?
+! Did you went?>Did you go?|did + yalın fiil.
+#141
+? What are you doing next month?=Gelecek ay ne yapıyorsun?
+I'm/planning to/visit my parents.=Ailemi ziyaret etmeyi planlıyorum.
+I'm/planning to/buy a laptop.=Laptop almayı planlıyorum.
+I'm/planning to/start running.=Koşuya başlamayı planlıyorum.
+I'm/planning to/present a poster.=Poster sunmayı planlıyorum.
+I'm/planning to/rest all weekend.=Hafta sonu dinlenmeyi planlıyorum.
+We're/planning to/move house.=Taşınmayı planlıyoruz.
+He's/planning to/learn German.=Almanca öğrenmeyi planlıyor.
+They're/planning to/get married.=Evlenmeyi planlıyorlar.
+I'm/planning to/collect more data.=Daha çok veri toplamayı planlıyorum.
+I'm not/planning to/stay long.=Uzun kalmayı planlamıyorum.
+! I'm planning visiting.>I'm planning to visit.|plan to.
+#142
+? Can anyone help me?=Bana yardım edebilecek var mı?
+I/will/help you.=Ben yardım ederim.
+I/will/do it tomorrow.=Yarın yaparım.
+I/will/think about it.=Üzerinde düşüneceğim.
+I/will/be there at six.=Altıda orada olacağım.
+I/will/never forget this.=Bunu asla unutmayacağım.
+We/will/let you know.=Sana haber veririz.
+He/will/be fine.=İyi olacak.
+The results/will/be online.=Sonuçlar internette olacak.
+I/will/try my best.=Elimden geleni yapacağım.
+You/will/love it.=Çok seveceksin.
+! I will to call.>I will call.|will + yalın fiil.
+#143
+? What do you hope for this year?=Bu yıl ne umuyorsun?
+I/hope to/improve my pronunciation.=Telaffuzumu geliştirmeyi umuyorum.
+I/hope to/visit Canada.=Kanada'yı görmeyi umuyorum.
+I/hope to/finish my thesis.=Tezimi bitirmeyi umuyorum.
+I/hope to/meet new colleagues.=Yeni meslektaşlarla tanışmayı umuyorum.
+I/hope to/sleep more.=Daha çok uyumayı umuyorum.
+We/hope to/open a new class.=Yeni sınıf açmayı umuyoruz.
+He/hopes to/get the job.=İşi almayı umuyor.
+They/hope to/win.=Kazanmayı umuyorlar.
+I/hope to/hear from you soon.=Yakında senden haber almayı umuyorum.
+She/hopes to/study medicine.=Tıp okumayı umuyor.
+! I hope that I to see>I hope to see|hope to + fiil.
+#144
+? When will your work be ready?=Çalışman ne zaman hazır olur?
+By Monday,/I/will have finished it.=Pazartesiye kadar bitirmiş olacağım.
+By next week,/I/will have read the book.=Haftaya kitabı okumuş olacağım.
+By June,/we/will have completed the project.=Hazirana dek projeyi tamamlamış olacağız.
+By ten o'clock,/the guests/will have left.=Ona kadar misafirler gitmiş olacak.
+By 2027,/I/will have presented at AERA.=2027'ye kadar AERA'da sunmuş olacağım.
+By then,/he/will have forgotten.=O zamana dek unutmuş olacak.
+By the end of the month,/they/will have moved.=Ay sonuna dek taşınmış olacaklar.
+By dinner,/I/will have cleaned the house.=Yemeğe kadar evi temizlemiş olacağım.
+By September,/she/will have saved enough.=Eylüle dek yeterince biriktirmiş olacak.
+By this evening,/we/will have decided.=Akşama kadar karar vermiş olacağız.
+! By Friday I will finished.>By Friday I will have finished.|will have + V3.
+#145
+? Can I call you tomorrow at ten?=Yarın onda arayabilir miyim?
+This time tomorrow,/I'll be/sitting on a plane.=Yarın bu saatte uçakta olacağım.
+This time next week,/I'll be/lying on the beach.=Haftaya bu saatte sahilde yatıyor olacağım.
+This time next month,/I'll be/starting my new job.=Gelecek ay bu saatlerde yeni işe başlıyor olacağım.
+This time next year,/I'll be/living in a new flat.=Seneye yeni evde yaşıyor olacağım.
+This time on Friday,/we'll be/driving to Izmir.=Cuma bu saatte İzmir yolunda olacağız.
+This time tonight,/I'll be/sleeping.=Bu gece bu saatte uyuyor olacağım.
+This time next April,/I'll be/presenting my poster.=Nisanda bu vakit posterimi sunuyor olacağım.
+This time tomorrow,/he'll be/taking an exam.=Yarın bu saatte sınavda olacak.
+This time next week,/they'll be/celebrating.=Haftaya bu saatte kutlama yapıyor olacaklar.
+This time on Monday,/she'll be/meeting the director.=Pazartesi bu saatte müdürle görüşüyor olacak.
+! I will be fly>I will be flying|will be + -ing.
+#146
+? Any ideas for your free time?=Boş zaman için fikrin var mı?
+I'm/thinking of/learning to paint.=Resim öğrenmeyi düşünüyorum.
+I'm/thinking of/getting a cat.=Kedi almayı düşünüyorum.
+I'm/thinking of/changing my phone.=Telefon değiştirmeyi düşünüyorum.
+I'm/thinking of/doing a PhD.=Doktora yapmayı düşünüyorum.
+I'm/thinking of/visiting my uncle.=Dayımı ziyaret etmeyi düşünüyorum.
+We're/thinking of/buying a car.=Araba almayı düşünüyoruz.
+He's/thinking of/leaving early.=Erken çıkmayı düşünüyor.
+They're/thinking of/opening a café.=Kafe açmayı düşünüyorlar.
+I'm/thinking of/starting a podcast.=Podcast başlatmayı düşünüyorum.
+She's/thinking of/moving abroad.=Yurt dışına taşınmayı düşünüyor.
+! I'm thinking to travel.>I'm thinking of travelling.|think of + -ing.
+#147
+? When will you tell me?=Bana ne zaman söyleyeceksin?
+When I know,/I'll/call you.=Öğrenince arayacağım.
+When I arrive,/I'll/text you.=Varınca mesaj atarım.
+When I have time,/I'll/read it.=Vaktim olunca okurum.
+When I get home,/I'll/check.=Eve gidince bakarım.
+When I finish the course,/I'll/celebrate.=Kursu bitirince kutlayacağım.
+When the bell rings,/we'll/start.=Zil çalınca başlayacağız.
+When he comes,/we'll/eat.=Gelince yiyeceğiz.
+When it stops raining,/we'll/go out.=Yağmur dinince çıkacağız.
+When you're ready,/I'll/begin.=Hazır olunca başlayacağım.
+When they reply,/I'll/forward it.=Cevap verince ileteceğim.
+! When I will arrive>When I arrive|when cümlesinde will yok.
+#148
+? Your flight is all booked.=Uçuşun ayarlandı.
+I/look forward to/the trip.=Geziyi dört gözle bekliyorum.
+I/look forward to/seeing you.=Seni görmeyi iple çekiyorum.
+I/look forward to/your reply.=Cevabınızı bekliyorum.
+I/look forward to/learning more.=Daha fazlasını öğrenmeyi bekliyorum.
+I/look forward to/visiting your lab.=Laboratuvarınızı ziyareti bekliyorum.
+We/look forward to/the workshop.=Atölyeyi dört gözle bekliyoruz.
+We/look forward to/welcoming you.=Sizi ağırlamayı bekliyoruz.
+He/looks forward to/the weekend.=Hafta sonunu iple çekiyor.
+I'm/looking forward to/the holiday.=Tatili dört gözle bekliyorum.
+They're/looking forward to/meeting us.=Bizimle tanışmayı bekliyorlar.
+! I look forward to see you.>I look forward to seeing you.|Buradaki "to" edattır: -ing.
+#149
+? Why are you studying so hard?=Neden bu kadar sıkı çalışıyorsun?
+My goal/is to/speak fluently.=Hedefim akıcı konuşmak.
+My goal/is to/read a book a month.=Hedefim ayda bir kitap okumak.
+My goal/is to/get a scholarship.=Hedefim burs almak.
+My goal/is to/help my students.=Hedefim öğrencilerime yardım etmek.
+My goal/is to/give a good talk.=Hedefim iyi bir konuşma yapmak.
+Our goal/is to/finish by May.=Hedefimiz mayısa kadar bitirmek.
+His goal/is to/run ten kilometres.=Hedefi on kilometre koşmak.
+The aim/is to/reduce stress.=Amaç stresi azaltmak.
+My dream/is to/see the northern lights.=Hayalim kuzey ışıklarını görmek.
+My plan/is to/practise every morning.=Planım her sabah pratik yapmak.
+! My goal is speak well.>My goal is to speak well.|is to + fiil.
+#150
+? Are you coming to the party?=Partiye geliyor musun?
+I/might/come later.=Belki sonra gelirim.
+I/might/be a bit late.=Biraz gecikebilirim.
+I/might/bring a friend.=Bir arkadaş getirebilirim.
+I/might/change my mind.=Fikrimi değiştirebilirim.
+I/might not/have time.=Vaktim olmayabilir.
+It/might/rain tonight.=Bu gece yağabilir.
+She/might/know the answer.=Cevabı biliyor olabilir.
+We/might/go by train.=Trenle gidebiliriz.
+The shop/might/be closed.=Dükkân kapalı olabilir.
+He/might/call you.=Seni arayabilir.
+! I might to go.>I might go.|might + yalın fiil.
+#151
+? What do you think about this app?=Bu uygulama hakkında ne düşünüyorsun?
+I think/it/is very useful.=Bence çok yararlı.
+I think/you/are right.=Bence haklısın.
+I think/it/will rain.=Bence yağacak.
+I think/the price/is fair.=Bence fiyat makul.
+I think/children/need more play.=Bence çocukların daha çok oyuna ihtiyacı var.
+I think/this/is a good start.=Bence bu iyi bir başlangıç.
+I think/they/forgot.=Bence unuttular.
+I don't think/it/is necessary.=Gerekli olduğunu sanmıyorum.
+I think/reading/helps a lot.=Bence okumak çok yardımcı.
+I think/we/should wait.=Bence beklemeliyiz.
+! I am think that>I think that|think durum anlamında -ing almaz.
+#152
+? Should students use phones in class?=Öğrenciler derste telefon kullanmalı mı?
+In my opinion,/they/need clear rules.=Bence net kurallara ihtiyaçları var.
+In my opinion,/homework/should be meaningful.=Bence ödev anlamlı olmalı.
+In my opinion,/sleep/is underrated.=Bence uyku hafife alınıyor.
+In my opinion,/this method/works best.=Bence en iyi bu yöntem.
+In my opinion,/the film/was excellent.=Bence film mükemmeldi.
+In my view,/AI/is only a tool.=Bana göre yapay zekâ yalnızca bir araç.
+In my view,/parents/should be involved.=Bana göre veliler dahil olmalı.
+From my point of view,/the plan/is realistic.=Benim açımdan plan gerçekçi.
+From my experience,/games/motivate students.=Deneyimime göre oyunlar motive ediyor.
+As far as I see,/nothing/has changed.=Gördüğüm kadarıyla bir şey değişmedi.
+! According to me>In my opinion|"according to me" kullanılmaz.
+#153
+? We should read more, shouldn't we?=Daha çok okumalıyız, değil mi?
+I/agree with/you completely.=Sana tamamen katılıyorum.
+I/agree with/your point.=Görüşüne katılıyorum.
+I/agree with/the speaker.=Konuşmacıya katılıyorum.
+I/agree with/what you said.=Söylediğine katılıyorum.
+I/don't agree with/that.=Ona katılmıyorum.
+I/strongly agree with/this view.=Bu görüşe kesinlikle katılıyorum.
+We/agree with/your suggestion.=Önerine katılıyoruz.
+Most teachers/agree with/the idea.=Öğretmenlerin çoğu fikre katılıyor.
+I/can't agree with/him.=Ona katılamam.
+My colleague/agrees with/me.=Meslektaşım bana katılıyor.
+! I am agree.>I agree.|agree fiildir; "am" yok.
+#154
+? This is the best solution.=En iyi çözüm bu.
+I see your point, but/there/are other options.=Haklısın ama başka seçenekler var.
+I see your point, but/it/takes too long.=Anlıyorum ama çok uzun sürüyor.
+I see your point, but/we/don't have the money.=Anlıyorum ama paramız yok.
+That's true, but/the risk/is high.=Doğru ama risk yüksek.
+That's true, but/not all students/like it.=Doğru ama her öğrenci sevmiyor.
+You may be right, but/I/am not sure.=Haklı olabilirsin ama emin değilim.
+I understand, but/we/need to try.=Anlıyorum ama denememiz gerek.
+I get what you mean, but/it/isn't that simple.=Ne dediğini anlıyorum ama o kadar basit değil.
+Fair enough, but/what/about cost?=Peki ama maliyet ne olacak?
+I hear you, but/the deadline/is close.=Seni duyuyorum ama süre dar.
+! I see your point, but however>I see your point, but|İki bağlaç birlikte olmaz.
+#155
+? Tea or coffee?=Çay mı kahve mi?
+I/prefer/coffee to tea.=Kahveyi çaya tercih ederim.
+I/prefer/walking to driving.=Yürümeyi araba sürmeye tercih ederim.
+I/prefer/summer to winter.=Yazı kışa tercih ederim.
+I/prefer/books to films.=Kitabı filme tercih ederim.
+I/prefer/morning classes to evening classes.=Sabah dersini akşama tercih ederim.
+We/prefer/the train to the bus.=Treni otobüse tercih ederiz.
+He/prefers/texting to calling.=Mesajı aramaya tercih eder.
+She/prefers/working alone to working in teams.=Yalnız çalışmayı tercih eder.
+They/prefer/home food to restaurants.=Ev yemeğini tercih ederler.
+I/prefer/listening to talking.=Dinlemeyi konuşmaya tercih ederim.
+! I prefer coffee than tea.>I prefer coffee to tea.|prefer X to Y.
+#156
+? Why do you like the new lessons?=Yeni dersleri neden seviyorsun?
+They/are/more practical than the old ones.=Eskilerden daha uygulamalı.
+This book/is/more helpful than that one.=Bu kitap ondan daha yardımcı.
+City life/is/more stressful than village life.=Şehir hayatı köy hayatından stresli.
+Flying/is/more comfortable than driving.=Uçmak araba sürmekten rahat.
+My new job/is/more exciting than the old one.=Yeni işim eskisinden heyecanlı.
+Speaking/is/more important than perfect grammar.=Konuşmak kusursuz gramerden önemli.
+Fresh bread/is/more delicious than packaged bread.=Taze ekmek paketliden lezzetli.
+This phone/is/more expensive than mine.=Bu telefon benimkinden pahalı.
+Group work/is/more enjoyable than lectures.=Grup çalışması düz anlatımdan keyifli.
+The second draft/is/more careful than the first.=İkinci taslak birinciden özenli.
+! more interesting that>more interesting than|than kullanılır.
+#157
+? Was the test difficult?=Sınav zor muydu?
+It/was not/as difficult as last time.=Geçen seferki kadar zor değildi.
+My English/is not/as good as yours.=İngilizcem seninki kadar iyi değil.
+This café/is not/as quiet as the library.=Bu kafe kütüphane kadar sessiz değil.
+Today/is not/as cold as yesterday.=Bugün dün kadar soğuk değil.
+The sequel/is not/as funny as the original.=Devam filmi ilki kadar komik değil.
+Online meetings/are not/as tiring as I thought.=Çevrimiçi toplantılar sandığım kadar yorucu değil.
+I/am not/as patient as my mother.=Annem kadar sabırlı değilim.
+This road/is not/as busy as the main road.=Bu yol ana yol kadar işlek değil.
+Cooking/is not/as easy as it looks.=Yemek yapmak göründüğü kadar kolay değil.
+The hotel/is not/as cheap as we hoped.=Otel umduğumuz kadar ucuz değil.
+! not as cheap than>not as cheap as|as … as.
+#158
+? Why do you review words every day?=Neden kelimeleri her gün tekrar ediyorsun?
+The reason/is that/I forget quickly.=Sebebi çabuk unutmam.
+The reason/is that/the exam is close.=Sebebi sınavın yakın olması.
+The reason/is that/I enjoy it.=Sebebi bundan keyif almam.
+The reason/is that/it costs less.=Sebebi daha ucuz olması.
+One reason/is that/people are busy.=Bir sebep insanların meşgul olması.
+The main reason/is that/it is safer.=Ana sebep daha güvenli olması.
+The real reason/is that/I was afraid.=Asıl sebep korkmamdı.
+Another reason/is that/the bus is slow.=Bir başka sebep otobüsün yavaş olması.
+The only reason/is that/we ran out of time.=Tek sebep zamanımızın bitmesi.
+The reason for this/is that/rules were unclear.=Bunun sebebi kuralların belirsizliği.
+! The reason is because>The reason is that|reason … is that.
+#159
+? Is AI good for schools?=Yapay zekâ okullar için iyi mi?
+It/depends on/the teacher.=Öğretmene bağlı.
+It/depends on/the price.=Fiyata bağlı.
+It/depends on/the weather.=Havaya bağlı.
+It/depends on/what you need.=Neye ihtiyacın olduğuna bağlı.
+It/depends on/how much time we have.=Ne kadar vaktimiz olduğuna bağlı.
+It/all depends on/the context.=Her şey bağlama bağlı.
+The result/depends on/your effort.=Sonuç çabana bağlı.
+My answer/depends on/the details.=Cevabım ayrıntılara bağlı.
+The plan/depends on/funding.=Plan finansmana bağlı.
+That/depends on/you.=O sana bağlı.
+! It depends of>It depends on|depend on.
+#160
+? What foods do you like?=Hangi yiyecekleri seversin?
+I/like healthy food,/such as salads.=Salata gibi sağlıklı yemek severim.
+I/enjoy creative hobbies,/such as painting.=Resim gibi yaratıcı hobilerden hoşlanırım.
+We/visit historic places,/such as castles.=Kale gibi tarihî yerleri gezeriz.
+He/plays team sports,/such as volleyball.=Voleybol gibi takım sporları yapar.
+The school/offers many clubs,/such as chess and drama.=Okulda satranç, drama gibi kulüpler var.
+I/use online tools,/for example shared documents.=Ortak belge gibi araçlar kullanırım.
+Some habits/help a lot,/for example reading aloud.=Sesli okuma gibi alışkanlıklar çok yardımcı.
+Many words/look similar,/for example "quite" and "quiet".=Birçok kelime benzer görünür.
+There/are benefits,/such as faster feedback.=Hızlı geri bildirim gibi yararlar var.
+Big cities/have problems,/such as traffic.=Büyük şehirlerin trafik gibi sorunları var.
+! such as like>such as|İkisi birlikte kullanılmaz.
+#161
+? What is the matter?=Sorun ne?
+I'm/having trouble/sleeping at night.=Gece uyumakta zorlanıyorum.
+I'm/having trouble/remembering names.=İsimleri hatırlamakta zorlanıyorum.
+I'm/having trouble/following the conversation.=Konuşmayı takipte zorlanıyorum.
+I'm/having trouble/opening this jar.=Kavanozu açamıyorum.
+I'm/having trouble/finding the link.=Bağlantıyı bulmakta zorlanıyorum.
+I'm/having trouble/paying online.=İnternetten ödemede sorun yaşıyorum.
+We're/having trouble/starting the car.=Arabayı çalıştıramıyoruz.
+He's/having trouble/concentrating.=Odaklanmakta zorlanıyor.
+They're/having trouble/choosing a date.=Tarih seçmekte zorlanıyorlar.
+I'm/having trouble/uploading the file.=Dosyayı yüklemekte zorlanıyorum.
+! trouble to sleep>trouble sleeping|have trouble + -ing.
+#162
+? We are stuck.=Tıkandık.
+Why don't we/ask/the teacher?=Neden öğretmene sormuyoruz?
+Why don't we/go/out for some air?=Neden hava almaya çıkmıyoruz?
+Why don't we/order/food?=Neden yemek söylemiyoruz?
+Why don't we/meet/earlier?=Neden daha erken buluşmuyoruz?
+Why don't we/make/a plan first?=Neden önce plan yapmıyoruz?
+Why don't we/search/online?=Neden internetten bakmıyoruz?
+Why don't we/split/the work?=Neden işi bölüşmüyoruz?
+Why don't we/sleep/on it?=Neden bir gece düşünmüyoruz?
+Why don't we/call/them?=Neden onları aramıyoruz?
+Why don't we/try/the other door?=Neden öbür kapıyı denemiyoruz?
+! Why don't we to try?>Why don't we try?|yalın fiil.
+#163
+? Friday doesn't work for me.=Cuma bana uymuyor.
+How about/coming/on Saturday?=Cumartesi gelsen?
+How about/having/lunch together?=Birlikte öğle yemeği yesek?
+How about/watching/a film tonight?=Bu akşam film izlesek?
+How about/taking/a taxi?=Taksiye binsek?
+How about/starting/with the easy part?=Kolay kısımdan başlasak?
+How about/inviting/your sister?=Kız kardeşini çağırsan?
+How about/trying/a new place?=Yeni bir yer denesek?
+How about/going/for a walk?=Yürüyüşe çıksak?
+How about/next/Monday?=Gelecek pazartesi?
+How about/a short/break?=Kısa bir mola?
+! How about to go?>How about going?|How about + -ing.
+#164
+? This plan isn't working.=Bu plan işlemiyor.
+What if we/started/earlier?=Daha erken başlasak?
+What if we/took/another route?=Başka yoldan gitsek?
+What if we/invited/the parents?=Velileri çağırsak?
+What if we/made/it shorter?=Kısaltsak?
+What if we/tried/a different app?=Başka uygulama denesek?
+What if we/moved/the desks?=Sıraları taşısak?
+What if we/split/the class?=Sınıfı ikiye bölsek?
+What if we/waited/a day?=Bir gün beklesek?
+What if we/sold/the old one?=Eskisini satsak?
+What if we/added/a quiz?=Kısa sınav eklesek?
+! What if we will change?>What if we changed?|Öneride past kullanılır.
+#165
+? The budget is very small.=Bütçe çok küçük.
+We/need to find a way to/spend less.=Daha az harcamanın yolunu bulmalıyız.
+We/need to find a way to/motivate them.=Onları motive etmenin yolunu bulmalıyız.
+We/need to find a way to/solve this.=Bunu çözmenin yolunu bulmalıyız.
+We/need to find a way to/reach more people.=Daha çok kişiye ulaşmanın yolunu bulmalıyız.
+We/need to find a way to/meet the deadline.=Süreye yetişmenin yolunu bulmalıyız.
+I/need to find a way to/study daily.=Her gün çalışmanın yolunu bulmalıyım.
+I/need to find a way to/sleep better.=Daha iyi uyumanın yolunu bulmalıyım.
+He/needs to find a way to/get there.=Oraya gitmenin yolunu bulmalı.
+Schools/need to find a way to/protect data.=Okullar veriyi korumanın yolunu bulmalı.
+We/must find a way to/keep it simple.=Basit tutmanın yolunu bulmalıyız.
+! find a way for save>find a way to save|a way to + fiil.
+#166
+? I don't know whether to accept the job.=İşi kabul etsem mi bilmiyorum.
+If I were you,/I would/accept it.=Yerinde olsam kabul ederdim.
+If I were you,/I would/ask for more details.=Yerinde olsam ayrıntı isterdim.
+If I were you,/I would/see a doctor.=Yerinde olsam doktora giderdim.
+If I were you,/I would/call her.=Yerinde olsam onu arardım.
+If I were you,/I would/wait a little.=Yerinde olsam biraz beklerdim.
+If I were you,/I would/not worry.=Yerinde olsam endişelenmezdim.
+If I were you,/I would/take the train.=Yerinde olsam trene binerdim.
+If I were you,/I would/start now.=Yerinde olsam hemen başlardım.
+If I were you,/I would/keep the receipt.=Yerinde olsam fişi saklardım.
+If I were you,/I would/tell the truth.=Yerinde olsam doğruyu söylerdim.
+! If I am you>If I were you|Varsayımda "were".
+#167
+? Shall I call them at midnight?=Gece yarısı arayayım mı?
+It might be better to/call/in the morning.=Sabah aramak daha iyi olabilir.
+It might be better to/go/by metro.=Metroyla gitmek daha iyi olabilir.
+It might be better to/explain/it again.=Tekrar açıklamak daha iyi olabilir.
+It might be better to/leave/early.=Erken çıkmak daha iyi olabilir.
+It might be better to/speak/to her alone.=Onunla yalnız konuşmak daha iyi olabilir.
+It might be better to/choose/a smaller topic.=Daha küçük konu seçmek daha iyi olabilir.
+It might be better to/print/a copy.=Bir çıktı almak daha iyi olabilir.
+It might be better to/rest/today.=Bugün dinlenmek daha iyi olabilir.
+It might be better to/check/first.=Önce kontrol etmek daha iyi olabilir.
+It might be better not to/say/anything.=Bir şey söylememek daha iyi olabilir.
+! better that you to go>better to go|better to + fiil.
+#168
+? My internet is very slow.=İnternetim çok yavaş.
+Have you tried/restarting/the router?=Modemi yeniden başlatmayı denedin mi?
+Have you tried/moving/closer to it?=Yaklaşmayı denedin mi?
+Have you tried/using/another browser?=Başka tarayıcı denedin mi?
+Have you tried/turning/it off and on?=Kapatıp açmayı denedin mi?
+Have you tried/drinking/warm milk?=Ilık süt içmeyi denedin mi?
+Have you tried/writing/it down?=Yazmayı denedin mi?
+Have you tried/asking/a colleague?=Meslektaşa sormayı denedin mi?
+Have you tried/reading/it aloud?=Sesli okumayı denedin mi?
+Have you tried/going/to bed earlier?=Erken yatmayı denedin mi?
+Have you tried/calling/customer service?=Müşteri hizmetlerini aradın mı?
+! Have you tried to restarted?>Have you tried restarting?|try + -ing.
+#169
+? Why can't we meet?=Neden buluşamıyoruz?
+So the problem/is/my schedule.=Yani sorun programım.
+So the problem/is/the price.=Yani sorun fiyat.
+So the problem/is/that nobody answered.=Yani sorun kimsenin cevap vermemesi.
+So the problem/is/the weak signal.=Yani sorun zayıf sinyal.
+So the problem/is/a lack of time.=Yani sorun zaman yokluğu.
+So the problem/is/that we disagree.=Yani sorun anlaşamamamız.
+So the issue/is/the old software.=Yani mesele eski yazılım.
+So the question/is/who will pay.=Yani soru kimin ödeyeceği.
+So the difficulty/is/finding volunteers.=Yani zorluk gönüllü bulmak.
+So the trouble/is/the distance.=Yani dert mesafe.
+! So problem is>So the problem is|the gerekir.
+#170
+? Let's study together on Sundays.=Pazarları birlikte çalışalım.
+That sounds like/a good plan./I'm in.=İyi plana benziyor. Varım.
+That sounds like/a great idea./When?=Harika fikir. Ne zaman?
+That sounds like/a lot of fun./Can I join?=Çok eğlenceli. Katılabilir miyim?
+That sounds like/a serious problem./Are you OK?=Ciddi sorun. İyi misin?
+That sounds like/a lovely trip./Send photos.=Güzel gezi. Fotoğraf at.
+That sounds like/a busy day./Get some rest.=Yoğun gün. Dinlen.
+That sounds like/a fair price./I'll take it.=Makul fiyat. Alıyorum.
+That sounds like/a smart solution./Let's test it.=Akıllıca çözüm. Deneyelim.
+That sounds like/a tough job./Good luck.=Zor iş. Bol şans.
+That sounds like/an interesting study./Tell me more.=İlginç çalışma. Anlat.
+! That sounds a good idea.>That sounds like a good idea.|isimden önce like.
+#171
+? Why are you smiling?=Neden gülümsüyorsun?
+I'm/so happy/that I passed.=Geçtiğime çok sevindim.
+I'm/so glad/that you called.=Aradığına çok sevindim.
+I'm/so busy/that I forgot lunch.=O kadar meşgulüm ki öğle yemeğini unuttum.
+I'm/so full/that I can't move.=O kadar tokum ki kıpırdayamıyorum.
+I'm/so sleepy/that my eyes close.=O kadar uykuluyum ki gözlerim kapanıyor.
+I'm/so sorry/that you're ill.=Hasta olmana çok üzüldüm.
+It was/so cold/that we stayed in.=O kadar soğuktu ki evde kaldık.
+He speaks/so fast/that I can't follow.=O kadar hızlı konuşuyor ki takip edemiyorum.
+The box was/so heavy/that I dropped it.=Kutu o kadar ağırdı ki düşürdüm.
+She is/so kind/that everyone loves her.=O kadar nazik ki herkes seviyor.
+! so tired that I can't to think>so tired that I can't think|can't + yalın.
+#172
+? You seem quiet. What is it?=Sessizsin. Ne oldu?
+I'm/worried about/my mother.=Annem için endişeliyim.
+I'm/worried about/the interview.=Görüşme için endişeliyim.
+I'm/worried about/money.=Para konusunda endişeliyim.
+I'm/worried about/missing the flight.=Uçağı kaçırmaktan korkuyorum.
+I'm/worried about/making mistakes.=Hata yapmaktan endişeliyim.
+I'm/worried about/my health.=Sağlığım için endişeliyim.
+We're/worried about/the children.=Çocuklar için endişeliyiz.
+He's/worried about/losing his job.=İşini kaybetmekten korkuyor.
+They're/worried about/data privacy.=Veri gizliliği için endişeliler.
+I'm not/worried about/it.=Bundan endişelenmiyorum.
+! worried for my exam (kaygı konusu)>worried about my exam|worried about.
+#173
+? How does this song make you feel?=Bu şarkı sana ne hissettiriyor?
+It/makes me/nostalgic.=Beni nostaljik yapıyor.
+Rain/makes me/sleepy.=Yağmur uykumu getiriyor.
+Coffee/makes me/nervous.=Kahve beni gerginleştiriyor.
+The sea/makes me/calm.=Deniz beni sakinleştiriyor.
+Good news/makes me/cheerful.=İyi haber beni neşelendiriyor.
+Traffic/makes me/angry.=Trafik beni sinirlendiriyor.
+This photo/makes me/laugh.=Bu fotoğraf beni güldürüyor.
+His words/made me/think.=Sözleri beni düşündürdü.
+Praise/makes children/proud.=Övgü çocukları gururlandırır.
+Exams/make students/anxious.=Sınavlar öğrencileri kaygılandırır.
+! It makes me to feel happy.>It makes me feel happy.|make + kişi + yalın.
+#174
+? What would you change about yourself?=Kendinde neyi değiştirirdin?
+I wish/I could/remember everything.=Keşke her şeyi hatırlayabilsem.
+I wish/I could/play an instrument.=Keşke bir çalgı çalabilsem.
+I wish/I could/travel more.=Keşke daha çok gezebilsem.
+I wish/I could/cook well.=Keşke iyi yemek yapabilsem.
+I wish/I could/stay calm.=Keşke sakin kalabilsem.
+I wish/I could/help you.=Keşke sana yardım edebilsem.
+I wish/I could/be there.=Keşke orada olabilsem.
+He wishes/he could/drive.=Keşke araba kullanabilse diyor.
+She wishes/she could/sing.=Keşke şarkı söyleyebilse diyor.
+They wish/they could/afford it.=Keşke paraları yetse diyorlar.
+! I wish I can>I wish I could|wish + could.
+#175
+? I made a mistake in front of everyone.=Herkesin önünde hata yaptım.
+Don't worry/about/it.=Dert etme.
+Don't worry/about/the mistake.=Hatayı dert etme.
+Don't worry/about/the time.=Zamanı dert etme.
+Don't worry/about/the money.=Parayı dert etme.
+Don't worry/about/what they think.=Ne düşündüklerini dert etme.
+Don't worry/about/breaking it.=Kırarım diye endişelenme.
+Don't worry/about/the dishes.=Bulaşıkları dert etme.
+Don't worry/about/being late.=Geç kalmayı dert etme.
+Don't worry/about/your grades.=Notlarını dert etme.
+Don't worry/about/the details yet.=Ayrıntıları şimdilik dert etme.
+! Don't worry for it.>Don't worry about it.|worry about.
+#176
+? Your daughter won the competition!=Kızın yarışmayı kazandı!
+I'm/proud of/her.=Onunla gurur duyuyorum.
+I'm/proud of/my family.=Ailemle gurur duyuyorum.
+I'm/proud of/my work.=İşimle gurur duyuyorum.
+I'm/proud of/learning English.=İngilizce öğrendiğim için gururluyum.
+I'm/proud of/our team.=Ekibimizle gurur duyuyorum.
+We're/proud of/your progress.=Gelişiminle gurur duyuyoruz.
+He's/proud of/his son.=Oğluyla gurur duyuyor.
+They're/proud of/their city.=Şehirleriyle gurur duyuyorlar.
+I'm/proud of/not giving up.=Pes etmediğim için gururluyum.
+She's/proud of/herself.=Kendisiyle gurur duyuyor.
+! proud with you>proud of you|proud of.
+#177
+? Were you nervous in your first year?=İlk yılında gergin miydin?
+I/used to feel nervous,/but now I enjoy it.=Eskiden gergin olurdum, şimdi keyif alıyorum.
+I/used to feel tired,/but now I sleep well.=Eskiden yorgundum, şimdi iyi uyuyorum.
+I/used to feel unsure,/but now I feel ready.=Eskiden emin değildim, şimdi hazırım.
+I/used to be lazy,/but now I exercise.=Eskiden tembeldim, şimdi spor yapıyorum.
+I/used to be messy,/but now I am organised.=Eskiden dağınıktım, şimdi düzenliyim.
+I/used to avoid English,/but now I speak it.=Eskiden İngilizceden kaçardım, şimdi konuşuyorum.
+He/used to feel lonely,/but now he has friends.=Eskiden yalnızdı, şimdi arkadaşları var.
+We/used to be strangers,/but now we are close.=Eskiden yabancıydık, şimdi yakınız.
+She/used to hate cooking,/but now she loves it.=Eskiden yemek yapmaktan nefret ederdi.
+They/used to argue,/but now they cooperate.=Eskiden tartışırlardı, şimdi iş birliği yapıyorlar.
+! I used to feeling>I used to feel|used to + yalın.
+#178
+? I slept only three hours.=Sadece üç saat uyudum.
+No wonder/you/look exhausted.=Bitkin görünmene şaşmamalı.
+No wonder/he/is hungry.=Aç olmasına şaşmamalı.
+No wonder/the room/is cold.=Odanın soğuk olmasına şaşmamalı.
+No wonder/it/is so popular.=Bu kadar sevilmesine şaşmamalı.
+No wonder/you/speak so well.=Bu kadar iyi konuşmana şaşmamalı.
+No wonder/they/were late.=Geç kalmalarına şaşmamalı.
+No wonder/the phone/is dead.=Telefonun kapanmasına şaşmamalı.
+No wonder/she/got the job.=İşi almasına şaşmamalı.
+No wonder/the kids/are excited.=Çocukların heyecanına şaşmamalı.
+No wonder/I/couldn't find it.=Bulamamama şaşmamalı.
+! No wonder that are you tired>No wonder you are tired|Düz cümle sırası.
+#179
+? I've been working since six.=Altıdan beri çalışıyorum.
+You/must be/exhausted.=Bitkin olmalısın.
+You/must be/proud.=Gurur duyuyor olmalısın.
+You/must be/the new teacher.=Yeni öğretmen siz olmalısınız.
+It/must be/expensive.=Pahalı olmalı.
+It/must be/nice to live there.=Orada yaşamak güzel olmalı.
+He/must be/at home.=Evde olmalı.
+She/must be/very busy.=Çok meşgul olmalı.
+They/must be/twins.=İkiz olmalılar.
+That/must be/the answer.=Cevap bu olmalı.
+This/must be/your first visit.=İlk ziyaretiniz olmalı.
+! You must to be tired.>You must be tired.|must + yalın.
+#180
+? I have an exam tomorrow and I can't relax.=Yarın sınavım var, rahatlayamıyorum.
+Try not to/think/about it too much.=Çok düşünmemeye çalış.
+Try not to/panic/about it.=Bunun için panik yapmamaya çalış.
+Try not to/stay/up late.=Geç yatmamaya çalış.
+Try not to/interrupt/others.=Başkalarının sözünü kesmemeye çalış.
+Try not to/forget/your ID.=Kimliğini unutmamaya çalış.
+Try not to/use/your phone.=Telefon kullanmamaya çalış.
+Try not to/look/at your notes.=Notlarına bakmamaya çalış.
+Try not to/get/angry.=Sinirlenmemeye çalış.
+Try not to/eat/too late.=Çok geç yememeye çalış.
+Try not to/be/so hard on yourself.=Kendine bu kadar yüklenme.
+! Try to not to worry>Try not to worry|try not to.

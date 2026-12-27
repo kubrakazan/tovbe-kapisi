@@ -3,6 +3,7 @@ import type { Grade } from 'ts-fsrs'
 import { db } from './db.ts'
 import { loadContent, type Content } from './content.ts'
 import { newProgress, review, Rating, dueQueue } from './srs.ts'
+import { PATTERN_LADDER } from './lab.ts'
 import { currentDay, newWordTarget } from './planner.ts'
 import { setSpeechDefaults } from './speech.ts'
 import type { ActivityEvent, ErrorEntry, Evidence, ItemProgress, Profile, ResultEvent, Settings, Skill, Strand } from './types.ts'
@@ -19,20 +20,22 @@ const defaultProfile = (): Profile => ({
 interface Data {
   settings: Settings; profile: Profile; words: Map<string, ItemProgress>; patterns: Map<string, ItemProgress>
   events: ActivityEvent[]; errors: ErrorEntry[]; results: ResultEvent[]; days: Record<string, Record<string, boolean>>
+  personal: string[] // kişisel kalıp listesi
+  seenEx: Set<string> // karşılaşılan örnek cümleler ("p1:3")
 }
 
 async function loadData(): Promise<Data> {
   const d = await db()
-  const [settings, profile, days, words, patterns, events, errors, results] = await Promise.all([
+  const [settings, profile, days, words, patterns, events, errors, results, personal, seenEx] = await Promise.all([
     d.get('kv', 'settings'), d.get('kv', 'profile'), d.get('kv', 'days'), d.getAll('words'), d.getAll('patterns'),
-    d.getAll('events'), d.getAll('errors'), d.getAll('results'),
+    d.getAll('events'), d.getAll('errors'), d.getAll('results'), d.get('kv', 'personal'), d.get('kv', 'seenEx'),
   ])
   const p = profile ?? defaultProfile()
   if (!profile) await d.put('kv', p, 'profile')
   return {
     settings: { ...DEFAULT_SETTINGS, ...settings }, profile: p, days: days ?? {},
     words: new Map(words.map((w: ItemProgress) => [w.id, w])), patterns: new Map(patterns.map((w: ItemProgress) => [w.id, w])),
-    events, errors, results,
+    events, errors, results, personal: personal ?? [], seenEx: new Set<string>(seenEx ?? []),
   }
 }
 
@@ -54,22 +57,38 @@ function makeActions(data: Data, bump: () => void) {
     logTime: (strand: Strand, seconds: number, module: string) =>
       seconds >= 1 ? addRow('events', data.events, { ts: Date.now(), date: dateKey(), strand, seconds: Math.round(seconds), module }) : Promise.resolve(),
     addError: (e: Omit<ErrorEntry, 'ts' | 'resolved'>) => {
-      const same = data.errors.find((x) => !x.resolved && x.prompt === e.prompt && x.module === e.module)
-      return same ? Promise.resolve() : addRow<ErrorEntry>('errors', data.errors, { ...e, ts: Date.now(), resolved: 0 })
+      // Aynı hata tekrarlanırsa yeni satır açılmaz: sayaç artar ve çözülmüşse yeniden açılır.
+      const same = data.errors.find((x) => x.prompt === e.prompt && x.module === e.module && x.correct === e.correct)
+      if (!same) return addRow<ErrorEntry>('errors', data.errors, { ...e, ts: Date.now(), resolved: 0, count: 1 })
+      Object.assign(same, { ...e, ts: Date.now(), resolved: 0, count: (same.count ?? 1) + 1 })
+      return db().then((d) => d.put('errors', same)).then(() => bump())
+    },
+    addPersonal: (ids: string[]) => {
+      const fresh = ids.filter((id) => !data.personal.includes(id))
+      if (!fresh.length) return Promise.resolve()
+      data.personal = [...data.personal, ...fresh]
+      return kv('personal', data.personal)
+    },
+    removePersonal: (id: string) => { data.personal = data.personal.filter((x) => x !== id); return kv('personal', data.personal) },
+    markSeen: (keys: string[]) => {
+      const fresh = keys.filter((k) => !data.seenEx.has(k))
+      if (!fresh.length) return Promise.resolve()
+      for (const k of fresh) data.seenEx.add(k)
+      return kv('seenEx', [...data.seenEx])
     },
     resolveError: async (e: ErrorEntry) => { e.resolved = 1; await (await db()).put('errors', e); bump() },
     /** Bir beceride sonuç: profil üstel ortalamayla güncellenir (uyarlanabilir zorluk). */
-    result: (skill: Skill, ok: boolean, isReview = false) => {
+    result: (skill: Skill, ok: boolean, isReview = false, extra: Pick<ResultEvent, 'ref' | 'ms' | 'free'> = {}) => {
       const skills = { ...data.profile.skills }
       skills[skill] = Math.round((skills[skill] * 0.97 + (ok ? 100 : 0) * 0.03) * 10) / 10
       data.profile = { ...data.profile, skills }
       void kv('profile', data.profile)
-      return addRow('results', data.results, { ts: Date.now(), date: dateKey(), skill, ok, review: isReview })
+      return addRow('results', data.results, { ts: Date.now(), date: dateKey(), skill, ok, review: isReview, ...extra })
     },
     reviewWord: (id: string, grade: Grade, evidence: Evidence | null) =>
       put('words', review(data.words.get(id) ?? newProgress(id), grade, evidence)),
-    reviewPattern: (id: string, ok: boolean, own?: string) => {
-      const p = review(data.patterns.get(id) ?? newProgress(id), ok ? Rating.Good : Rating.Again, ok ? (own ? 'use' : 'recall') : null)
+    reviewPattern: (id: string, ok: boolean, own?: string, evidence: Evidence = own ? 'use' : 'recall') => {
+      const p = review(data.patterns.get(id) ?? newProgress(id), ok ? Rating.Good : Rating.Again, ok ? evidence : null, new Date(), PATTERN_LADDER)
       return put('patterns', own ? { ...p, own: [...p.own.slice(-9), own] } : p)
     },
   }

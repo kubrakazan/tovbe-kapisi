@@ -20,7 +20,7 @@ export function newProgress(id: string, now = new Date()): ItemProgress {
 }
 
 /** Bir etkinlik sonucunu işler. Aynı gün, vadesi gelmemiş doğru cevaplar aralığı şişirmez; yalnızca kanıt sayılır. */
-export function review(p: ItemProgress, grade: Grade, evidence: Evidence | null, now = new Date()): ItemProgress {
+export function review(p: ItemProgress, grade: Grade, evidence: Evidence | null, now = new Date(), ladder: number[] = LADDER): ItemProgress {
   const ok = grade !== Rating.Again
   const today = dateKey(now)
   const next: ItemProgress = { ...p, seen: p.seen + 1, correct: p.correct + (ok ? 1 : 0), wrong: p.wrong + (ok ? 0 : 1), lastOk: ok,
@@ -41,10 +41,10 @@ export function review(p: ItemProgress, grade: Grade, evidence: Evidence | null,
     const fsrsDays = (card.due - +now) / DAY
     let days: number
     if (next.step === 0) days = grade === Rating.Easy ? 1 : 0
-    else if (next.step < LADDER.length) {
-      const base = LADDER[next.step]
+    else if (next.step < ladder.length) {
+      const base = ladder[next.step]
       days = Math.min(base * 1.5, Math.max(base * 0.5, fsrsDays))
-    } else days = Math.max(LADDER[LADDER.length - 1], fsrsDays)
+    } else days = Math.max(ladder[ladder.length - 1], fsrsDays)
     card.due = days === 0 ? +now + SAME_DAY_MS : +now + Math.round(days) * DAY
     card.scheduled_days = Math.round(days)
   }

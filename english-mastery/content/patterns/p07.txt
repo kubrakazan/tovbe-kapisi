@@ -1,0 +1,461 @@
+@0
+P Do you think + özne + fiil?|Sence ... mi?|Birinin fikrini sorma|Do you think + özne + fiil (düz cümle sırası)|C S V|Soru sorma|A2
+Do you think/people/can understand my English?=Sence insanlar İngilizcemi anlayabilir mi?
+Do you think/it/will rain?=Sence yağmur yağar mı?
+Do you think/this/is a good idea?=Sence bu iyi bir fikir mi?
+Do you think/I/should apply?=Sence başvurmalı mıyım?
+Do you think/she/will come?=Sence gelir mi?
+Do you think/the test/was difficult?=Sence sınav zor muydu?
+Do you think/we/have enough time?=Sence yeterince vaktimiz var mı?
+Do you think/children/need more sleep?=Sence çocukların daha çok uykuya ihtiyacı var mı?
+Do you think/my accent/is clear?=Sence aksanım anlaşılır mı?
+Do you think/AI/can help teachers?=Sence yapay zekâ öğretmenlere yardım edebilir mi?
+Do you think/they/liked the lesson?=Sence dersi beğendiler mi?
+Do you think/he/knows the answer?=Sence cevabı biliyor mu?
+Do you think/I/can do it?=Sence yapabilir miyim?
+Do you think/the shop/is still open?=Sence dükkân hâlâ açık mı?
+Do you think/your students/would enjoy this?=Sence öğrencilerin bunu sever mi?
+N I don't think so.=Sanmıyorum.
+Q Do you think I am ready?=Sence hazır mıyım?
+! You think they can come?>Do you think they can come?|Soru kurmak için başa "Do" gerekir.
+? You have been practising a lot lately.=Son zamanlarda çok pratik yapıyorsun.
+P Do you know if + özne + fiil?|... olup olmadığını biliyor musun?|Kibarca bilgi sorma|Do you know if + özne + fiil|C S V|Soru sorma|B1
+Do you know if/the library/is open today?=Kütüphane bugün açık mı biliyor musun?
+Do you know if/this bus/stops at the museum?=Bu otobüs müzede duruyor mu biliyor musun?
+Do you know if/the manager/is in?=Müdür içeride mi biliyor musun?
+Do you know if/we/need a ticket?=Bilet gerekiyor mu biliyor musun?
+Do you know if/there/is a lift?=Asansör var mı biliyor musun?
+Do you know if/the meeting/has started?=Toplantı başladı mı biliyor musun?
+Do you know if/she/speaks Turkish?=Türkçe biliyor mu acaba?
+Do you know if/they/accept cards?=Kart kabul ediyorlar mı?
+Do you know if/breakfast/is included?=Kahvaltı dahil mi biliyor musun?
+Do you know if/the flight/is on time?=Uçak zamanında mı biliyor musun?
+Do you know if/he/has left?=Çıktı mı biliyor musun?
+Do you know if/I/can park here?=Buraya park edebilir miyim biliyor musun?
+Do you know if/the class/is cancelled?=Ders iptal mi biliyor musun?
+Do you know if/it/will be recorded?=Kaydedilecek mi biliyor musun?
+Do you know if/anyone/found my bag?=Çantamı bulan oldu mu?
+N I don't know if he is coming.=Gelip gelmeyeceğini bilmiyorum.
+Q Do you know if this is right?=Bu doğru mu biliyor musun?
+! Do you know if is it open?>Do you know if it is open?|if'ten sonra düz cümle sırası.
+? I need to return a book.=Bir kitap iade etmem gerek.
+P This is + isim + calling|Ben ..., arıyorum|Telefonda kendini tanıtma|This is + ad + calling|C S X|Telefon görüşmeleri|A2
+This is/Ayse Yilmaz/calling.=Ben Ayşe Yılmaz, arıyorum.
+This is/Mehmet/calling about the flat.=Ben Mehmet, ev için arıyorum.
+This is/Dr Kaya/from the university.=Ben üniversiteden Dr. Kaya.
+This is/Elif/speaking.=Buyurun, ben Elif.
+This is/John/from the hotel.=Ben otelden John.
+This is/Selin/returning your call.=Ben Selin, aramanıza dönüyorum.
+This is/your son's teacher/calling.=Oğlunuzun öğretmeni arıyor.
+This is/Can/again.=Yine ben, Can.
+This is/the school office/calling.=Okul ofisinden arıyoruz.
+This is/Deniz/calling from Turkey.=Ben Deniz, Türkiye'den arıyorum.
+This is/Murat/from room 12.=Ben 12 numaradan Murat.
+This is/Ms Brown/at the clinic.=Ben klinikten Bayan Brown.
+This is/Zeynep/from the library.=Ben kütüphaneden Zeynep.
+This is/Arda/calling for my mother.=Ben Arda, annem adına arıyorum.
+This is/just me/checking in.=Sadece ben, bir sorayım dedim.
+N This isn't a sales call.=Bu satış araması değil.
+Q Is this Mr Smith?=Bay Smith ile mi görüşüyorum?
+! I am Ayse calling (telefonda)>This is Ayse calling.|Telefonda "This is".
+? Hello?=Alo?
+P Could I speak to + kişi?|... ile görüşebilir miyim?|Telefonda birini isteme|Could I speak to + kişi|C S X|Telefon görüşmeleri|A2
+Could I speak to/Mr Demir,/please?=Bay Demir'le görüşebilir miyim?
+Could I speak to/the manager,/please?=Müdürle görüşebilir miyim?
+Could I speak to/someone/about my bill?=Faturam hakkında biriyle görüşebilir miyim?
+Could I speak to/Elif/for a minute?=Bir dakika Elif'le konuşabilir miyim?
+Could I speak to/the doctor,/please?=Doktorla görüşebilir miyim?
+Could I speak to/a nurse/about the results?=Sonuçlar için hemşireyle görüşebilir miyim?
+Could I speak to/the reception,/please?=Resepsiyonla görüşebilir miyim?
+Could I speak to/your father,/please?=Babanla görüşebilir miyim?
+Could I speak to/the person/in charge?=Yetkiliyle görüşebilir miyim?
+Could I speak to/Ms Park/in admissions?=Kayıt biriminden Bayan Park'la görüşebilir miyim?
+Could I speak to/you/after class?=Dersten sonra sizinle konuşabilir miyim?
+Could I speak to/the organiser,/please?=Düzenleyiciyle görüşebilir miyim?
+Could I speak to/technical support,/please?=Teknik destekle görüşebilir miyim?
+Could I speak to/whoever/handles bookings?=Rezervasyona bakan kimse onunla görüşebilir miyim?
+Could I speak to/Can,/if he's there?=Oradaysa Can'la görüşebilir miyim?
+N I couldn't speak to him.=Onunla görüşemedim.
+Q Could I speak to Ayse?=Ayşe ile görüşebilir miyim?
+! Can I speak with to him?>Could I speak to him?|speak to / with, ikisi birden değil.
+? Good morning, City School.=Günaydın, Şehir Okulu.
+P I'm calling about + konu|... hakkında arıyorum|Arama nedenini söyleme|I'm calling about + isim|S V X|Telefon görüşmeleri|B1
+I'm/calling about/my reservation.=Rezervasyonum için arıyorum.
+I'm/calling about/the job advert.=İş ilanı için arıyorum.
+I'm/calling about/my appointment.=Randevum için arıyorum.
+I'm/calling about/the flat for rent.=Kiralık ev için arıyorum.
+I'm/calling about/my order.=Siparişim için arıyorum.
+I'm/calling about/a lost bag.=Kayıp çanta için arıyorum.
+I'm/calling about/the English course.=İngilizce kursu için arıyorum.
+I'm/calling about/my son's lesson.=Oğlumun dersi için arıyorum.
+I'm/calling about/the broken heater.=Bozuk ısıtıcı için arıyorum.
+I'm/calling about/your email.=E-postanız için arıyorum.
+I'm/calling about/the meeting tomorrow.=Yarınki toplantı için arıyorum.
+I'm/calling about/a refund.=Para iadesi için arıyorum.
+I'm/calling about/the conference fee.=Konferans ücreti için arıyorum.
+I'm/calling about/my visa form.=Vize formum için arıyorum.
+We're/calling about/your delivery.=Teslimatınız için arıyoruz.
+N I'm not calling about that.=Onun için aramıyorum.
+Q Are you calling about the job?=İş için mi arıyorsunuz?
+! I call for my reservation.>I'm calling about my reservation.|Konu için "about", şu an için -ing.
+? How can I help you?=Nasıl yardımcı olabilirim?
+P Can I leave a message for + kişi?|... için mesaj bırakabilir miyim?|Mesaj bırakma|Can I leave a message + for/about|C X T|Telefon görüşmeleri|B1
+Can I leave a message/for Mr Kaya/?=Bay Kaya'ya mesaj bırakabilir miyim?
+Can I leave a message/for Elif/?=Elif'e mesaj bırakabilir miyim?
+Can I leave a message/for the manager/?=Müdüre mesaj bırakabilir miyim?
+Can I leave a message/about tomorrow/?=Yarınla ilgili mesaj bırakabilir miyim?
+Can I leave a message/for the doctor/?=Doktora mesaj bırakabilir miyim?
+Can I leave a message/for room 204/?=204'e mesaj bırakabilir miyim?
+Can I leave a message/about the booking/?=Rezervasyonla ilgili mesaj bırakabilir miyim?
+Can I leave a message/for your mother/?=Annene mesaj bırakabilir miyim?
+Can I leave a message/with you/?=Size mesaj bırakabilir miyim?
+Can I leave a message/for the team/?=Ekibe mesaj bırakabilir miyim?
+Can I leave a message/about my child/?=Çocuğumla ilgili mesaj bırakabilir miyim?
+Can I leave a message/for Professor Lee/?=Profesör Lee'ye mesaj bırakabilir miyim?
+Can I leave a message/at the desk/?=Danışmaya mesaj bırakabilir miyim?
+Can I leave a message/for later/?=Sonrası için mesaj bırakabilir miyim?
+Can I leave a message/in English/?=İngilizce mesaj bırakabilir miyim?
+N I didn't leave a message.=Mesaj bırakmadım.
+Q Would you like to leave a message?=Mesaj bırakmak ister misiniz?
+! leave a message to him>leave a message for him|message for.
+? Sorry, he's not here right now.=Üzgünüm, şu an burada değil.
+P I'll call you back + zaman|Seni ... geri arayacağım|Geri arama sözü|I'll call + kişi + back + zaman|S V T|Telefon görüşmeleri|A2
+I'll/call you back/in ten minutes.=On dakikaya seni ararım.
+I'll/call you back/later.=Sonra ararım.
+I'll/call you back/this afternoon.=Öğleden sonra ararım.
+I'll/call you back/tomorrow morning.=Yarın sabah ararım.
+I'll/call you back/after the lesson.=Dersten sonra ararım.
+I'll/call you back/as soon as I can.=En kısa zamanda ararım.
+I'll/call you back/in an hour.=Bir saate ararım.
+I'll/call him back/tonight.=Onu bu akşam ararım.
+I'll/call her back/after lunch.=Onu öğle yemeğinden sonra ararım.
+I'll/call them back/on Monday.=Onları pazartesi ararım.
+We'll/call you back/shortly.=Sizi birazdan arayacağız.
+I'll/call you back/when I get home.=Eve gidince ararım.
+I'll/call you back/in a minute.=Bir dakikaya ararım.
+I'll/call you back/before five.=Beşten önce ararım.
+She'll/call you back/soon.=Sizi yakında arayacak.
+N I can't call you back today.=Bugün geri arayamam.
+Q Can you call me back?=Beni geri arar mısın?
+! I will back call you.>I'll call you back.|call + kişi + back.
+? I'm in a meeting. Can't talk now.=Toplantıdayım, konuşamıyorum.
+P Could you help me with + isim?|... konusunda yardım eder misin?|Yardım isteme|Could you help me with + isim|C V X|Yardım isteme|A2
+Could you help me/with/this form?=Bu formda yardım eder misiniz?
+Could you help me/with/my homework?=Ödevimde yardım eder misin?
+Could you help me/with/my suitcase?=Bavulumda yardım eder misiniz?
+Could you help me/with/the computer?=Bilgisayarda yardım eder misin?
+Could you help me/with/this sentence?=Bu cümlede yardım eder misin?
+Could you help me/with/the shopping?=Alışverişte yardım eder misin?
+Could you help me/with/my pronunciation?=Telaffuzumda yardım eder misiniz?
+Could you help me/with/the ticket machine?=Bilet makinesinde yardım eder misiniz?
+Could you help me/with/these boxes?=Bu kutularda yardım eder misin?
+Could you help me/with/the projector?=Projeksiyonda yardım eder misin?
+Could you help me/with/my application?=Başvurumda yardım eder misiniz?
+Could you help me/with/the data?=Veride yardım eder misin?
+Could you help me/with/the translation?=Çeviride yardım eder misin?
+Could you help me/with/dinner?=Akşam yemeğinde yardım eder misin?
+Could you help me/with/my slides?=Slaytlarımda yardım eder misin?
+N I couldn't help him with it.=Ona bunda yardım edemedim.
+Q Could you help me with this?=Bunda yardım eder misin?
+! help me about my homework>help me with my homework|help + kişi + with.
+? You look busy with that form.=Şu formla uğraşıyor gibisin.
+P Can you show me how to + fiil?|... nasıl yapılır gösterir misin?|Öğrenmek için yardım isteme|Can you show me how to + fiil|C V X|Yardım isteme|A2
+Can you show me how to/use/this machine?=Bu makinenin kullanımını gösterir misin?
+Can you show me how to/print/a document?=Belge nasıl basılır gösterir misin?
+Can you show me how to/buy/a ticket?=Bilet nasıl alınır gösterir misiniz?
+Can you show me how to/open/this file?=Bu dosya nasıl açılır gösterir misin?
+Can you show me how to/make/this dish?=Bu yemek nasıl yapılır gösterir misin?
+Can you show me how to/fill in/this form?=Bu form nasıl doldurulur?
+Can you show me how to/pronounce/it?=Nasıl okunduğunu gösterir misin?
+Can you show me how to/join/the meeting?=Toplantıya nasıl katılınır?
+Can you show me how to/change/the settings?=Ayarlar nasıl değiştirilir?
+Can you show me how to/save/my work?=Çalışmam nasıl kaydedilir?
+Can you show me how to/connect/to the wifi?=Wifiye nasıl bağlanılır?
+Can you show me how to/solve/this problem?=Bu problem nasıl çözülür?
+Can you show me how to/set up/the projector?=Projeksiyon nasıl kurulur?
+Can you show me how to/send/a large file?=Büyük dosya nasıl gönderilir?
+Can you show me how to/record/audio?=Ses nasıl kaydedilir?
+N She didn't show me how to do it.=Nasıl yapılacağını göstermedi.
+Q Can you show me how it works?=Nasıl çalıştığını gösterir misin?
+! show me how can I use>show me how to use|how to + fiil.
+? I've never used this printer.=Bu yazıcıyı hiç kullanmadım.
+P Is it OK if I + fiil?|... sorun olur mu?|İzin isteme|Is it OK if I + geniş zaman|C V X|İzin isteme|A2
+Is it OK if I/sit/here?=Buraya otursam olur mu?
+Is it OK if I/leave/a bit early?=Biraz erken çıksam olur mu?
+Is it OK if I/use/your phone?=Telefonunu kullansam olur mu?
+Is it OK if I/open/the window?=Camı açsam olur mu?
+Is it OK if I/bring/a friend?=Bir arkadaş getirsem olur mu?
+Is it OK if I/call/you tonight?=Bu akşam arasam olur mu?
+Is it OK if I/take/a photo?=Fotoğraf çeksem olur mu?
+Is it OK if I/pay/tomorrow?=Yarın ödesem olur mu?
+Is it OK if I/ask/a personal question?=Kişisel bir soru sorsam olur mu?
+Is it OK if I/park/here?=Buraya park etsem olur mu?
+Is it OK if I/record/the lesson?=Dersi kaydetsem olur mu?
+Is it OK if I/join/you?=Size katılsam olur mu?
+Is it OK if I/send/it next week?=Haftaya göndersem olur mu?
+Is it OK if I/speak/Turkish for a moment?=Bir an Türkçe konuşsam olur mu?
+Is it OK if I/borrow/this book?=Bu kitabı ödünç alsam olur mu?
+N It's not OK to smoke here.=Burada sigara içmek olmaz.
+Q Is it OK?=Sorun olur mu?
+! Is it OK if I will go?>Is it OK if I go?|if sonrası will yok.
+? Come in, the meeting is about to start.=Gel, toplantı başlamak üzere.
+P Do you mind if I + fiil?|... rahatsız eder mi?|Kibarca izin isteme|Do you mind if I + geniş zaman|C V X|İzin isteme|B1
+Do you mind if I/open/the door?=Kapıyı açmamın sakıncası var mı?
+Do you mind if I/sit/next to you?=Yanınıza otursam rahatsız olur musunuz?
+Do you mind if I/charge/my phone?=Telefonumu şarj etsem olur mu?
+Do you mind if I/turn off/the fan?=Vantilatörü kapatsam olur mu?
+Do you mind if I/take/this chair?=Bu sandalyeyi alabilir miyim?
+Do you mind if I/finish/first?=Önce ben bitirsem olur mu?
+Do you mind if I/check/my messages?=Mesajlarıma baksam olur mu?
+Do you mind if I/interrupt/for a second?=Bir saniye bölsem olur mu?
+Do you mind if I/take/notes?=Not alsam olur mu?
+Do you mind if I/eat/while we talk?=Konuşurken yesem olur mu?
+Do you mind if I/move/your bag?=Çantanızı çeksem olur mu?
+Do you mind if I/go/first?=Önce ben geçsem olur mu?
+Do you mind if I/share/my screen?=Ekranımı paylaşsam olur mu?
+Do you mind if I/add/something?=Bir şey eklesem olur mu?
+Do you mind if I/leave/this here?=Bunu buraya bıraksam olur mu?
+N No, I don't mind at all.=Hayır, hiç rahatsız olmam.
+Q Do you mind?=Rahatsız olur musunuz?
+! Do you mind if I will sit?>Do you mind if I sit?|if sonrası geniş zaman.
+? It's very warm in this room.=Bu oda çok sıcak.
+P Am I allowed to + fiil?|... yapmama izin var mı?|Kural sorma|Am I allowed to + fiil|C V X|İzin isteme|B1
+Am I allowed to/use/a dictionary?=Sözlük kullanabilir miyim?
+Am I allowed to/take/photos here?=Burada fotoğraf çekebilir miyim?
+Am I allowed to/bring/food inside?=İçeri yiyecek getirebilir miyim?
+Am I allowed to/park/on this street?=Bu sokağa park edebilir miyim?
+Am I allowed to/leave/the room?=Odadan çıkabilir miyim?
+Am I allowed to/record/the talk?=Konuşmayı kaydedebilir miyim?
+Am I allowed to/carry/this on the plane?=Bunu uçağa alabilir miyim?
+Am I allowed to/work/with this visa?=Bu vizeyle çalışabilir miyim?
+Am I allowed to/pay/later?=Sonra ödeyebilir miyim?
+Am I allowed to/touch/the objects?=Nesnelere dokunabilir miyim?
+Am I allowed to/change/my topic?=Konumu değiştirebilir miyim?
+Am I allowed to/bring/my child?=Çocuğumu getirebilir miyim?
+Am I allowed to/use/my phone?=Telefonumu kullanabilir miyim?
+Am I allowed to/enter/now?=Şimdi girebilir miyim?
+Am I allowed to/sit/anywhere?=İstediğim yere oturabilir miyim?
+N You are not allowed to smoke.=Sigara içmek yasak.
+Q Are we allowed to talk?=Konuşmamıza izin var mı?
+! Am I allow to go?>Am I allowed to go?|allowed (-ed).
+? This is a museum rule sheet.=Bu müzenin kural listesi.
+P Give me a second to + fiil|... için bir saniye ver|Zaman kazanma|Give me a second to + fiil|C V X|Düşünme ve zaman kazanma|A2
+Give me a second to/think/about it.=Bunu düşünmem için bir saniye ver.
+Give me a second to/check/my notes.=Notlarıma bakayım bir saniye.
+Give me a second to/find/the word.=Kelimeyi bulayım bir saniye.
+Give me a second to/remember/his name.=Adını hatırlayayım bir saniye.
+Give me a second to/look/it up.=Bir saniye, bakayım.
+Give me a second to/read/the question.=Soruyu okuyayım.
+Give me a second to/open/the file.=Dosyayı açayım.
+Give me a second to/organise/my thoughts.=Düşüncelerimi toparlayayım.
+Give me a second to/count/them.=Onları bir sayayım.
+Give me a second to/finish/this.=Şunu bitireyim.
+Give me a second to/put on/my glasses.=Gözlüğümü takayım.
+Give me a second to/switch/to English.=İngilizceye geçeyim.
+Give me a second to/get/a pen.=Kalem alayım.
+Give me a second to/scroll/back.=Geri kaydırayım.
+Give me a second to/check/the date.=Tarihe bakayım.
+N Don't give me a second chance.=Bana ikinci şans verme.
+Q Can you give me a second?=Bir saniye verir misin?
+! Give me a second for think.>Give me a second to think.|to + fiil.
+? When is your next free day?=Bir sonraki boş günün ne zaman?
+P What I'm trying to say is + cümle|Demek istediğim ...|Fikri yeniden anlatma|What I'm trying to say is (that) + cümle|C S V|Düşünme ve zaman kazanma|B1
+What I'm trying to say is/I/need more time.=Demek istediğim daha çok zamana ihtiyacım var.
+What I'm trying to say is/it/is not your fault.=Demek istediğim senin suçun değil.
+What I'm trying to say is/we/should be careful.=Demek istediğim dikkatli olmalıyız.
+What I'm trying to say is/practice/matters.=Demek istediğim pratik önemli.
+What I'm trying to say is/I/am not ready.=Demek istediğim hazır değilim.
+What I'm trying to say is/the plan/is risky.=Demek istediğim plan riskli.
+What I'm trying to say is/I/really liked it.=Demek istediğim gerçekten beğendim.
+What I'm trying to say is/you/are doing well.=Demek istediğim iyi gidiyorsun.
+What I'm trying to say is/everyone/can learn.=Demek istediğim herkes öğrenebilir.
+What I'm trying to say is/it/takes time.=Demek istediğim zaman alıyor.
+What I'm trying to say is/I/miss home.=Demek istediğim evimi özlüyorum.
+What I'm trying to say is/the price/is too high.=Demek istediğim fiyat çok yüksek.
+What I'm trying to say is/we/disagree on one point.=Demek istediğim bir noktada ayrışıyoruz.
+What I'm trying to say is/children/need play.=Demek istediğim çocuklar oyuna ihtiyaç duyar.
+What I'm trying to say is/I/would like to help.=Demek istediğim yardım etmek isterim.
+N That's not what I'm trying to say.=Demek istediğim bu değil.
+Q What are you trying to say?=Ne demek istiyorsun?
+! What I try to say it is>What I'm trying to say is|Fazladan "it" yok.
+? Sorry, I don't follow you.=Pardon, anlayamadım.
+P I've been working as + meslek|... olarak çalışıyorum (süredir)|İş deneyimi anlatma|I've been working as + meslek + for/since|S V X|İş görüşmeleri|B1
+I've/been working as/a teacher for ten years.=On yıldır öğretmenlik yapıyorum.
+I've/been working as/a researcher since 2022.=2022'den beri araştırmacıyım.
+I've/been working as/a nurse for two years.=İki yıldır hemşireyim.
+I've/been working as/a translator since May.=Mayıstan beri çevirmenlik yapıyorum.
+I've/been working as/a tutor on weekends.=Hafta sonları özel ders veriyorum.
+I've/been working as/a mentor this year.=Bu yıl mentorluk yapıyorum.
+I've/been working as/an assistant for a year.=Bir yıldır asistanım.
+I've/been working as/a trainer since autumn.=Sonbahardan beri eğitmenim.
+I've/been working as/a volunteer at a library.=Bir kütüphanede gönüllüyüm.
+I've/been working as/a science teacher in Ankara.=Ankara'da fen öğretmeniyim.
+I've/been working as/a coordinator recently.=Son zamanlarda koordinatörlük yapıyorum.
+He's/been working as/a driver for years.=Yıllardır şoförlük yapıyor.
+She's/been working as/a designer since June.=Hazirandan beri tasarımcı.
+I've/been working as/a part-time lecturer.=Yarı zamanlı ders veriyorum.
+I've/been working as/a school counsellor.=Okul danışmanlığı yapıyorum.
+N I haven't been working since July.=Temmuzdan beri çalışmıyorum.
+Q How long have you been working there?=Orada ne zamandır çalışıyorsun?
+! I work as teacher since 2015.>I've been working as a teacher since 2015.|since + have been -ing; a teacher.
+? Could you tell us about your experience?=Deneyiminizden bahseder misiniz?
+P My greatest strength is + isim/-ing|En güçlü yanım ...|Güçlü yön anlatma|My greatest strength is + isim/-ing|S V C|İş görüşmeleri|B1
+My greatest strength/is/patience.=En güçlü yanım sabır.
+My greatest strength/is/listening carefully.=En güçlü yanım dikkatli dinlemek.
+My greatest strength/is/organising work.=En güçlü yanım işi düzenlemek.
+My greatest strength/is/teamwork.=En güçlü yanım ekip çalışması.
+My greatest strength/is/explaining things simply.=En güçlü yanım sade anlatmak.
+My greatest strength/is/my curiosity.=En güçlü yanım merakım.
+My greatest strength/is/solving problems.=En güçlü yanım sorun çözmek.
+My greatest strength/is/staying calm.=En güçlü yanım sakin kalmak.
+My greatest strength/is/planning ahead.=En güçlü yanım önceden planlamak.
+My greatest strength/is/learning quickly.=En güçlü yanım hızlı öğrenmek.
+My greatest strength/is/my experience with children.=En güçlü yanım çocuklarla deneyimim.
+My greatest strength/is/clear communication.=En güçlü yanım net iletişim.
+My greatest strength/is/finishing what I start.=En güçlü yanım başladığımı bitirmek.
+My main weakness/is/saying no.=Ana zayıf yanım hayır diyememek.
+My second strength/is/flexibility.=İkinci güçlü yanım esneklik.
+N Public speaking is not my strength.=Topluluk önünde konuşmak güçlü yanım değil.
+Q What is your greatest strength?=En güçlü yanınız ne?
+! My strength is to patience.>My strength is patience.|is + isim.
+? What would you say you are good at?=Neyde iyi olduğunuzu söylersiniz?
+P I'm interested in this position because + cümle|Bu işle ilgileniyorum çünkü ...|Başvuru nedeni|I'm interested in ... because + cümle|C S V|İş görüşmeleri|B2
+I'm interested in this position because/I/enjoy teaching.=Bu pozisyonla ilgileniyorum çünkü öğretmeyi seviyorum.
+I'm interested in this position because/it/matches my experience.=Çünkü deneyimime uyuyor.
+I'm interested in this position because/I/want to grow.=Çünkü gelişmek istiyorum.
+I'm interested in this position because/your school/values research.=Çünkü okulunuz araştırmaya değer veriyor.
+I'm interested in this position because/I/love working with teams.=Çünkü ekiple çalışmayı seviyorum.
+I'm interested in this position because/it/involves technology.=Çünkü teknoloji içeriyor.
+I'm interested in this position because/I/share your goals.=Çünkü hedeflerinizi paylaşıyorum.
+I'm interested in this position because/it/is a new challenge.=Çünkü yeni bir mücadele.
+I'm interested in this position because/I/can use my English.=Çünkü İngilizcemi kullanabilirim.
+I'm interested in this position because/the programme/is well known.=Çünkü program tanınmış.
+I'm interested in this position because/I/have studied this area.=Çünkü bu alanı çalıştım.
+I'm interested in this position because/it/offers training.=Çünkü eğitim sunuyor.
+I'm interested in this position because/I/care about students.=Çünkü öğrencileri önemsiyorum.
+I'm interested in this position because/your team/does creative work.=Çünkü ekibiniz yaratıcı işler yapıyor.
+I'm interested in this position because/I/live nearby and believe in it.=Çünkü yakında oturuyorum ve inanıyorum.
+N I'm not interested in that position.=O pozisyonla ilgilenmiyorum.
+Q Why are you interested in this job?=Bu işle neden ilgileniyorsunuz?
+! interested for this position>interested in this position|interested in.
+? Why did you apply?=Neden başvurdunuz?
+P In my previous job, I + geçmiş fiil|Önceki işimde ...|Geçmiş deneyim anlatma|In my previous job, I + V2|T S V|İş görüşmeleri|B1
+In my previous job,/I/trained new teachers.=Önceki işimde yeni öğretmenleri eğittim.
+In my previous job,/I/organised events.=Önceki işimde etkinlik düzenledim.
+In my previous job,/I/managed a small team.=Küçük bir ekip yönettim.
+In my previous job,/I/wrote lesson plans.=Ders planı yazdım.
+In my previous job,/I/answered parents' questions.=Velilerin sorularını yanıtladım.
+In my previous job,/I/used digital tools.=Dijital araçlar kullandım.
+In my previous job,/I/taught large classes.=Kalabalık sınıflara ders verdim.
+In my previous job,/I/worked with researchers.=Araştırmacılarla çalıştım.
+In my previous job,/I/prepared reports.=Rapor hazırladım.
+In my previous job,/I/solved technical problems.=Teknik sorun çözdüm.
+In my previous job,/we/started a reading club.=Okuma kulübü başlattık.
+In my previous job,/I/learned to be patient.=Sabırlı olmayı öğrendim.
+In my previous job,/I/gave presentations.=Sunum yaptım.
+In my previous job,/I/supported students.=Öğrencilere destek oldum.
+In my previous job,/I/designed a short course.=Kısa bir ders tasarladım.
+N I didn't travel in my previous job.=Önceki işimde seyahat etmedim.
+Q What did you do in your previous job?=Önceki işinizde ne yaptınız?
+! In my previous job I am training>In my previous job, I trained|Geçmiş için V2.
+? What were your responsibilities before?=Daha önce sorumluluklarınız neydi?
+P I'd be a good fit because + cümle|Bu işe uygunum çünkü ...|Kendini savunma|I'd be a good fit because + cümle|C S V|İş görüşmeleri|B2
+I'd be a good fit because/I/learn quickly.=Uygunum çünkü hızlı öğrenirim.
+I'd be a good fit because/I/have the right experience.=Uygunum çünkü doğru deneyimim var.
+I'd be a good fit because/I/understand students.=Uygunum çünkü öğrencileri anlarım.
+I'd be a good fit because/I/enjoy challenges.=Uygunum çünkü zorlukları severim.
+I'd be a good fit because/I/speak two languages.=Uygunum çünkü iki dil konuşurum.
+I'd be a good fit because/my skills/match your needs.=Uygunum çünkü becerilerim ihtiyacınıza uyuyor.
+I'd be a good fit because/I/work well in teams.=Uygunum çünkü ekipte iyi çalışırım.
+I'd be a good fit because/I/am organised.=Uygunum çünkü düzenliyim.
+I'd be a good fit because/I/have led projects.=Uygunum çünkü proje yönettim.
+I'd be a good fit because/I/care about quality.=Uygunum çünkü kaliteyi önemserim.
+I'd be a good fit because/I/am open to feedback.=Uygunum çünkü geri bildirime açığım.
+I'd be a good fit because/I/know this community.=Uygunum çünkü bu çevreyi tanırım.
+I'd be a good fit because/research/is my passion.=Uygunum çünkü araştırma tutkum.
+I'd be a good fit because/I/can start soon.=Uygunum çünkü yakında başlayabilirim.
+I'd be a good fit because/I/have used these tools.=Uygunum çünkü bu araçları kullandım.
+N I wouldn't be a good fit for sales.=Satışa uygun olmazdım.
+Q Why should we hire you?=Sizi neden işe alalım?
+! I would be good fit>I'd be a good fit|a gerekir.
+? Why should we choose you?=Sizi neden seçelim?
+P Would it be possible to + fiil?|... mümkün olur mu?|Resmî rica|Would it be possible to + fiil|C V X|Rica etme|B2
+Would it be possible to/change/the date?=Tarihi değiştirmek mümkün mü?
+Would it be possible to/get/an extension?=Ek süre almak mümkün mü?
+Would it be possible to/see/the room first?=Önce odayı görmek mümkün mü?
+Would it be possible to/meet/next week?=Haftaya görüşmek mümkün mü?
+Would it be possible to/pay/in two parts?=İki taksitte ödemek mümkün mü?
+Would it be possible to/move/the class?=Dersi kaydırmak mümkün mü?
+Would it be possible to/have/a copy?=Bir kopya almak mümkün mü?
+Would it be possible to/join/online?=Çevrimiçi katılmak mümkün mü?
+Would it be possible to/send/it by post?=Postayla göndermek mümkün mü?
+Would it be possible to/use/the lab?=Laboratuvarı kullanmak mümkün mü?
+Would it be possible to/start/earlier?=Daha erken başlamak mümkün mü?
+Would it be possible to/book/another day?=Başka gün ayırtmak mümkün mü?
+Would it be possible to/speak/in private?=Özel konuşmak mümkün mü?
+Would it be possible to/receive/a certificate?=Belge almak mümkün mü?
+Would it be possible to/cancel/without a fee?=Ücretsiz iptal mümkün mü?
+N It wouldn't be possible to come.=Gelmek mümkün olmazdı.
+Q Would that be possible?=Bu mümkün olur mu?
+! Would be possible to?>Would it be possible to…?|"it" gerekir.
+? I have a problem with the exam date.=Sınav tarihiyle bir sorunum var.
+P I'm used to + -ing|... -e alışığım|Alışkanlık/aşinalık|be used to + fiil-ing|S V X|Günlük rutinler|B1
+I'm/used to/getting up early.=Erken kalkmaya alışığım.
+I'm/used to/working at night.=Gece çalışmaya alışığım.
+I'm/used to/speaking to large groups.=Kalabalığa konuşmaya alışığım.
+I'm/used to/the noise.=Gürültüye alışığım.
+I'm/used to/living alone.=Yalnız yaşamaya alışığım.
+I'm/used to/cold weather.=Soğuğa alışığım.
+I'm/used to/eating late.=Geç yemeye alışığım.
+I'm/used to/long bus rides.=Uzun otobüs yolculuğuna alışığım.
+I'm not/used to/driving on the left.=Soldan sürmeye alışık değilim.
+I'm not/used to/hearing this accent.=Bu aksanı duymaya alışık değilim.
+He's/used to/busy classrooms.=Kalabalık sınıflara alışık.
+She's/used to/travelling alone.=Yalnız seyahate alışık.
+We're/used to/sharing a room.=Oda paylaşmaya alışığız.
+I'm getting/used to/thinking in English.=İngilizce düşünmeye alışıyorum.
+I'm getting/used to/my new school.=Yeni okuluma alışıyorum.
+N I'm not used to it yet.=Henüz alışmadım.
+Q Are you used to the food?=Yemeklere alıştın mı?
+! I'm used to get up early.>I'm used to getting up early.|be used to + -ing.
+? Isn't it hard to start work at seven?=Yedide işe başlamak zor değil mi?
+P I talked to + kişi + about + konu|... ile ... hakkında konuştum|Geçmiş görüşme anlatma|talk to + kişi + about + konu|S V X|Geçmiş olayları anlatma|A2
+I/talked to my boss/about the schedule.=Program hakkında müdürümle konuştum.
+I/talked to my students/about exams.=Öğrencilerimle sınavlar hakkında konuştum.
+I/talked to a doctor/about my headaches.=Baş ağrım için doktorla konuştum.
+I/talked to my mum/about the holiday.=Annemle tatil hakkında konuştum.
+I/talked to the parents/about reading.=Velilerle okuma hakkında konuştum.
+I/talked to my friend/about the film.=Arkadaşımla film hakkında konuştum.
+I/talked to the landlord/about the rent.=Ev sahibiyle kira hakkında konuştum.
+I/talked to a colleague/about AI.=Meslektaşımla yapay zekâ hakkında konuştum.
+I/talked to the bank/about my card.=Bankayla kartım hakkında konuştum.
+We/talked to the guide/about tickets.=Rehberle bilet hakkında konuştuk.
+She/talked to me/about her plans.=Planlarını bana anlattı.
+He/talked to us/about safety.=Bize güvenlik hakkında konuştu.
+I/talked to the director/about funding.=Müdürle finansman hakkında konuştum.
+They/talked to the teacher/about homework.=Öğretmenle ödev hakkında konuştular.
+I/talked to nobody/about it.=Bundan kimseyle konuşmadım.
+N I didn't talk to him about it.=Onunla bunu konuşmadım.
+Q Did you talk to her about it?=Onunla bunu konuştun mu?
+! I talked my boss about it.>I talked to my boss about it.|talk TO someone ABOUT.
+? Did you sort out your timetable?=Ders programını hallettin mi?
+P I forgot to + fiil|... -meyi unuttum|Unutulan işi anlatma|forgot to + fiil|S V X|Geçmiş olayları anlatma|A2
+I/forgot to/lock the door.=Kapıyı kilitlemeyi unuttum.
+I/forgot to/call you.=Seni aramayı unuttum.
+I/forgot to/bring my book.=Kitabımı getirmeyi unuttum.
+I/forgot to/save the file.=Dosyayı kaydetmeyi unuttum.
+I/forgot to/buy bread.=Ekmek almayı unuttum.
+I/forgot to/set my alarm.=Alarm kurmayı unuttum.
+I/forgot to/reply to the email.=E-postayı yanıtlamayı unuttum.
+I/forgot to/charge my phone.=Telefonu şarj etmeyi unuttum.
+I/forgot to/sign the form.=Formu imzalamayı unuttum.
+I/forgot to/take my medicine.=İlacımı içmeyi unuttum.
+We/forgot to/book the room.=Odayı ayırtmayı unuttuk.
+He/forgot to/water the plants.=Çiçekleri sulamayı unuttu.
+She/forgot to/attach the document.=Belgeyi eklemeyi unuttu.
+I/forgot to/tell you something.=Sana bir şey söylemeyi unuttum.
+I/almost forgot to/thank you.=Teşekkür etmeyi neredeyse unutuyordum.
+N I didn't forget to call.=Aramayı unutmadım.
+Q Did you forget to lock it?=Kilitlemeyi unuttun mu?
+! I forgot locking the door (yapmadım)>I forgot to lock the door.|Yapılmayan iş: forget to.
+? Why is the front door open?=Ön kapı neden açık?

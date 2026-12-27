@@ -5,6 +5,7 @@ import Pronounce from '../components/Pronounce.tsx'
 import { MODES, type Mode } from '../lib/coach.ts'
 import { api, serverStatus } from '../lib/api.ts'
 import { checkGrammar } from '../lib/check.ts'
+import { usesPattern } from '../lib/lab.ts'
 import { record, speak } from '../lib/speech.ts'
 
 interface Fix { found: string; fix: string; why: string }
@@ -67,7 +68,13 @@ function Chat({ mode, onExit }: { mode: Mode; onExit: () => void }) {
   }
   const finish = (all = turns) => {
     setDone(true)
-    for (const x of all) for (const f of x.fixes) void app.addError({ module: 'coach', kind: 'speaking', prompt: x.q, answer: x.a, correct: `${f.found} → ${f.fix}`, note: f.why })
+    for (const x of all) for (const f of x.fixes) {
+      // düzeltmenin ilgili kalıbı varsa hata ona bağlanır ve kişisel listeye eklenir
+      const p = app.content.patterns.find((y) => y.frame === (f as Fix & { pattern?: string }).pattern)
+        ?? (x.natural ? app.content.patterns.find((y) => y.day === 0 && usesPattern(x.natural!, y)) : undefined)
+      if (p) void app.addPersonal([p.id])
+      void app.addError({ module: 'coach', kind: 'speaking', prompt: x.q, answer: x.a, correct: `${f.found} → ${f.fix}`, note: f.why, ref: p?.id })
+    }
     if (all.length) void app.markDone(today, 'coach')
   }
 
