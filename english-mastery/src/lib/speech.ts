@@ -1,4 +1,5 @@
 import { api } from './api.ts'
+import { HOSTED } from './env.ts'
 import { db } from './db.ts'
 
 export interface SpeakOpts { accent?: 'US' | 'UK'; rate?: number; voice?: number; provider?: 'browser' | 'openai' | 'elevenlabs' }
@@ -58,7 +59,7 @@ export async function speak(text: string, opts: SpeakOpts = {}): Promise<void> {
 }
 
 const SR: any = typeof window !== 'undefined' ? (window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition : undefined
-export const hasSTT = () => !!SR
+export const hasSTT = () => !HOSTED && !!SR
 
 /** Tarayıcı konuşma tanıma. Yalnızca metin döndürür; telaffuz puanı değildir. */
 export function recognize(opts: { accent?: 'US' | 'UK'; continuous?: boolean; onText?: (t: string) => void } = {}) {
@@ -80,7 +81,7 @@ export function recognize(opts: { accent?: 'US' | 'UK'; continuous?: boolean; on
   return { stop: () => r.stop(), done }
 }
 
-export const canRecord = () => typeof MediaRecorder !== 'undefined' && !!navigator.mediaDevices?.getUserMedia
+export const canRecord = () => !HOSTED && typeof MediaRecorder !== 'undefined' && !!navigator.mediaDevices?.getUserMedia
 
 export async function record(): Promise<() => Promise<Blob>> {
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true })

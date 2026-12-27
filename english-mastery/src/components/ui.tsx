@@ -48,7 +48,7 @@ export function Mic({ onResult, continuous = false, label }: { onResult: (t: str
   const [live, setLive] = useState('')
   const [err, setErr] = useState('')
   useEffect(() => () => session?.stop(), [session])
-  if (!hasSTT()) return <p className="muted text-sm">{t('Bu tarayıcıda konuşma tanıma yok (Chrome veya Safari kullanın). Yazarak devam edebilirsiniz.', 'Speech recognition is not available in this browser. Type instead.')}</p>
+  if (!hasSTT()) return <p className="muted text-sm">{t('Burada mikrofon/konuşma tanıma kullanılamıyor. Yazarak devam edebilirsiniz.', 'Speech recognition is not available in this browser. Type instead.')}</p>
   const start = () => {
     setErr(''); setLive(''); stopSpeaking()
     try {

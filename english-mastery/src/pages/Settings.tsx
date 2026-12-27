@@ -5,6 +5,7 @@ import { api, serverStatus, type ServerStatus } from '../lib/api.ts'
 import { exportAll, importAll, db } from '../lib/db.ts'
 import { hasSTT, voicesFor, canRecord } from '../lib/speech.ts'
 import { pushEndpoint, pushSupported, subscribePush } from '../lib/push.ts'
+import { HOSTED } from '../lib/env.ts'
 import type { Settings as S } from '../lib/types.ts'
 
 export default function Settings() {
@@ -42,7 +43,9 @@ export default function Settings() {
         <label className="block">{t('30 günlük program başlangıcı', 'Programme start date')}<input type="date" className="input" value={app.profile.startDate} onChange={(e) => e.target.value && app.setProfile({ startDate: e.target.value })} /></label>
       </section>
 
-      <section className="card space-y-3">
+      {HOSTED && <p className="card !p-3 text-amber-700 dark:text-amber-400">{t('Bu çevrimiçi önizlemede mikrofon, bildirim, yapay zekâ servisleri, hesap ve yedek indirme yoktur; bunlar için uygulamayı kendi bilgisayarınızda çalıştırın (README).', 'This online preview has no microphone, notifications, AI services, accounts or export; run the app yourself for those.')}</p>}
+
+      {!HOSTED && <><section className="card space-y-3">
         <h2>{t('Hatırlatma', 'Reminders')}</h2>
         <label className="block">{t('Saat (Europe/Istanbul)', 'Time (Europe/Istanbul)')}<input type="time" className="input" value={s.reminderTime} onChange={(e) => setSettings({ reminderTime: e.target.value })} /></label>
         <div className="flex flex-wrap gap-2">
@@ -96,6 +99,8 @@ export default function Settings() {
           <button type="button" className="btn-soft" onClick={() => confirm(t('Tüm ilerleme silinsin mi? Geri alınamaz.', 'Delete all progress?')) && run(async () => { const d = await db(); for (const n of d.objectStoreNames) await d.clear(n as any); await app.reload() }, t('Sıfırlandı.', 'Reset.'))}>🗑 {t('Sıfırla', 'Reset')}</button>
         </div>
       </section>
+
+      </>}
 
       <section className="card text-sm">
         <h2>{t('Kaynaklar ve lisanslar', 'Credits')}</h2>

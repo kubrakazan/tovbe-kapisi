@@ -1,3 +1,5 @@
+import { HOSTED } from './env.ts'
+
 export interface ServerStatus { anthropic: boolean; openai: boolean; elevenlabs: boolean; azure: boolean; vapidPublicKey: string | null }
 
 export async function api<T = any>(path: string, body?: unknown, method?: string): Promise<T> {
@@ -13,6 +15,7 @@ export async function api<T = any>(path: string, body?: unknown, method?: string
 
 let status: Promise<ServerStatus | null> | null = null
 export const serverStatus = (fresh = false) => {
+  if (HOSTED) return Promise.resolve(null)
   if (fresh || !status) status = api<ServerStatus>('status').catch(() => null)
   return status
 }
