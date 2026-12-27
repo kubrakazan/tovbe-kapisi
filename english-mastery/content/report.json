@@ -42,10 +42,10 @@
  "withPhoto": 198,
  "patterns": 300,
  "patternExamples": 1500,
- "podcasts": 30,
+ "podcasts": 36,
  "scenes": 30,
  "grammarTopics": 14,
- "wordsReusedInScenesAndPodcasts": 659,
+ "wordsReusedInScenesAndPodcasts": 676,
  "errors": [],
  "warnings": [
   "yinelenen kelime atlandı: dress (w06-10.txt:3; ilki w01-05.txt:168)",

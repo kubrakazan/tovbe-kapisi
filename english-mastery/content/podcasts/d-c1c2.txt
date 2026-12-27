@@ -1,0 +1,87 @@
+@31|The Myth of Multitasking|Kişisel gelişim
+Most of us like to believe that we are unusually good at doing several things at once.=Çoğumuz aynı anda birkaç işi yapmakta alışılmadık derecede iyi olduğumuza inanmayı severiz.
+The evidence, however, is far less flattering.=Oysa kanıtlar pek de gurur okşayıcı değil.
+When two tasks both demand attention, we tend not to perform them simultaneously but to switch rapidly between them.=İki görev de dikkat istiyorsa onları aynı anda yapmak yerine hızla aralarında gidip geliriz.
+Each switch carries a small cost, which is easy to overlook precisely because it is small.=Her geçişin küçük bir bedeli vardır ve küçük olduğu için gözden kaçar.
+Over the course of a working day, those fractions of attention accumulate into something substantial.=Bir iş günü boyunca bu dikkat kırıntıları hatırı sayılır bir şeye dönüşür.
+What I find intriguing is that people who multitask frequently are often the most confident about it.=İlgi çekici bulduğum, sık çoklu görev yapanların çoğu zaman bundan en emin kişiler olması.
+This is not to suggest that we should banish every interruption from our lives.=Bu, her kesintiyi hayatımızdan kovalım demek değil.
+Folding laundry while listening to a podcast is perfectly harmless, because one of the activities is largely automatic.=Podcast dinlerken çamaşır katlamak gayet zararsızdır, çünkü biri büyük ölçüde otomatiktir.
+The trouble arises when both require us to process language, as when we read an email during a meeting.=Sorun ikisi de dil işlemeyi gerektirdiğinde çıkar; toplantıda e-posta okumak gibi.
+If you want to test this, set aside twenty-five minutes for a single task and put your phone in another room.=Sınamak isterseniz tek bir işe yirmi beş dakika ayırıp telefonu başka odaya koyun.
+You may well be surprised by how restless you feel at first, and by how much you get done.=Başta ne kadar huzursuz hissettiğinize ve ne kadar iş çıkardığınıza şaşırabilirsiniz.
+? Why is the cost of switching easy to overlook?|Because each cost is small|Because it never happens|Because it is very large
+? When is doing two things harmless?|When one is largely automatic|When both use language|During meetings
+> To what extent do you agree that multitasking is a myth?
+> Describe a strategy you use to protect your attention.
+@32|Who Gets to Ask the Questions?|Eğitim
+In a surprising number of classrooms, the person who asks most of the questions is the one who already knows the answers.=Şaşırtıcı sayıda sınıfta en çok soruyu soran, cevapları zaten bilen kişidir.
+There is nothing inherently wrong with teachers checking what students understand.=Öğretmenin öğrencinin ne anladığını yoklamasında özünde yanlış bir şey yok.
+Yet if that is the only kind of questioning learners encounter, they may come to regard curiosity as somebody else's job.=Ancak öğrenciler yalnız bu tür soruyla karşılaşırsa merakı başkasının işi sanabilirler.
+Shifting that balance requires more than inviting students to "ask anything".=Bu dengeyi değiştirmek "istediğinizi sorun" demekten fazlasını gerektirir.
+Faced with such an open invitation, most of them remain silent, not for lack of interest but for fear of seeming foolish.=Böyle açık bir davet karşısında çoğu ilgisizlikten değil, aptal görünme korkusundan susar.
+One approach is to give them a puzzling phenomenon and a few minutes to produce as many questions as they can, without judging any of them.=Bir yol, şaşırtıcı bir olgu verip hiçbirini yargılamadan olabildiğince çok soru üretmeleri için birkaç dakika tanımaktır.
+Only afterwards do they decide which questions could actually be investigated.=Hangi soruların gerçekten araştırılabileceğine ancak sonra karar verirler.
+The results are not always tidy, and some lessons will drift.=Sonuçlar her zaman derli toplu olmaz, bazı dersler dağılır.
+Nevertheless, a question that students have formulated themselves tends to hold their attention far longer than one that has been handed to them.=Yine de öğrencinin kendi kurduğu soru, eline verilenden çok daha uzun süre ilgisini tutma eğilimindedir.
+The underlying issue, it seems to me, is one of ownership.=Bana göre asıl mesele sahiplenme.
+? Why do students often stay silent?|They fear seeming foolish|They have no interest at all|The room is noisy
+? What do students do first with the phenomenon?|Produce many questions without judging|Write an exam|Read the answers
+> Who asks the questions in your classroom, and why?
+> How would you respond to a colleague who says this wastes time?
+@33|Reading a Confidence Interval Without Fear|Akademik araştırmalar
+Suppose a study reports that a new teaching approach raised test scores by four points.=Bir çalışmanın yeni bir öğretim yaklaşımının puanları dört puan artırdığını bildirdiğini varsayın.
+Taken at face value, that sounds encouraging.=Görünüşte cesaret verici.
+But a single figure conceals how uncertain the estimate actually is.=Ama tek bir sayı tahminin ne kadar belirsiz olduğunu gizler.
+This is where an interval comes in: the authors might add that plausible values range from minus one to nine.=İşte aralık burada devreye girer: yazarlar makul değerlerin eksi bir ile dokuz arasında olduğunu ekleyebilir.
+Suddenly the picture is considerably more ambiguous.=Tablo birden hayli belirsizleşir.
+The data are compatible with a sizeable benefit, but also with no benefit whatsoever.=Veri büyük bir yararla da hiç yarar olmamasıyla da uyumludur.
+It would be a mistake to conclude that the approach does not work.=Yaklaşımın işe yaramadığı sonucuna varmak hata olur.
+Absence of clear evidence is not the same thing as evidence of absence.=Net kanıtın olmaması, etkinin olmadığının kanıtı değildir.
+What the interval really tells us is that we need more information, perhaps from a larger sample.=Aralığın asıl söylediği daha çok bilgiye, belki daha büyük örnekleme ihtiyaç olduğudur.
+When you present your own findings, reporting the uncertainty openly will rarely damage your credibility.=Kendi bulgularınızı sunarken belirsizliği açıkça söylemek inandırıcılığınıza nadiren zarar verir.
+On the contrary, it signals that you understand the limits of your own work.=Tersine, çalışmanızın sınırlarını anladığınızı gösterir.
+? What does a single figure hide?|The uncertainty of the estimate|The title|The authors
+? What does a wide interval suggest?|More information is needed|The method certainly fails|The result is proven
+> Explain uncertainty to someone who is not a researcher.
+> How would you phrase a cautious conclusion about your study?
+@34|The Poster as a Conversation|Bilimsel konferanslar
+Researchers frequently treat a poster as a paper that has been unfortunately squeezed onto one sheet.=Araştırmacılar posteri çoğu zaman ne yazık ki tek sayfaya sıkıştırılmış bir makale gibi görür.
+The result is a wall of text that even the most sympathetic colleague will hesitate to approach.=Sonuç, en anlayışlı meslektaşın bile yaklaşmaya çekineceği bir metin duvarıdır.
+It is far more helpful to think of the poster as the opening line of a conversation.=Posteri bir sohbetin açılış cümlesi gibi düşünmek çok daha yararlıdır.
+Its task is not to answer every conceivable question but to provoke a few good ones.=Görevi akla gelen her soruyu yanıtlamak değil, birkaç iyi soru doğurmaktır.
+Ideally, someone walking past should grasp the central claim within a few seconds.=İdeal olarak yanından geçen biri ana savı birkaç saniyede kavramalıdır.
+Everything else, from methodological subtleties to tentative implications, can be explored aloud with those who stop.=Yöntem incelikleri ve geçici çıkarımlar gibi her şey duranlarla sözlü konuşulabilir.
+This demands a certain ruthlessness when editing.=Bu, düzenlerken bir miktar acımasızlık ister.
+Cherished details have to go, and that is never entirely painless.=Kıymetli ayrıntılar gitmeli ve bu hiç de acısız değildir.
+Yet the space you free up is precisely what allows the important ideas to be noticed.=Ama açtığınız boşluk önemli fikirlerin fark edilmesini sağlayan şeydir.
+? What is the poster's task?|To provoke good questions|To contain the whole paper|To replace the author
+? How quickly should the main claim be grasped?|Within a few seconds|After an hour|Only after reading everything
+> Describe what you would remove from your poster and why.
+> Deliver your central claim in one sentence, then expand on it.
+@35|On Borrowed Certainty|Yapay zekâ
+There is something peculiarly persuasive about prose that never hesitates.=Hiç duraksamayan bir düzyazıda tuhaf biçimde ikna edici bir şey vardır.
+Human experts, when pushed to the edge of what they know, usually betray it: they qualify, they pause, they reach for an analogy.=İnsan uzmanlar bilgilerinin sınırına itildiklerinde bunu ele verir: kayıt koyar, duraksar, benzetmeye başvurur.
+A language model, by contrast, may deliver a fabrication in exactly the same measured tone as a well-established fact.=Dil modeli ise uydurmayı yerleşik bir gerçekle aynı ölçülü tonda sunabilir.
+We are thus deprived of one of the cues on which we have long, if unwittingly, relied.=Böylece farkında olmadan uzun süredir dayandığımız ipuçlarından birinden yoksun kalırız.
+It would be glib to respond that people should simply verify everything.=İnsanlar her şeyi doğrulasın demek kolaycılık olur.
+Nobody does, and nobody could.=Kimse yapmaz, yapamaz da.
+The more realistic ambition is to cultivate a sense of proportion, scrutinising most closely those claims whose failure would be costly.=Daha gerçekçi hedef bir ölçülülük duygusu geliştirmek ve yanlış çıkması pahalıya patlayacak savları en sıkı incelemektir.
+Such judgment cannot be reduced to a checklist, which is precisely why it belongs at the heart of education.=Bu muhakeme bir kontrol listesine indirgenemez; eğitimin merkezinde olması tam da bu yüzdendir.
+? Which cue do human experts give?|They hesitate and qualify|They never pause|They speak louder
+? What is the realistic ambition?|Scrutinise costly claims most closely|Verify absolutely everything|Trust everything
+> Is confidence a reliable sign of knowledge? Argue your case.
+> How might schools cultivate a sense of proportion?
+@36|The Uses of Not Understanding|Kişisel gelişim
+Adults learning a language often treat incomprehension as a verdict on their ability.=Dil öğrenen yetişkinler anlamamayı çoğu kez yeteneklerine verilmiş bir hüküm sayar.
+A single unintelligible sentence, and the whole enterprise seems futile.=Anlaşılmayan tek cümle, bütün çaba boşuna görünür.
+Children, who spend years surrounded by talk they can only partly follow, appear remarkably unbothered by it.=Yıllarca ancak kısmen izleyebildikleri konuşmalarla çevrili çocuklar buna hiç aldırmıyor gibidir.
+I would not wish to overstate the comparison, for adults bring strengths that no toddler possesses.=Karşılaştırmayı abartmak istemem; yetişkinlerin hiçbir bebekte olmayan güçlü yanları var.
+Still, a greater tolerance for ambiguity might serve us well.=Yine de belirsizliğe daha çok tahammül işimize yarayabilir.
+To catch the gist, to hazard a guess and to revise it a moment later is not a failure of listening; it is what listening largely consists of.=Ana fikri yakalamak, tahmin yürütmek ve az sonra düzeltmek dinlemenin başarısızlığı değil, büyük ölçüde kendisidir.
+We do this constantly in our first language, filling gaps so smoothly that we scarcely notice them.=Ana dilimizde bunu sürekli yapar, boşlukları fark etmeyecek kadar akıcı doldururuz.
+The goal, then, is not to eliminate every gap but to stop being alarmed by them.=O hâlde hedef her boşluğu yok etmek değil, onlardan telaşlanmayı bırakmaktır.
+? How do some adults view incomprehension?|As a verdict on their ability|As pure fun|As proof of success
+? What is the goal according to the speaker?|To stop being alarmed by gaps|To understand every word|To avoid listening
+> How do you react when you don't understand something?
+> Compare how adults and children learn languages.

@@ -1,0 +1,152 @@
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import type { Grade } from 'ts-fsrs'
+import { db } from './db.ts'
+import { loadContent, type Content } from './content.ts'
+import { newProgress, review, Rating, dueQueue } from './srs.ts'
+import { currentDay, newWordTarget } from './planner.ts'
+import { setSpeechDefaults } from './speech.ts'
+import type { ActivityEvent, ErrorEntry, Evidence, ItemProgress, Profile, ResultEvent, Settings, Skill, Strand } from './types.ts'
+import { dateKey } from './util.ts'
+
+const DEFAULT_SETTINGS: Settings = {
+  uiLang: 'tr', theme: 'system', mode: 'intense', accent: 'US', rate: 0.9, reminderTime: '21:00', timezone: 'Europe/Istanbul',
+  onboarded: false, chat: 'none', tts: 'browser', stt: 'browser',
+}
+const defaultProfile = (): Profile => ({
+  skills: { vocab: 40, listening: 30, reading: 45, grammar: 40, sentence: 35, speaking: 25 }, placedAt: null, startDate: dateKey(), assessments: [],
+})
+
+interface Data {
+  settings: Settings; profile: Profile; words: Map<string, ItemProgress>; patterns: Map<string, ItemProgress>
+  events: ActivityEvent[]; errors: ErrorEntry[]; results: ResultEvent[]; days: Record<string, Record<string, boolean>>
+}
+
+async function loadData(): Promise<Data> {
+  const d = await db()
+  const [settings, profile, days, words, patterns, events, errors, results] = await Promise.all([
+    d.get('kv', 'settings'), d.get('kv', 'profile'), d.get('kv', 'days'), d.getAll('words'), d.getAll('patterns'),
+    d.getAll('events'), d.getAll('errors'), d.getAll('results'),
+  ])
+  const p = profile ?? defaultProfile()
+  if (!profile) await d.put('kv', p, 'profile')
+  return {
+    settings: { ...DEFAULT_SETTINGS, ...settings }, profile: p, days: days ?? {},
+    words: new Map(words.map((w: ItemProgress) => [w.id, w])), patterns: new Map(patterns.map((w: ItemProgress) => [w.id, w])),
+    events, errors, results,
+  }
+}
+
+function makeActions(data: Data, bump: () => void) {
+  const put = async (store: 'words' | 'patterns', v: ItemProgress) => { data[store].set(v.id, v); await (await db()).put(store, v); bump() }
+  const addRow = async <T extends { id?: number }>(store: 'events' | 'errors' | 'results', list: T[], row: T) => {
+    list.push(row)
+    row.id = (await (await db()).add(store, { ...row })) as number
+    bump()
+  }
+  const kv = async (key: string, v: unknown) => { await (await db()).put('kv', v, key); bump() }
+  return {
+    setSettings: (s: Partial<Settings>) => { data.settings = { ...data.settings, ...s }; return kv('settings', data.settings) },
+    setProfile: (p: Partial<Profile>) => { data.profile = { ...data.profile, ...p }; return kv('profile', data.profile) },
+    markDone: (key: string, part: string) => {
+      data.days = { ...data.days, [key]: { ...data.days[key], [part]: true } }
+      return kv('days', data.days)
+    },
+    logTime: (strand: Strand, seconds: number, module: string) =>
+      seconds >= 1 ? addRow('events', data.events, { ts: Date.now(), date: dateKey(), strand, seconds: Math.round(seconds), module }) : Promise.resolve(),
+    addError: (e: Omit<ErrorEntry, 'ts' | 'resolved'>) => {
+      const same = data.errors.find((x) => !x.resolved && x.prompt === e.prompt && x.module === e.module)
+      return same ? Promise.resolve() : addRow<ErrorEntry>('errors', data.errors, { ...e, ts: Date.now(), resolved: 0 })
+    },
+    resolveError: async (e: ErrorEntry) => { e.resolved = 1; await (await db()).put('errors', e); bump() },
+    /** Bir beceride sonuç: profil üstel ortalamayla güncellenir (uyarlanabilir zorluk). */
+    result: (skill: Skill, ok: boolean, isReview = false) => {
+      const skills = { ...data.profile.skills }
+      skills[skill] = Math.round((skills[skill] * 0.97 + (ok ? 100 : 0) * 0.03) * 10) / 10
+      data.profile = { ...data.profile, skills }
+      void kv('profile', data.profile)
+      return addRow('results', data.results, { ts: Date.now(), date: dateKey(), skill, ok, review: isReview })
+    },
+    reviewWord: (id: string, grade: Grade, evidence: Evidence | null) =>
+      put('words', review(data.words.get(id) ?? newProgress(id), grade, evidence)),
+    reviewPattern: (id: string, ok: boolean, own?: string) => {
+      const p = review(data.patterns.get(id) ?? newProgress(id), ok ? Rating.Good : Rating.Again, ok ? (own ? 'use' : 'recall') : null)
+      return put('patterns', own ? { ...p, own: [...p.own.slice(-9), own] } : p)
+    },
+  }
+}
+
+type App = Data & ReturnType<typeof makeActions> & {
+  content: Content; t: (tr: string, en: string) => string; day: number; today: string; version: number
+  due: ItemProgress[]; target: { n: number; reason: string }; reload: () => Promise<void>
+}
+const Ctx = createContext<App | null>(null)
+export const useApp = () => useContext(Ctx)!
+
+export function AppProvider({ children }: { children: ReactNode }) {
+  const [content, setContent] = useState<Content | null>(null)
+  const [data, setData] = useState<Data | null>(null)
+  const [error, setError] = useState('')
+  const [version, setVersion] = useState(0)
+  const actions = useRef<ReturnType<typeof makeActions> | null>(null)
+  const reload = async () => {
+    const d = await loadData()
+    actions.current = makeActions(d, () => setVersion((v) => v + 1))
+    setData(d)
+    setVersion((v) => v + 1)
+  }
+  useEffect(() => {
+    loadContent().then(setContent).catch((e) => setError(String(e.message ?? e)))
+    reload().catch((e) => setError(String(e.message ?? e)))
+  }, [])
+
+  const settings = data?.settings
+  useEffect(() => {
+    if (!settings) return
+    const dark = settings.theme === 'dark' || (settings.theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+    document.documentElement.classList.toggle('dark', dark)
+    document.documentElement.lang = settings.uiLang
+    setSpeechDefaults({ accent: settings.accent, rate: settings.rate, provider: settings.tts })
+  }, [settings, version])
+
+  const value = useMemo(() => {
+    if (!content || !data || !actions.current) return null
+    const today = dateKey()
+    const due = dueQueue([...data.words.values()])
+    return {
+      ...data, ...actions.current, content, today, version, reload, due,
+      day: currentDay(data.profile.startDate, today),
+      t: (tr: string, en: string) => (data.settings.uiLang === 'tr' ? tr : en),
+      target: newWordTarget(data.settings.mode, data.results, due.length),
+    } as App
+  }, [content, data, version])
+
+  if (error) return <p className="p-8 text-center text-red-600">{error}</p>
+  if (!value) return <p className="p-8 text-center text-slate-500">Yükleniyor…</p>
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>
+}
+
+/** Sayfada geçen etkin süreyi Four Strands alanına yazar (sekme görünür ve son 2 dk içinde etkileşim varsa). */
+export function useStudyTimer(strand: Strand, module: string, active = true) {
+  const { logTime } = useApp()
+  const log = useRef(logTime)
+  log.current = logTime
+  useEffect(() => {
+    if (!active) return
+    let acc = 0, last = Date.now(), touched = Date.now()
+    const touch = () => { touched = Date.now() }
+    const tick = () => {
+      const now = Date.now()
+      if (document.visibilityState === 'visible' && (now - touched < 120_000 || speechSynthesis?.speaking)) acc += Math.min(5, (now - last) / 1000)
+      last = now
+      if (acc >= 30) { void log.current(strand, acc, module); acc = 0 }
+    }
+    const id = setInterval(tick, 5000)
+    for (const e of ['pointerdown', 'keydown', 'scroll']) addEventListener(e, touch, true)
+    return () => {
+      clearInterval(id)
+      tick()
+      if (acc >= 3) void log.current(strand, acc, module)
+      for (const e of ['pointerdown', 'keydown', 'scroll']) removeEventListener(e, touch, true)
+    }
+  }, [strand, module, active])
+}
