@@ -11,7 +11,8 @@ const port = 8899, base = `http://localhost:${port}`
 const shots = process.env.SHOTS || join(tmpdir(), 'em-shots')
 mkdirSync(shots, { recursive: true })
 const server = spawn(process.execPath, ['--no-warnings', 'server/index.mjs'], { env: { ...process.env, PORT: String(port), DATA_DIR: mkdtempSync(join(tmpdir(), 'em-')) }, stdio: 'ignore' })
-await new Promise((r) => setTimeout(r, 1000))
+// sunucu hazır olana kadar bekle (en çok 30 sn)
+for (let i = 0; i < 150 && !(await fetch(`${base}/api/status`).then((r) => r.ok, () => false)); i++) await new Promise((r) => setTimeout(r, 200))
 
 const browser = await chromium.launch()
 const errors = [], results = []
