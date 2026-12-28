@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useApp, useStudyTimer } from '../../lib/store.tsx'
-import { Mic, Page, Recorder, Tabs } from '../../components/ui.tsx'
+import { Mic, Page, Recorder, Tabs, Form as FormBox } from '../../components/ui.tsx'
 import { api } from '../../lib/api.ts'
 import { checkGrammar } from '../../lib/check.ts'
 import { shuffle } from '../../lib/util.ts'
@@ -106,7 +106,7 @@ function Exercise({ x, e, kind }: { x: Entry; e: KExample; kind: Kind }) {
     await updateKalipItem(x.p.id, (i) => gradeItem(i, ok ? 'good' : 'again'))
     if (!ok) await app.addError({ module: 'kalip', kind: 'pattern', prompt: e.turkish, answer, correct: e.english, note: x.p.usage, ref: x.p.id })
   }
-  return <form className="space-y-3" onSubmit={(ev) => { ev.preventDefault(); if (answer.trim()) void check() }}>
+  return <FormBox className="space-y-3" onSubmit={(ev) => { ev.preventDefault(); if (answer.trim()) void check() }}>
     <p className="text-lg">{e.turkish} <span className="chip">{e.usageLabel}</span></p>
     {kind === 'cloze' && <p className="text-lg" lang="en" data-testid="cloze">{gap.before}<span className="mx-1 inline-block min-w-16 border-b-2 border-brand">&nbsp;</span>{gap.after}</p>}
     {kind === 'order' ? <>
@@ -132,7 +132,7 @@ function Exercise({ x, e, kind }: { x: Entry; e: KExample; kind: Kind }) {
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-sky-soft p-3 dark:bg-slate-800" data-testid="answer"><p className="text-lg"><Segments e={e} /></p><Voice text={e.english} /></div>
       <Rate id={x.p.id} />
     </>}
-  </form>
+  </FormBox>
 }
 
 const FORMS: [Form, string][] = [['all', 'Hepsi'], ['statement', 'Olumlu'], ['negative', 'Olumsuz'], ['question', 'Soru']]

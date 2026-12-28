@@ -14,7 +14,14 @@ export default function Today() {
   const today = kalipDay(kalip)
   const day = Math.min(50, Math.max(1, Number(params.get('g')) || today))
   const sections = ix.data.days[day - 1].sections
-  const isDone = (s: (typeof sections)[number]) => s.patterns.every((p) => learned(kalip.items[p.id]))
+  const lessonOf = (s: (typeof sections)[number]) => kalip.lessons?.[`${day}-${s.section}`]
+  const isDone = (s: (typeof sections)[number]) => !!lessonOf(s)?.done
+  const label = (s: (typeof sections)[number]) => {
+    const l = lessonOf(s)
+    if (l && l.step < 3 && (l.step || l.n)) return `▶ ${t('Devam', 'Resume')}: ${[`${t('Kalıp', 'Pattern')} ${l.n + 1}/4`, `${t('Soru', 'Question')} ${l.n + 1}/12`, `${t('Cümle', 'Sentence')} ${l.n + 1}/4`][l.step]}`
+    if (l?.done) return `✓ ${t('Tamam', 'Done')} · ${l.score}/12`
+    return s === next ? `▶ ${t('Başla', 'Start')}` : t('Aç', 'Open')
+  }
   const done = sections.filter(isDone).length
   const next = sections.find((s) => !isDone(s))
   const due = kDue(kalip).length, c = counts(ix, kalip)
@@ -32,7 +39,7 @@ export default function Today() {
     <p className="text-center">{t('Her bölüm 4 kalıp: 👂 dinle ve oku → ✅ test ol → ✍️ kendi cümleni kur.', 'Each section: listen and read → test → your own sentence.')}</p>
     {sections.map((s, i) => <Link key={s.section} to={`/ders/${day}/${s.section}`} data-testid="section" className={`block rounded-3xl bg-gradient-to-br ${HUES[i]} p-5 text-white shadow-md transition hover:brightness-110`}>
       <div className="flex items-center justify-between"><h2>{t('Bölüm', 'Section')} {s.section}</h2>
-        <span className="rounded-full bg-white px-3 py-1 text-sm font-bold text-slate-900">{isDone(s) ? `✓ ${t('Tamam', 'Done')}` : s === next ? `▶ ${t('Başla', 'Start')}` : t('Aç', 'Open')}</span></div>
+        <span className="rounded-full bg-white px-3 py-1 text-sm font-bold text-slate-900">{label(s)}</span></div>
       <ul className="mt-2 space-y-1">{s.patterns.map((p) => <li key={p.id} className="flex gap-2"><span>{learned(kalip.items[p.id]) ? '✓' : '•'}</span><span><b lang="en">{p.pattern}</b> <span className="opacity-90">— {p.meaning}</span></span></li>)}</ul>
     </Link>)}
     {!!due && <Link to="/kalip/review" className="btn w-full !bg-fuchsia-600">🔁 {t(`${due} kalıp tekrar bekliyor`, `${due} patterns to review`)}</Link>}

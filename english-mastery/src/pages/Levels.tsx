@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useApp, useStudyTimer } from '../lib/store.tsx'
 import { LEVELS, type Level, type Unit } from '../lib/content.ts'
-import { Bar, Clickable, Mic, Page, Recorder, Say, Tabs } from '../components/ui.tsx'
+import { Bar, Clickable, Mic, Page, Recorder, Say, Tabs, Form } from '../components/ui.tsx'
 import { Session } from '../components/session.tsx'
 import { Dictation } from './Podcast.tsx'
 import { checkSentence } from '../lib/check.ts'
@@ -148,7 +148,7 @@ function Writing({ words, title, onDone }: { words: { w: string; tr: string }[];
   const [targets] = useState(() => shuffle(words).slice(0, 3))
   const [text, setText] = useState('')
   const [notes, setNotes] = useState<string[] | null>(null)
-  return <form className="card space-y-3" onSubmit={(e) => {
+  return <Form className="card space-y-3" onSubmit={(e) => {
     e.preventDefault()
     const sentences = text.split(/(?<=[.!?])\s+/).filter((s) => s.trim())
     const r = checkSentence(text, targets.map((x) => x.w))
@@ -165,5 +165,5 @@ function Writing({ words, title, onDone }: { words: { w: string; tr: string }[];
     <button type="submit" className="btn">{t('Kontrol et', 'Check')}</button>
     {notes && (notes.length ? notes.map((n) => <p key={n} className="text-sm text-amber-700 dark:text-amber-400">{n}</p>)
       : <p className="text-emerald-700">✓ {t('Temel kontrolden geçti (her hatayı yakalamaz).', 'Passed the basic check.')}</p>)}
-  </form>
+  </Form>
 }

@@ -72,7 +72,10 @@ export interface KItem {
   own: string[]; fav?: boolean
   made?: boolean // kendi cümlesini kurdu; metin silinse de ilerleme kalır
 }
+/** Yarım kalan dersin yeri; bitince done kalır. */
+export interface KLesson { step: number; n: number; wrong: string[]; offset: number[]; done?: boolean; score?: number }
 export interface KState {
+  lessons?: Record<string, KLesson> // anahtar: "gün-bölüm"
   start?: string
   items: Record<string, KItem>
   evals: Record<string, { rating: number; correct: number; total: number; note: string }> // gün sonu, anahtar: gün no

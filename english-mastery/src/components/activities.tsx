@@ -7,7 +7,7 @@ import { checkSentence } from '../lib/check.ts'
 import type { Evidence, ItemProgress, Skill } from '../lib/types.ts'
 import { canonical, shuffle, textMatch } from '../lib/util.ts'
 import { api } from '../lib/api.ts'
-import { Mic, Picture, Recorder, Say } from './ui.tsx'
+import { Mic, Picture, Recorder, Say, Form } from './ui.tsx'
 import { STATUS_LABEL, status } from '../lib/srs.ts'
 
 export type Kind = 'img' | 'listen' | 'recall' | 'type' | 'cloze' | 'usage' | 'pronounce' | 'own'
@@ -137,7 +137,7 @@ export function Activity({ word, kind, onDone }: { word: Entry; kind: Kind; onDo
         </>}
       </>}
 
-      {(kind === 'type' || kind === 'cloze') && <form onSubmit={(e) => { e.preventDefault(); typed() }} className="space-y-3">
+      {(kind === 'type' || kind === 'cloze') && <Form onSubmit={(e) => { e.preventDefault(); typed() }} className="space-y-3">
         {kind === 'type' ? <p className="text-2xl font-semibold">{word.tr}</p> : <>
           <p className="text-2xl">{q.sentence}</p>
           <p className="muted">{q.tr || word.tr}</p>
@@ -149,7 +149,7 @@ export function Activity({ word, kind, onDone }: { word: Entry; kind: Kind; onDo
           <button type="button" className="btn-soft" onClick={() => setHint(true)}>{t('İpucu', 'Hint')}</button>
           <button type="button" className="btn-soft" onClick={() => finish(false, Rating.Again, '', kind === 'cloze' ? q.form : word.w)}>{t('Bilmiyorum', "I don't know")}</button>
         </div>}
-      </form>}
+      </Form>}
 
       {kind === 'usage' && <>
         <p><b>{word.w}</b> {t('hangi cümlede doğru kullanılmış?', '— which sentence uses it correctly?')}</p>
@@ -176,7 +176,7 @@ export function Activity({ word, kind, onDone }: { word: Entry; kind: Kind; onDo
         </div>}
       </>}
 
-      {kind === 'own' && <form className="space-y-3" onSubmit={async (e) => {
+      {kind === 'own' && <Form className="space-y-3" onSubmit={async (e) => {
         e.preventDefault()
         const r = checkSentence(text, [word.w])
         const notes = [...r.messages, ...r.issues.map((i) => `“${i.found}” → “${i.fix}” — ${i.why}`)]
@@ -197,7 +197,7 @@ export function Activity({ word, kind, onDone }: { word: Entry; kind: Kind; onDo
           <button type="submit" className="btn">{t('Kontrol et', 'Check')}</button>
           <button type="button" className="btn-soft" onClick={() => finish(false, Rating.Hard, text)}>{t('Şimdilik geç', 'Skip')}</button>
         </div>}
-      </form>}
+      </Form>}
 
       {feedback.map((f) => <p key={f} className="text-sm">{f}</p>)}
 

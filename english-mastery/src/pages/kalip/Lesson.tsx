@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useApp, useStudyTimer } from '../../lib/store.tsx'
-import { Mic, Page, Say } from '../../components/ui.tsx'
+import { Mic, Page, Say, Form } from '../../components/ui.tsx'
 import { hasTTS, speak, stopSpeaking } from '../../lib/speech.ts'
 import { checkGrammar } from '../../lib/check.ts'
 import { shuffle } from '../../lib/util.ts'
@@ -33,11 +33,22 @@ function makeQuestions(sec: KSection, offset: number[]): Q[] {
 
 function Run({ day, sec }: { day: number; sec: KSection }) {
   const app = useApp()
-  const { t, kalip, updateKalipItem } = app
-  const [step, setStep] = useState(0)
-  const [n, setN] = useState(0)
-  const [questions] = useState(() => makeQuestions(sec, sec.patterns.map((p) => kalip.items[p.id]?.attempts ?? 0)))
-  const [wrong, setWrong] = useState<Q[]>([])
+  const { t, kalip, updateKalipItem, saveLesson } = app
+  const key = `${day}-${sec.section}`
+  // yarım kalan ders kaldığı yerden açılır; biten ders baştan başlar
+  const [saved] = useState(() => { const l = kalip.lessons?.[key]; return l && l.step < 3 ? l : undefined })
+  const [step, setStep] = useState(saved?.step ?? 0)
+  const [n, setN] = useState(saved?.n ?? 0)
+  const [offset] = useState(() => saved?.offset ?? sec.patterns.map((p) => kalip.items[p.id]?.attempts ?? 0))
+  const [questions] = useState(() => makeQuestions(sec, offset))
+  const id = (q: Q) => `${q.kind}:${q.e.id}`
+  const [wrong, setWrong] = useState<Q[]>(() => questions.filter((q) => saved?.wrong.includes(id(q))))
+  useEffect(() => {
+    const before = kalip.lessons?.[key]
+    if (!before && !step && !n) return // yalnızca açıp çıkmak "yarım ders" sayılmaz
+    void saveLesson(key, { step, n, offset, wrong: wrong.map(id), done: before?.done || step === 3, score: step === 3 ? questions.length - wrong.length : before?.score })
+  }, [step, n, wrong])
+  const restart = () => { setWrong([]); setN(0); setStep(0) }
   useStudyTimer(step === 2 ? 'output' : 'language', 'kalip-ders')
   useEffect(() => { scrollTo(0, 0); stopSpeaking() }, [step, n])
   const hue = HUES[sec.section - 1]
@@ -63,6 +74,7 @@ function Run({ day, sec }: { day: number; sec: KSection }) {
 
   return <Page title={`${t('Gün', 'Day')} ${day} · ${t('Bölüm', 'Section')} ${sec.section}`} back={`/?g=${day}`}>
     <div className="flex gap-1">{STEPS.map((label, i) => <div key={label} aria-current={i === step ? 'step' : undefined} className={`flex-1 rounded-2xl p-2 text-center text-xs font-semibold sm:text-sm ${i === step ? `bg-gradient-to-br ${hue} text-white` : i < step ? 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200' : 'bg-slate-200 text-slate-500 dark:bg-slate-800'}`}>{label}</div>)}</div>
+    {step < 3 && (step > 0 || n > 0) && <button type="button" className="muted block w-full cursor-pointer text-center text-sm underline" onClick={restart}>↺ {t('Kaldığın yerdesin · Baştan başla', 'Resumed · Start over')}</button>}
     {step === 0 && <Learn key={n} p={sec.patterns[n]} hue={hue} n={n} onSeen={() => updateKalipItem(sec.patterns[n].id, (i) => (i.seen ? i : { ...i, seen: app.today }))}
       onBack={n ? () => setN(n - 1) : undefined} onNext={() => { if (n < 3) setN(n + 1); else { setStep(1); setN(0) } }} />}
     {step === 1 && <>
@@ -143,7 +155,7 @@ function Question({ q, onDone }: { q: Q; onDone: (ok: boolean) => void }) {
   useEffect(() => { if (ok !== null) verdict.current?.scrollIntoView({ block: 'center', behavior: 'smooth' }) }, [ok])
   const built = picked.map((k) => tokens.find((o) => o.k === k)!.text).join(' ')
   const grade = () => setOk(kind === 'write' ? sameAnswer(text, gap.answer) || sameAnswer(gap.before + text + gap.after, e.english) : sameAnswer(built, e.english))
-  return <form className="card space-y-3" onSubmit={(ev) => { ev.preventDefault(); if (ok === null && (kind === 'write' ? text.trim() : picked.length)) grade() }}>
+  return <Form className="card space-y-3" onSubmit={(ev) => { ev.preventDefault(); if (ok === null && (kind === 'write' ? text.trim() : picked.length)) grade() }}>
     <p className={`rounded-2xl ${TITLE[kind][1]} p-3 text-center font-semibold text-white`}>{TITLE[kind][0]}</p>
     {kind === 'listen' && <>
       {hasTTS() ? <div className="flex justify-center gap-2"><Say text={e.english} label={t('Tekrar dinle', 'Again')} className="btn" /><Say text={e.english} label="🐢" opts={{ rate: 0.6 }} /></div>
@@ -174,7 +186,7 @@ function Question({ q, onDone }: { q: Q; onDone: (ok: boolean) => void }) {
         <span className="flex gap-2">{!ok && kind !== 'listen' && <button type="button" className="btn-soft" onClick={() => setOk(true)}>{t('Cevabım da doğruydu', 'Mine was right too')}</button>}
           <button type="button" className="btn" onClick={() => { if (busy.current) return; busy.current = true; onDone(ok) }}>{t('Devam', 'Next')} ›</button></span></div>
     </div>}
-  </form>
+  </Form>
 }
 
 function Own({ p, n, onNext }: { p: KPattern; n: number; onNext: () => void }) {

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useApp, useStudyTimer } from '../lib/store.tsx'
-import { Page, Say, Mic } from '../components/ui.tsx'
+import { Page, Say, Mic, Form } from '../components/ui.tsx'
 import type { Pattern } from '../lib/types.ts'
 import { canonical, shuffle } from '../lib/util.ts'
 import { checkSentence, frameAnchor } from '../lib/check.ts'
@@ -130,7 +130,7 @@ function Gap({ answer, onResult, children }: { answer: string; onResult: (ok: bo
   const { t } = useApp()
   const [text, setText] = useState('')
   const [res, setRes] = useState<boolean | null>(null)
-  return <form className="space-y-2" onSubmit={(e) => {
+  return <Form className="space-y-2" onSubmit={(e) => {
     e.preventDefault()
     if (!text.trim()) return
     const ok = canonical(text) === canonical(answer)
@@ -140,7 +140,7 @@ function Gap({ answer, onResult, children }: { answer: string; onResult: (ok: bo
     <input className="input" value={text} onChange={(e) => { setText(e.target.value); setRes(null) }} autoCapitalize="off" autoCorrect="off" spellCheck={false} aria-label="answer" />
     <button type="submit" className="btn">{t('Kontrol et', 'Check')}</button>
     {res !== null && <p className={res ? 'text-emerald-700' : 'text-rose-600'}>{res ? '✓ ' + t('Doğru', 'Correct') : `✗ ${t('Beklenen', 'Expected')}: ${answer}`}</p>}
-  </form>
+  </Form>
 }
 
 function Complete({ p }: { p: Pattern }) {

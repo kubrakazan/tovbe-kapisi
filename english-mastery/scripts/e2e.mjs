@@ -52,7 +52,12 @@ await check('sade mod: yalnızca günlük ders (dinle, test, cümle kur, sonuç)
   }
   const data = JSON.parse(await page.evaluate(() => fetch('./content/speaking-patterns-tr-en.json').then((r) => r.text())))
   const patterns = data.days[0].sections[0].patterns
-  for (let n = 0; n < 12; n++) {
+  // yarıda çıkınca kaldığı yer korunur
+  await page.locator('.opt[data-correct="true"]').click(); await btn('Devam ›').click()
+  await page.getByTestId('progress').getByText('Soru 2 / 12').waitFor(); await page.waitForTimeout(500)
+  await go('/'); await page.getByText('▶ Devam: Soru 2/12').waitFor(); await page.reload()
+  await page.getByTestId('section').first().click(); await page.getByTestId('progress').getByText('Soru 2 / 12').waitFor()
+  for (let n = 1; n < 12; n++) {
     await page.getByTestId('progress').getByText(`Soru ${n + 1} / 12`).waitFor()
     if (n < 4) await page.locator('.opt[data-correct="true"]').click()
     else if (n < 8) { const e = patterns[n - 4].examples[1]; await page.getByLabel('recall').fill(n === 4 ? 'zzz' : e.english.length ? await page.getByTestId('cloze').innerText().then((t) => { const [a, b] = t.split('\u00a0').map((x) => x.trim()); return e.english.slice(a.length, e.english.length - b.length).trim() }) : ''); await btn('Kontrol et').click() }
@@ -72,6 +77,19 @@ await check('sade mod: yalnızca günlük ders (dinle, test, cümle kur, sonuç)
   await page.getByTestId('score').getByText('11 / 12').waitFor()
   await go('/'); await page.getByText('1/5 bölüm tamamlandı').waitFor()
   await go('/settings'); await btn('Tüm bölümleri göster').click(); await page.locator('nav a', { hasText: 'Paketler' }).waitFor()
+})
+await check('form gönderimi engelli çerçevede (claude.ai gibi) sorular ilerler', async () => {
+  const c = await browser.newContext()
+  const p = await c.newPage(); p.on('pageerror', (e) => errors.push(`frame ${e.message}`))
+  await p.route(`${base}/_frame`, (r) => r.fulfill({ contentType: 'text/html', body: `<iframe sandbox="allow-scripts allow-same-origin" src="${base}/#/ders/1/1" style="width:400px;height:800px"></iframe>` }))
+  await p.goto(`${base}/_frame`); const f = p.frameLocator('iframe')
+  const click = (name) => f.getByRole('button', { name }).click()
+  for (let i = 0; i < 4; i++) await click(i < 3 ? 'Sonraki kalıp ›' : 'Teste geç ›')
+  for (let n = 0; n < 4; n++) { await f.locator('.opt[data-correct="true"]').click(); await click('Devam ›') }
+  await f.getByLabel('recall').fill('abc'); await click('Kontrol et'); await f.getByTestId('verdict').waitFor(); await click('Devam ›')
+  await f.getByLabel('recall').fill('abc'); await f.getByLabel('recall').press('Enter'); await f.getByTestId('verdict').waitFor(); await click('Devam ›')
+  await f.getByTestId('progress').getByText('Soru 7 / 12').waitFor()
+  await c.close()
 })
 await check('ana ekran', async () => {
   await go('/')

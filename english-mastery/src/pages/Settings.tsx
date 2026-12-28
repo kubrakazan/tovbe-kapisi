@@ -1,6 +1,7 @@
+import { ConfirmButton } from './tutor/common.tsx'
 import { useEffect, useState } from 'react'
 import { useApp } from '../lib/store.tsx'
-import { Page, Say } from '../components/ui.tsx'
+import { Page, Say, Form } from '../components/ui.tsx'
 import { api, serverStatus, type ServerStatus } from '../lib/api.ts'
 import { exportAll, importAll, db } from '../lib/db.ts'
 import { hasSTT, voicesFor, canRecord } from '../lib/speech.ts'
@@ -81,15 +82,15 @@ export default function Settings() {
           <p>✓ {user}</p>
           <div className="flex flex-wrap gap-2">
             <button type="button" className="btn" onClick={() => run(async () => api('sync', { data: await exportAll() }, 'PUT'), t('Sunucuya yedeklendi.', 'Uploaded.'))}>⬆ {t('Sunucuya yedekle', 'Upload')}</button>
-            <button type="button" className="btn-soft" onClick={() => confirm(t('Bu cihazdaki ilerleme sunucudaki ile değiştirilsin mi?', 'Replace local data?')) && run(async () => { const r = await api<{ data: any }>('sync'); if (!r.data) throw new Error(t('Sunucuda yedek yok.', 'No backup.')); await importAll(r.data); await app.reload() }, t('Geri yüklendi.', 'Restored.'))}>⬇ {t('Sunucudan al', 'Download')}</button>
+            <ConfirmButton label={'⬇ ' + t('Sunucudan al', 'Download')} onConfirm={() => run(async () => { const r = await api<{ data: any }>('sync'); if (!r.data) throw new Error(t('Sunucuda yedek yok.', 'No backup.')); await importAll(r.data); await app.reload() }, t('Geri yüklendi.', 'Restored.'))} />
             <button type="button" className="btn-soft" onClick={() => run(async () => { await api('auth/logout', {}); setUser(null) }, '✓')}>{t('Çıkış', 'Sign out')}</button>
           </div>
-        </> : <form className="space-y-2" onSubmit={(e) => { e.preventDefault(); void auth('login') }}>
+        </> : <Form className="space-y-2" onSubmit={(e) => { e.preventDefault(); void auth('login') }}>
           <input className="input" type="email" required placeholder="E-posta" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} aria-label="email" />
           <input className="input" type="password" required minLength={8} placeholder={t('Şifre (en az 8 karakter)', 'Password')} value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} aria-label="password" />
           <input className="input" placeholder={t('Davet kodu (ilk hesap için gerekmez)', 'Invite code (not needed for the first account)')} value={form.invite} onChange={(e) => setForm({ ...form, invite: e.target.value })} aria-label="invite" />
           <div className="flex gap-2"><button className="btn" type="submit">{t('Giriş', 'Sign in')}</button><button className="btn-soft" type="button" onClick={() => auth('register')}>{t('Kayıt ol', 'Register')}</button></div>
-        </form>}
+        </Form>}
         <div className="flex flex-wrap gap-2">
           <button type="button" className="btn-soft" onClick={async () => {
             const a = document.createElement('a')
@@ -97,7 +98,7 @@ export default function Settings() {
             a.download = `english-mastery-${app.today}.json`; a.click()
           }}>💾 {t('Yedek indir', 'Export')}</button>
           <label className="btn-soft">📂 {t('Yedek yükle', 'Import')}<input type="file" accept="application/json" className="hidden" onChange={(e) => { const f = e.target.files?.[0]; if (f) void run(async () => { await importAll(JSON.parse(await f.text())); await app.reload() }, t('Yüklendi.', 'Imported.')) }} /></label>
-          <button type="button" className="btn-soft" onClick={() => confirm(t('Tüm ilerleme silinsin mi? Geri alınamaz.', 'Delete all progress?')) && run(async () => { const d = await db(); for (const n of d.objectStoreNames) await d.clear(n as any); await app.reload() }, t('Sıfırlandı.', 'Reset.'))}>🗑 {t('Sıfırla', 'Reset')}</button>
+          <ConfirmButton label={'🗑 ' + t('Sıfırla', 'Reset')} onConfirm={() => run(async () => { const d = await db(); for (const n of d.objectStoreNames) await d.clear(n as any); await app.reload() }, t('Sıfırlandı.', 'Reset.'))} />
         </div>
       </section>
 

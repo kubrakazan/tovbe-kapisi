@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useApp } from '../../lib/store.tsx'
-import { Mic, Say } from '../../components/ui.tsx'
+import { Mic, Say, Form } from '../../components/ui.tsx'
 import { api } from '../../lib/api.ts'
 import { checkGrammar, type Issue } from '../../lib/check.ts'
 import { checkable, join, pick, slots, sentence, usesPattern } from '../../lib/lab.ts'
@@ -100,7 +100,7 @@ export function AnswerBox({ onSubmit, label = 'your answer' }: { onSubmit: (text
   const began = useRef(0)
   const spoken = useRef(false)
   const touch = () => { began.current ||= Date.now() }
-  return <form className="space-y-2" onSubmit={async (e) => {
+  return <Form className="space-y-2" onSubmit={async (e) => {
     e.preventDefault()
     if (!text.trim() || busy) return
     setBusy(true)
@@ -110,7 +110,7 @@ export function AnswerBox({ onSubmit, label = 'your answer' }: { onSubmit: (text
     <div onPointerDownCapture={touch}><Mic onResult={(x) => { spoken.current = true; setText(x) }} /></div>
     <textarea className="input" rows={2} value={text} onKeyDown={touch} onChange={(e) => { touch(); setText(e.target.value) }} aria-label={label} placeholder={t('İngilizce cevabın (konuş veya yaz)', 'Your answer')} />
     <button type="submit" className="btn" disabled={!text.trim() || busy}>{busy ? '…' : t('Kontrol et', 'Check')}</button>
-  </form>
+  </Form>
 }
 
 export function Feedback({ v, model }: { v: Verdict; model: string }) {

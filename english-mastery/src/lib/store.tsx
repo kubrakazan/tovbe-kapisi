@@ -4,7 +4,7 @@ import { db } from './db.ts'
 import { loadContent, type Content } from './content.ts'
 import { newProgress, review, Rating, dueQueue } from './srs.ts'
 import { PATTERN_LADDER } from './lab.ts'
-import { emptyState, emptyItem, type KItem, type KState } from './kalip.ts'
+import { emptyState, emptyItem, type KItem, type KLesson, type KState } from './kalip.ts'
 import { currentDay, newWordTarget } from './planner.ts'
 import { setSpeechDefaults } from './speech.ts'
 import type { ActivityEvent, ErrorEntry, Evidence, ItemProgress, Pattern, Profile, ResultEvent, Settings, Skill, Strand, TutorSession } from './types.ts'
@@ -79,6 +79,10 @@ function makeActions(data: Data, bump: () => void) {
     },
     updateKalipItem: (id: string, change: (i: KItem) => KItem) => {
       data.kalip = { ...data.kalip, start: data.kalip.start ?? dateKey(), items: { ...data.kalip.items, [id]: change(data.kalip.items[id] ?? emptyItem()) } }
+      return kv('kalip', data.kalip)
+    },
+    saveLesson: (key: string, lesson: KLesson) => {
+      data.kalip = { ...data.kalip, lessons: { ...data.kalip.lessons, [key]: lesson } }
       return kv('kalip', data.kalip)
     },
     saveKalip: (patch: Partial<KState>) => { data.kalip = { ...data.kalip, ...patch }; return kv('kalip', data.kalip) },

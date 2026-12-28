@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useApp, useStudyTimer } from '../lib/store.tsx'
-import { Clickable, Mic, Page, Recorder, Say, Tabs } from '../components/ui.tsx'
+import { Clickable, Mic, Page, Recorder, Say, Tabs, Form } from '../components/ui.tsx'
 import Pronounce from '../components/Pronounce.tsx'
 import { speak, stopSpeaking } from '../lib/speech.ts'
 import { canonical, diffWords, shuffle, textMatch } from '../lib/util.ts'
@@ -127,14 +127,14 @@ function Cloze({ lines }: { lines: [string, string][] }) {
   }))
   const [vals, setVals] = useState<string[]>([])
   const [checked, setChecked] = useState(false)
-  return <form className="space-y-3" onSubmit={(e) => { e.preventDefault(); setChecked(true); items.forEach((it, i) => void result('listening', canonical(vals[i] ?? '') === canonical(it.word))) }}>
+  return <Form className="space-y-3" onSubmit={(e) => { e.preventDefault(); setChecked(true); items.forEach((it, i) => void result('listening', canonical(vals[i] ?? '') === canonical(it.word))) }}>
     {items.map((it, i) => <div key={i} className="card space-y-2">
       <div className="flex gap-2"><Say text={it.en} /><span>{it.gap}</span></div>
       <input className="input" value={vals[i] ?? ''} onChange={(e) => { const n = vals.slice(); n[i] = e.target.value; setVals(n) }} aria-label={`gap ${i + 1}`} autoCapitalize="off" spellCheck={false} />
       {checked && <p className={canonical(vals[i] ?? '') === canonical(it.word) ? 'text-emerald-700' : 'text-rose-600'}>{it.word}</p>}
     </div>)}
     <button type="submit" className="btn">{t('Kontrol et', 'Check')}</button>
-  </form>
+  </Form>
 }
 
 export function Dictation({ lines, onDone }: { lines: [string, string][]; onDone?: () => void }) {
@@ -145,7 +145,7 @@ export function Dictation({ lines, onDone }: { lines: [string, string][]; onDone
   if (!lines.length) return null
   if (i >= lines.length) return <div className="card"><p>✓ {t('Dikte bitti.', 'Dictation complete.')}</p><button type="button" className="btn-soft" onClick={() => setI(0)}>{t('Tekrar', 'Again')}</button></div>
   const [en, tr] = lines[i]
-  return <form className="card space-y-3" onSubmit={(e) => {
+  return <Form className="card space-y-3" onSubmit={(e) => {
     e.preventDefault()
     const d = diffWords(text, en), ok = textMatch(text, en) >= 0.85
     setRes(d); void result('listening', ok)
@@ -159,7 +159,7 @@ export function Dictation({ lines, onDone }: { lines: [string, string][]; onDone
       {tr && <p className="muted">{tr}</p>}
       <button type="button" className="btn" onClick={() => { setI(i + 1); setText(''); setRes(null); if (i + 1 >= lines.length) onDone?.() }}>{t('Sonraki', 'Next')} →</button>
     </>}
-  </form>
+  </Form>
 }
 
 export function ShadowList({ lines, rate }: { lines: [string, string][]; rate?: number }) {

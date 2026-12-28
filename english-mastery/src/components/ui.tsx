@@ -180,3 +180,12 @@ export function Clickable({ text }: { text: string }) {
     </span>
   )
 }
+
+/** <form> yerine: claude.ai gibi "allow-forms" olmayan çerçevelerde tarayıcı form gönderimini engeller.
+ *  Gönder düğmesine dokunma ve tek satırlık alanda Enter burada elle yakalanır. */
+export function Form({ onSubmit, className, children }: { onSubmit: (e: { preventDefault: () => void }) => void; className?: string; children: ReactNode }) {
+  const send = () => onSubmit({ preventDefault: () => {} })
+  return <div role="form" className={className}
+    onClick={(e) => { const b = (e.target as HTMLElement).closest('button'); if (b?.type === 'submit' && !b.disabled && b.hasAttribute('type')) send() }}
+    onKeyDown={(e) => { if (e.key === 'Enter' && (e.target as HTMLElement).tagName === 'INPUT') { e.preventDefault(); send() } }}>{children}</div>
+}
