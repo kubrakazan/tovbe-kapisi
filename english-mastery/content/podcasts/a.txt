@@ -1,0 +1,427 @@
+@1|Hello, My Name Is Deniz|Günlük yaşam
+Hello, and welcome to the podcast.=Merhaba, podcaste hoş geldiniz.
+My name is Deniz.=Benim adım Deniz.
+I am a teacher.=Ben bir öğretmenim.
+I live in Turkey.=Türkiye'de yaşıyorum.
+I live in a small flat with my family.=Ailemle küçük bir dairede yaşıyorum.
+Every day I learn a little English.=Her gün biraz İngilizce öğreniyorum.
+Today I want to introduce myself.=Bugün kendimi tanıtmak istiyorum.
+I am thirty years old.=Otuz yaşındayım.
+I have one sister and one brother.=Bir kız, bir erkek kardeşim var.
+My sister is a nurse.=Kız kardeşim hemşire.
+My brother is a student.=Erkek kardeşim öğrenci.
+I like books, coffee and long walks.=Kitapları, kahveyi ve uzun yürüyüşleri severim.
+I do not like noisy places.=Gürültülü yerleri sevmem.
+In the morning, I drink tea.=Sabah çay içerim.
+Then I go to school.=Sonra okula giderim.
+My students are twelve years old.=Öğrencilerim on iki yaşında.
+They are very curious.=Çok meraklılar.
+They ask many questions.=Çok soru sorarlar.
+Sometimes I do not know the answer.=Bazen cevabı bilmem.
+Then we find the answer together.=O zaman cevabı birlikte buluruz.
+In the evening, I study English.=Akşam İngilizce çalışırım.
+I listen, I repeat and I write.=Dinlerim, tekrar ederim ve yazarım.
+It is not always easy.=Her zaman kolay değil.
+But I am happy when I understand a new sentence.=Ama yeni bir cümleyi anlayınca mutlu olurum.
+My school is not very big.=Okulum çok büyük değil.
+It has a small garden and one old tree.=Küçük bir bahçesi ve yaşlı bir ağacı var.
+I usually walk to school.=Genellikle okula yürüyerek giderim.
+The walk takes fifteen minutes.=Yürüyüş on beş dakika sürer.
+On the way, I see a bakery and a flower shop.=Yolda bir fırın ve bir çiçekçi görürüm.
+I say good morning to the baker.=Fırıncıya günaydın derim.
+At school, I teach science.=Okulda fen dersi veririm.
+I like my job very much.=İşimi çok severim.
+Why do I want to learn English?=Neden İngilizce öğrenmek istiyorum?
+I want to talk to teachers from other countries.=Başka ülkelerden öğretmenlerle konuşmak istiyorum.
+I also want to go to a big conference.=Büyük bir konferansa da gitmek istiyorum.
+So I practise a little every day.=Bu yüzden her gün biraz alıştırma yaparım.
+Now it is your turn.=Şimdi sıra sizde.
+What is your name?=Adınız ne?
+Where do you live?=Nerede yaşıyorsunuz?
+What do you like?=Neleri seversiniz?
+Say your answers out loud.=Cevaplarınızı yüksek sesle söyleyin.
+Thank you for listening, and see you tomorrow.=Dinlediğiniz için teşekkürler, yarın görüşürüz.
+? What is Deniz's job?|A teacher|A nurse|A student
+? Who is a nurse?|Deniz's sister|Deniz's brother|Deniz
+? When does Deniz study English?|In the evening|In the morning|At lunch
+? What does Deniz not like?|Noisy places|Long walks|Coffee
+> Introduce yourself in five sentences.
+> What do you do in the evening?
+@2|A Sunday With My Family|Aile
+Hi everyone, and welcome back.=Herkese merhaba, tekrar hoş geldiniz.
+Today I am talking about my family.=Bugün ailemden bahsediyorum.
+On Sunday, we have breakfast together.=Pazar günü birlikte kahvaltı ederiz.
+My mother makes eggs and fresh bread.=Annem yumurta ve taze ekmek yapar.
+My father makes the tea.=Babam çayı demler.
+My grandmother lives near us, so she comes early.=Büyükannem yakında oturduğu için erken gelir.
+She is seventy-eight years old, but she is very active.=Yetmiş sekiz yaşında ama çok hareketli.
+She tells us stories about the past.=Bize geçmişten hikâyeler anlatır.
+My little nephew always sits next to her.=Küçük yeğenim hep onun yanına oturur.
+He is five, and he loves animals.=Beş yaşında ve hayvanlara bayılır.
+After breakfast, my sister washes the dishes.=Kahvaltıdan sonra kız kardeşim bulaşıkları yıkar.
+I clean the table.=Ben masayı toplarım.
+My brother usually disappears.=Erkek kardeşim genellikle ortadan kaybolur.
+He says he has homework.=Ödevi olduğunu söyler.
+Nobody believes him.=Kimse ona inanmaz.
+In the afternoon, we go to the park.=Öğleden sonra parka gideriz.
+My parents walk slowly and talk.=Annemle babam yavaş yürür ve sohbet eder.
+The children run and play.=Çocuklar koşup oynar.
+I usually take photos.=Ben genellikle fotoğraf çekerim.
+Sundays are simple, but they are important to me.=Pazarlar sade ama benim için önemli.
+We are all busy during the week.=Hafta içi hepimiz yoğunuz.
+On Sunday, we have time to listen to each other.=Pazar günü birbirimizi dinlemeye vaktimiz olur.
+In the evening, we come home.=Akşam eve döneriz.
+My mother makes a warm soup.=Annem sıcak bir çorba yapar.
+We eat together at the big table.=Büyük masada birlikte yeriz.
+My father asks everyone a question.=Babam herkese bir soru sorar.
+What was the best part of your week?=Haftanın en güzel yanı neydi?
+My nephew always answers first.=İlk cevabı hep yeğenim verir.
+He says the park is the best.=En güzelinin park olduğunu söyler.
+My grandmother says the breakfast is the best.=Büyükannem en güzelinin kahvaltı olduğunu söyler.
+I think the best part is being together.=Bence en güzel yanı birlikte olmak.
+Later, my grandmother goes home.=Daha sonra büyükannem evine gider.
+My brother walks with her.=Erkek kardeşim ona eşlik eder.
+This is the only job that he does not forget.=Unutmadığı tek görev budur.
+What about your family?=Ya sizin aileniz?
+Who makes breakfast in your home?=Evinizde kahvaltıyı kim hazırlar?
+Do you have a special day together?=Birlikte özel bir gününüz var mı?
+Think about it and answer in English.=Düşünün ve İngilizce cevap verin.
+See you next time.=Görüşmek üzere.
+? Who makes the tea?|The father|The mother|The grandmother
+? How old is the nephew?|Five|Seven|Twelve
+? What does the brother say?|He has homework|He is tired|He is hungry
+? Where do they go in the afternoon?|To the park|To the market|To school
+> Describe a typical Sunday with your family.
+> Who do you talk to the most in your family?
+@3|My Flat, Room by Room|Günlük yaşam
+Hello again.=Tekrar merhaba.
+Today, come and visit my flat.=Bugün gelin, dairemi gezin.
+It is on the third floor of an old building.=Eski bir binanın üçüncü katında.
+There is no lift, so I use the stairs.=Asansör yok, merdiven kullanıyorum.
+When you open the door, you see a narrow hall.=Kapıyı açınca dar bir hol görürsünüz.
+On the left, there is the kitchen.=Solda mutfak var.
+The kitchen is small but bright.=Mutfak küçük ama aydınlık.
+There is a table near the window.=Pencerenin yanında bir masa var.
+I have breakfast there.=Kahvaltımı orada ederim.
+On the right, there is the living room.=Sağda oturma odası var.
+There is a sofa, a bookshelf and a lamp.=Bir kanepe, bir kitaplık ve bir lamba var.
+My books are everywhere.=Kitaplarım her yerde.
+Some are on the shelf, and some are under the table.=Bazıları rafta, bazıları masanın altında.
+The bedroom is at the end of the hall.=Yatak odası holün sonunda.
+It is quiet and a little cold in winter.=Sessiz ve kışın biraz soğuk.
+I keep a warm blanket on the bed.=Yatağın üstünde sıcak bir battaniye tutarım.
+There is also a small desk.=Bir de küçük bir çalışma masası var.
+This is where I study English.=İngilizceyi burada çalışırım.
+On the desk, there is a laptop, a notebook and a cup.=Masada bir dizüstü, bir defter ve bir fincan var.
+The cup is usually empty.=Fincan genellikle boştur.
+My favourite place is the balcony.=En sevdiğim yer balkon.
+In spring, I sit there in the evening.=İlkbaharda akşamları orada otururum.
+I can hear birds and children.=Kuşları ve çocukları duyabilirim.
+The flat is not big, but it feels like home.=Daire büyük değil ama yuva gibi.
+In the summer, I open all the windows.=Yazın bütün pencereleri açarım.
+The fresh air comes in from the street.=Sokaktan temiz hava girer.
+My neighbour is an old man with a white cat.=Komşum beyaz kedili yaşlı bir adam.
+Sometimes the cat visits my balcony.=Bazen kedi balkonuma gelir.
+It sleeps on my chair, and I cannot sit there.=Sandalyemde uyur, ben de oraya oturamam.
+I do not mind, because it is very sweet.=Aldırmam, çünkü çok tatlı.
+One day, I want a bigger flat with a study room.=Bir gün çalışma odası olan daha büyük bir ev istiyorum.
+For now, this small home is enough for me.=Şimdilik bu küçük ev bana yetiyor.
+Now, look around your own room.=Şimdi kendi odanıza bakın.
+What is on the left?=Solda ne var?
+What is next to the window?=Pencerenin yanında ne var?
+Describe it in English.=İngilizce betimleyin.
+Goodbye for now.=Şimdilik hoşça kalın.
+? Which floor is the flat on?|The third|The first|The fifth
+? Where is the kitchen?|On the left|On the right|At the end of the hall
+? Where does the speaker study?|At a small desk in the bedroom|In the kitchen|On the sofa
+? What is the favourite place?|The balcony|The living room|The hall
+> Describe your favourite room.
+> Where do you usually study, and why?
+@4|At the Weekend Market|Günlük yaşam
+Welcome to today's episode.=Bugünkü bölüme hoş geldiniz.
+Every Saturday, I go to the market in my street.=Her cumartesi sokağımdaki pazara giderim.
+It is loud, colourful and full of people.=Gürültülü, renkli ve kalabalıktır.
+First, I look at the vegetables.=Önce sebzelere bakarım.
+The tomatoes are red and the peppers are green.=Domatesler kırmızı, biberler yeşil.
+I always buy some onions and potatoes.=Hep biraz soğan ve patates alırım.
+Then I go to the fruit stall.=Sonra meyve tezgâhına giderim.
+The seller knows my name.=Satıcı adımı biliyor.
+He says, "Good morning, teacher!"="Günaydın hocam!" der.
+He gives me a piece of apple to taste.=Tatmam için bir dilim elma verir.
+It is sweet and fresh.=Tatlı ve tazedir.
+I buy one kilo of apples and some bananas.=Bir kilo elma ve biraz muz alırım.
+How much is it?=Ne kadar?
+It is usually not expensive.=Genellikle pahalı değildir.
+Next, I buy cheese, olives and eggs.=Sonra peynir, zeytin ve yumurta alırım.
+My bag gets very heavy.=Çantam çok ağırlaşır.
+On the way home, I stop at the bakery.=Eve dönerken fırına uğrarım.
+The bread is still warm.=Ekmek hâlâ sıcaktır.
+I cannot wait, so I eat a small piece.=Dayanamam, küçük bir parça yerim.
+At home, I wash the vegetables and put them in the fridge.=Evde sebzeleri yıkayıp buzdolabına koyarım.
+Then I cook lentil soup.=Sonra mercimek çorbası pişiririm.
+It is cheap, healthy and delicious.=Ucuz, sağlıklı ve lezzetli.
+Shopping at the market takes time, but I enjoy it.=Pazar alışverişi vakit alır ama keyif alırım.
+I talk to people, and I learn what is in season.=İnsanlarla konuşur, mevsiminde ne olduğunu öğrenirim.
+Sometimes I have a problem at the market.=Bazen pazarda bir sorun yaşarım.
+I want to buy everything, but I cannot carry it.=Her şeyi almak isterim ama taşıyamam.
+So now I write a shopping list before I leave.=Bu yüzden artık çıkmadan önce alışveriş listesi yazıyorum.
+I write the words in English.=Kelimeleri İngilizce yazarım.
+Onions, rice, milk, butter and lemons.=Soğan, pirinç, süt, tereyağı ve limon.
+When I forget a word, I check it at home.=Bir kelimeyi unutursam evde bakarım.
+It is a very easy way to practise.=Alıştırma yapmanın çok kolay bir yolu.
+You can try it this week, too.=Siz de bu hafta deneyebilirsiniz.
+Do you go to a market or a supermarket?=Pazara mı gidersiniz, markete mi?
+What do you usually buy?=Genellikle ne alırsınız?
+Practise your answer now.=Cevabınızı şimdi çalışın.
+Bye for today.=Bugünlük hoşça kalın.
+? When does the speaker go to the market?|On Saturday|On Sunday|On Friday
+? What does the fruit seller give?|A piece of apple|A banana|A cup of tea
+? Where does the speaker stop on the way home?|At the bakery|At the pharmacy|At the café
+? What does the speaker cook?|Lentil soup|Fish|A cake
+> What do you usually buy at the market?
+> Describe a food you can cook.
+@5|My Morning Routine|Kişisel gelişim
+Good morning, or good evening, wherever you are.=Nerede olursanız olun, günaydın ya da iyi akşamlar.
+Today's topic is routines.=Bugünün konusu rutinler.
+I used to hate mornings.=Eskiden sabahlardan nefret ederdim.
+Now I try to start my day calmly.=Artık güne sakin başlamaya çalışıyorum.
+My alarm rings at half past six.=Alarmım altı buçukta çalar.
+I do not look at my phone immediately.=Telefonuma hemen bakmam.
+First, I drink a glass of water.=Önce bir bardak su içerim.
+Then I open the window and stretch for five minutes.=Sonra pencereyi açıp beş dakika esnerim.
+After that, I take a shower and get dressed.=Ardından duş alıp giyinirim.
+Breakfast is simple: bread, cheese and tea.=Kahvaltı sade: ekmek, peynir ve çay.
+While I eat, I listen to English.=Yerken İngilizce dinlerim.
+I do not understand every word.=Her kelimeyi anlamam.
+That is completely normal.=Bu tamamen normal.
+I try to catch the main idea.=Ana fikri yakalamaya çalışırım.
+I leave home at half past seven.=Yedi buçukta evden çıkarım.
+The bus is often crowded.=Otobüs sık sık kalabalık olur.
+On the bus, I review ten words.=Otobüste on kelime tekrar ederim.
+I look at the picture and say the word quietly.=Resme bakıp kelimeyi sessizce söylerim.
+Ten words take only a few minutes.=On kelime yalnızca birkaç dakika sürer.
+But after one month, that is three hundred words.=Ama bir ayda üç yüz kelime eder.
+Small steps are powerful when you repeat them.=Küçük adımlar tekrarlandığında güçlüdür.
+You do not need a perfect routine.=Kusursuz bir rutine ihtiyacınız yok.
+You need a routine that you can actually follow.=Gerçekten uygulayabileceğiniz bir rutine ihtiyacınız var.
+At the weekend, my routine is different.=Hafta sonu düzenim farklıdır.
+I get up later and I do not hurry.=Daha geç kalkarım ve acele etmem.
+I make a bigger breakfast and call a friend.=Daha zengin bir kahvaltı hazırlayıp bir arkadaşımı ararım.
+However, I still review my ten words.=Ama on kelimemi yine tekrar ederim.
+If I miss one day, I do not feel guilty.=Bir günü kaçırırsam suçluluk duymam.
+I simply start again the next morning.=Ertesi sabah yeniden başlarım.
+A good routine should help you, not punish you.=İyi bir düzen size yardım etmeli, sizi cezalandırmamalı.
+So, what time do you wake up?=Peki, saat kaçta uyanıyorsunuz?
+What is the first thing you do?=İlk yaptığınız şey ne?
+When can you review your words?=Kelimelerinizi ne zaman tekrar edebilirsiniz?
+Answer in full sentences.=Tam cümlelerle cevaplayın.
+Have a good day.=İyi günler.
+? What time does the alarm ring?|6:30|7:30|6:00
+? What does the speaker do first?|Drinks water|Checks the phone|Takes a shower
+? What does the speaker do on the bus?|Reviews ten words|Sleeps|Calls a friend
+? What kind of routine do you need?|One you can follow|A perfect one|A very long one
+> Describe your morning routine.
+> What small habit would you like to start?
+@6|A Cold, a Coat and a Pharmacy|Günlük yaşam
+Hello and welcome.=Merhaba, hoş geldiniz.
+Last winter, I learned a simple lesson.=Geçen kış basit bir ders aldım.
+It was a sunny morning, so I did not take my coat.=Güneşli bir sabahtı, paltomu almadım.
+I wore only a thin sweater.=Sadece ince bir kazak giymiştim.
+In the afternoon, the weather changed.=Öğleden sonra hava değişti.
+It started to rain, and the wind was very cold.=Yağmur başladı, rüzgâr buz gibiydi.
+I waited for the bus for twenty minutes.=Yirmi dakika otobüs bekledim.
+That night, I did not feel well.=O gece iyi hissetmedim.
+I had a headache and a sore throat.=Başım ve boğazım ağrıyordu.
+In the morning, I also had a fever.=Sabah ateşim de vardı.
+I called the school and said I was ill.=Okulu arayıp hasta olduğumu söyledim.
+Then I went to the pharmacy near my home.=Sonra evimin yakınındaki eczaneye gittim.
+The pharmacist asked, "What seems to be the problem?"=Eczacı "Şikâyetiniz nedir?" diye sordu.
+I said, "I have a cold and my throat hurts."="Üşüttüm, boğazım ağrıyor" dedim.
+She asked if I was allergic to anything.=Bir şeye alerjim olup olmadığını sordu.
+I told her I was not.=Olmadığını söyledim.
+She gave me some medicine and some advice.=Bana ilaç ve tavsiye verdi.
+"Drink warm liquids and rest," she said.="Sıcak şeyler için ve dinlenin" dedi.
+"If the fever does not go down, see a doctor."="Ateş düşmezse doktora görünün."
+I stayed in bed for two days.=İki gün yatakta kaldım.
+I slept, drank soup and watched films.=Uyudum, çorba içtim, film izledim.
+By the third day, I was much better.=Üçüncü gün çok daha iyiydim.
+Now I always check the weather before I leave.=Artık çıkmadan hava durumuna hep bakıyorum.
+And I keep a small umbrella in my bag.=Çantamda da küçük bir şemsiye tutuyorum.
+My students sent me a card while I was at home.=Ben evdeyken öğrencilerim bana kart gönderdi.
+It said, "Get well soon, teacher!"=Kartta "Çabuk iyileşin öğretmenim!" yazıyordu.
+There was a picture of me with a very red nose.=Kırmızı burunlu bir resmim vardı.
+I laughed, and then I coughed for a long time.=Güldüm, sonra uzun süre öksürdüm.
+I still keep that card on my desk.=O kartı hâlâ masamda saklıyorum.
+What do you do when you have a cold?=Üşüttüğünüzde ne yaparsınız?
+Do you go to a doctor or wait at home?=Doktora mı gidersiniz, evde mi beklersiniz?
+Tell me in English.=Bana İngilizce anlatın.
+Stay healthy.=Sağlıkla kalın.
+? Why did the speaker not take a coat?|It was a sunny morning|The coat was wet|The bus was warm
+? Which symptom came in the morning?|A fever|A broken arm|A toothache
+? What did the pharmacist advise?|Warm liquids and rest|Cold water and sport|Going to work
+? How long did the speaker stay in bed?|Two days|One week|One hour
+> Describe the last time you were ill.
+> What advice would you give a friend with a cold?
+@7|My First Lesson of the Week|Öğretmenlik
+Hi, and thanks for joining.=Merhaba, katıldığınız için teşekkürler.
+This is the end of our first week.=İlk haftamızın sonuna geldik.
+Today I want to take you into my classroom.=Bugün sizi sınıfıma götürmek istiyorum.
+On Monday, my first lesson starts at half past eight.=Pazartesi ilk dersim sekiz buçukta başlar.
+The students are still a bit sleepy.=Öğrenciler hâlâ biraz uykuludur.
+So I do not start with the textbook.=Bu yüzden ders kitabıyla başlamam.
+I start with a question.=Bir soruyla başlarım.
+Last week the question was, "Why is the sky blue?"=Geçen haftanın sorusu "Gökyüzü neden mavi?" idi.
+At first, nobody answered.=Önce kimse cevap vermedi.
+I waited for a few seconds.=Birkaç saniye bekledim.
+Then a boy at the back raised his hand.=Sonra arkadan bir çocuk parmak kaldırdı.
+He said, "Maybe the sea paints it."="Belki deniz boyuyordur" dedi.
+Some children laughed, but I did not.=Bazı çocuklar güldü ama ben gülmedim.
+I said, "That is an interesting idea. How can we check it?"="İlginç bir fikir. Nasıl kontrol ederiz?" dedim.
+A girl said, "Some cities have no sea, but the sky is blue."=Bir kız "Denizi olmayan şehirlerde de gök mavi" dedi.
+Suddenly, everyone wanted to talk.=Birden herkes konuşmak istedi.
+We wrote their ideas on the board.=Fikirlerini tahtaya yazdık.
+Then we did a small experiment with a glass of water and a torch.=Sonra bir bardak su ve fenerle küçük bir deney yaptık.
+The students worked in groups of four.=Öğrenciler dörderli gruplarla çalıştı.
+At the end, each group explained the result in two sentences.=Sonunda her grup sonucu iki cümleyle anlattı.
+Not every explanation was correct.=Her açıklama doğru değildi.
+But every student was thinking.=Ama her öğrenci düşünüyordu.
+That is the best part of my job.=İşimin en güzel yanı bu.
+This week, you also asked questions and made mistakes.=Bu hafta siz de sorular sordunuz, hatalar yaptınız.
+That is exactly how we learn.=Tam da böyle öğreniriz.
+After the lesson, the quiet boy came to my desk.=Dersten sonra sessiz çocuk masama geldi.
+He wanted to know why sunsets are red.=Gün batımının neden kırmızı olduğunu öğrenmek istiyordu.
+I did not give him the answer immediately.=Cevabı hemen vermedim.
+I asked him to watch the sky that evening.=O akşam gökyüzünü izlemesini istedim.
+The next day, he had three new ideas.=Ertesi gün üç yeni fikri vardı.
+Which question would you ask your class?=Sınıfınıza hangi soruyu sorardınız?
+Say it now.=Şimdi söyleyin.
+See you in week two.=İkinci haftada görüşürüz.
+? How does the speaker start the lesson?|With a question|With the textbook|With a test
+? What did the boy say?|Maybe the sea paints it|The sun is blue|I do not care
+? How many students were in each group?|Four|Two|Six
+? What is the best part of the job?|Every student is thinking|Long holidays|Quiet classes
+> Describe how you usually start a lesson or a day.
+> Tell me about a question a child asked you.
+@8|Shopping for a Conference Jacket|Günlük yaşam
+Hello everyone.=Herkese merhaba.
+Yesterday I went shopping for a jacket.=Dün ceket almaya gittim.
+I need something smart for a conference.=Konferans için şık bir şeye ihtiyacım var.
+Usually, I wear comfortable clothes.=Genelde rahat giysiler giyerim.
+So shopping for formal clothes is not easy for me.=Bu yüzden resmî giysi almak benim için kolay değil.
+The first shop was too expensive.=İlk mağaza çok pahalıydı.
+One jacket cost more than my monthly food.=Bir ceket aylık yemek masrafımdan pahalıydı.
+I smiled politely and left.=Kibarca gülümseyip çıktım.
+In the second shop, an assistant came to help me.=İkinci mağazada bir görevli yardıma geldi.
+"Are you looking for anything special?" he asked.="Özel bir şey mi arıyorsunuz?" diye sordu.
+I explained that I needed a jacket for a presentation.=Sunum için ceket gerektiğini anlattım.
+He showed me a dark blue one.=Bana lacivert bir tane gösterdi.
+I asked, "Can I try it on?"="Deneyebilir miyim?" dedim.
+The fitting room was at the back.=Kabin arkadaydı.
+The jacket looked nice, but the sleeves were too long.=Ceket güzel durdu ama kolları uzundu.
+I asked for a smaller size.=Bir küçük beden istedim.
+The smaller one fitted much better.=Küçük olan çok daha iyi oldu.
+Then I asked about the price.=Sonra fiyatı sordum.
+It was still a little high.=Hâlâ biraz yüksekti.
+"Is there any discount?" I asked.="İndirim var mı?" dedim.
+There was a twenty percent discount that week.=O hafta yüzde yirmi indirim vardı.
+I paid by card and kept the receipt.=Kartla ödeyip fişi sakladım.
+The assistant said I could return it within two weeks.=Görevli iki hafta içinde iade edebileceğimi söyledi.
+When I got home, I tried it again.=Eve gelince tekrar denedim.
+I stood in front of the mirror and practised my presentation.=Aynanın karşısında sunumumu prova ettim.
+"Good morning. My name is Deniz."="Günaydın. Adım Deniz."
+The jacket helped me feel a bit more confident.=Ceket biraz daha özgüvenli hissettirdi.
+I also bought a pair of black shoes.=Bir çift siyah ayakkabı da aldım.
+They were comfortable, so I can stand for a long time.=Rahattı, böylece uzun süre ayakta durabilirim.
+This is important, because I will stand next to my poster.=Bu önemli, çünkü posterimin yanında ayakta duracağım.
+My friend says the colour suits me.=Arkadaşım rengin bana yakıştığını söylüyor.
+What do you wear for important days?=Önemli günlerde ne giyersiniz?
+Do you like shopping?=Alışverişi sever misiniz?
+Give two reasons for your answer.=Cevabınız için iki sebep söyleyin.
+Until tomorrow.=Yarına kadar.
+? Why did the speaker need a jacket?|For a conference|For a wedding|For winter
+? What was wrong with the first jacket in shop two?|The sleeves were too long|The colour was wrong|It was torn
+? How big was the discount?|Twenty percent|Fifty percent|Ten percent
+? How long could the speaker return it?|Within two weeks|Within one month|Never
+> Act out buying something: ask for a size and a discount.
+> What clothes make you feel confident?
+@9|The Wrong Bus|Seyahat
+Welcome back to the show.=Programa tekrar hoş geldiniz.
+Have you ever taken the wrong bus?=Hiç yanlış otobüse bindiniz mi?
+I have, and it was a long day.=Ben bindim, uzun bir gündü.
+I was in a new city for a teacher training course.=Öğretmen eğitimi için yeni bir şehirdeydim.
+The course started at nine o'clock.=Eğitim dokuzda başlıyordu.
+I left the hotel at eight.=Otelden sekizde çıktım.
+At the bus stop, I saw bus number twelve.=Durakta on iki numaralı otobüsü gördüm.
+I was sure it was the right one.=Doğru otobüs olduğundan emindim.
+I did not ask anybody.=Kimseye sormadım.
+That was my mistake.=Hatam buydu.
+After fifteen minutes, the streets looked strange.=On beş dakika sonra sokaklar tuhaf görünmeye başladı.
+There were fewer buildings and more fields.=Bina azaldı, tarla çoğaldı.
+I finally asked the driver, "Does this bus go to the university?"=Sonunda şoföre "Bu otobüs üniversiteye gider mi?" diye sordum.
+He shook his head and said, "You need number twelve B."=Başını salladı ve "12B gerekiyor" dedi.
+"Get off at the next stop and cross the road."="Sonraki durakta inip karşıya geçin."
+I got off, crossed the road and waited.=İndim, karşıya geçtim ve bekledim.
+The next bus did not come for twenty minutes.=Sonraki otobüs yirmi dakika gelmedi.
+An old woman at the stop started talking to me.=Duraktaki yaşlı bir kadın benimle konuşmaya başladı.
+She told me that everyone makes this mistake.=Herkesin bu hatayı yaptığını söyledi.
+She even walked with me to the university gate.=Hatta üniversite kapısına kadar benimle yürüdü.
+I arrived forty minutes late.=Kırk dakika geç vardım.
+I was embarrassed, but the trainer just smiled.=Utandım ama eğitmen sadece gülümsedi.
+Since then, I always check the direction.=O günden beri yönü hep kontrol ediyorum.
+And I am not afraid to ask.=Sormaktan da çekinmiyorum.
+A simple question can save an hour.=Basit bir soru bir saat kazandırabilir.
+On the way back, I did everything differently.=Dönüşte her şeyi farklı yaptım.
+I checked the number and the name of the last stop.=Numarayı ve son durağın adını kontrol ettim.
+I asked the driver before I paid.=Ödemeden önce şoföre sordum.
+"Is this the right bus for the city centre?"="Şehir merkezine giden doğru otobüs bu mu?"
+He said yes, and I finally relaxed.=Evet dedi ve sonunda rahatladım.
+How do you travel to work?=İşe nasıl gidiyorsunuz?
+What would you say if you were lost?=Kaybolsanız ne derdiniz?
+Practise asking for directions now.=Şimdi yol sorma çalışın.
+Safe travels.=İyi yolculuklar.
+? Why was the speaker in the city?|For a training course|For a holiday|To visit family
+? Which bus did the speaker need?|12B|12|21
+? Who walked with the speaker?|An old woman|The driver|The trainer
+? How late was the speaker?|40 minutes|15 minutes|2 hours
+> Tell a story about a time you got lost.
+> Explain how to get from your home to your school.
+@10|Where Does the Time Go?|Kişisel gelişim
+Hello, listeners.=Merhaba dinleyiciler.
+Many people tell me, "I have no time to study."=Pek çok kişi "Çalışmaya vaktim yok" diyor.
+I understand, because I used to say the same thing.=Anlıyorum, eskiden ben de aynısını derdim.
+So one week, I wrote down how I spent my time.=Bir hafta zamanımı nasıl harcadığımı yazdım.
+I noted the hour I woke up and the hour I went to bed.=Uyandığım ve yattığım saati not ettim.
+I wrote down my lessons, meals and journeys.=Derslerimi, öğünlerimi ve yolculuklarımı yazdım.
+The result surprised me.=Sonuç beni şaşırttı.
+I spent almost two hours a day on my phone.=Günde neredeyse iki saati telefonda geçiriyordum.
+Most of that time was short videos.=Çoğu kısa videoydu.
+I did not even remember them the next day.=Ertesi gün hatırlamıyordum bile.
+I did not want to delete everything.=Her şeyi silmek istemedim.
+Instead, I made a small plan.=Bunun yerine küçük bir plan yaptım.
+From nine until ten in the evening, my phone stays in the hall.=Akşam dokuzdan ona telefon holde kalır.
+During that hour, I study English.=O saatte İngilizce çalışırım.
+I begin with yesterday's words.=Dünkü kelimelerle başlarım.
+Then I learn something new.=Sonra yeni bir şey öğrenirim.
+Finally, I speak for a few minutes.=Son olarak birkaç dakika konuşurum.
+Some days are harder than others.=Bazı günler diğerlerinden zordur.
+On a busy day, I study for only twenty minutes.=Yoğun günde yalnızca yirmi dakika çalışırım.
+That is still much better than nothing.=Bu yine de hiçten çok iyidir.
+The important thing is not to break the chain.=Önemli olan zinciri kırmamak.
+After a few weeks, the habit feels normal.=Birkaç hafta sonra alışkanlık normal gelir.
+I also told a friend about my plan.=Planımı bir arkadaşıma da anlattım.
+Every Sunday, she asks me how many days I studied.=Her pazar kaç gün çalıştığımı soruyor.
+When someone is waiting for your answer, it is harder to give up.=Biri cevabınızı beklerken vazgeçmek daha zordur.
+Now she has started her own plan.=Artık o da kendi planına başladı.
+We practise together on Fridays.=Cuma günleri birlikte çalışıyoruz.
+Try this experiment tonight.=Bu akşam bu deneyi yapın.
+How much time did you spend on your phone yesterday?=Dün telefonda ne kadar vakit geçirdiniz?
+When is your best hour for study?=Çalışmak için en iyi saatiniz hangisi?
+Make a plan and say it aloud.=Plan yapın ve yüksek sesle söyleyin.
+Start with "I am going to".="I am going to" ile başlayın.
+Good luck.=Bol şans.
+? What did the speaker write down for a week?|How time was spent|New recipes|Student marks
+? How long on the phone each day?|Almost two hours|Ten minutes|Five hours
+? Where is the phone from nine to ten?|In the hall|In the bed|At school
+? What does the speaker do on a busy day?|Studies for twenty minutes|Does nothing|Studies two hours
+> What wastes your time, and what will you change?
+> Describe your ideal study hour.

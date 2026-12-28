@@ -1,0 +1,405 @@
+@16
+P I think (that) + cümle|Bence ...|Görüş bildirme|I think + özne + fiil|C S X|Görüş
+I think/this method/works well.=Bence bu yöntem işe yarıyor.
+I think/homework/should be short.=Bence ödev kısa olmalı.
+I think/he/is right.=Bence haklı.
+I think/we/need more time.=Bence daha çok zamana ihtiyacımız var.
+I think/the film/was too long.=Bence film fazla uzundu.
+N I don't think it is a good idea.=Bence iyi bir fikir değil.
+Q Do you think it will work?=Sence işe yarar mı?
+P In my opinion, ...|Bana göre ...|Resmî görüş|In my opinion, + cümle|C S X|Görüş
+In my opinion,/practice/is essential.=Bana göre pratik şart.
+In my opinion,/small classes/are better.=Bence küçük sınıflar daha iyi.
+In my opinion,/teachers/need support.=Bence öğretmenlerin desteğe ihtiyacı var.
+In my view,/the poster/is very clear.=Bence poster çok net.
+From my point of view,/the test/is unfair.=Benim açımdan sınav adil değil.
+N In my opinion, it isn't necessary.=Bence gerekli değil.
+Q What is your opinion?=Senin görüşün ne?
+P I agree with + kişi/fikir|...-e katılıyorum|Katılma|I agree with + isim|S V X|Tartışma
+I/agree with/you.=Sana katılıyorum.
+I/agree with/that point.=O noktaya katılıyorum.
+We/agree with/the authors.=Yazarlara katılıyoruz.
+I/totally agree with/this idea.=Bu fikre tamamen katılıyorum.
+I/partly agree with/her.=Ona kısmen katılıyorum.
+N I don't agree with that.=Buna katılmıyorum.
+Q Do you agree with me?=Bana katılıyor musun?
+P I see your point, but ...|Seni anlıyorum ama ...|Kibar karşı çıkma|I see your point, but + cümle|C S X|Tartışma
+I see your point, but/I/have a different view.=Anlıyorum ama benim görüşüm farklı.
+I see your point, but/it/is expensive.=Anlıyorum ama pahalı.
+That's true, but/not everyone/has a computer.=Doğru ama herkesin bilgisayarı yok.
+You may be right, but/we/need evidence.=Haklı olabilirsin ama kanıt lazım.
+I understand, but/the time/is limited.=Anlıyorum ama süre kısıtlı.
+N I see your point, but I'm not convinced.=Anlıyorum ama ikna olmadım.
+Q Do you see my point?=Ne demek istediğimi anlıyor musun?
+P I prefer + X + to + Y|X'i Y'ye tercih ederim|Tercih karşılaştırma|I prefer X to Y|S V X|Tercih
+I/prefer/speaking to writing.=Konuşmayı yazmaya tercih ederim.
+I/prefer/tea to coffee.=Çayı kahveye tercih ederim.
+We/prefer/group work to lectures.=Grup çalışmasını düz anlatıma tercih ederiz.
+She/prefers/mornings to evenings.=Sabahı akşama tercih eder.
+They/prefer/videos to long texts.=Videoyu uzun metne tercih ederler.
+N I don't prefer one to the other.=Birini diğerine tercih etmiyorum.
+Q Do you prefer books or films?=Kitap mı film mi tercih edersin?
+P X is more + sıfat + than Y|X, Y'den daha ...|Uzun sıfatla karşılaştırma|X is more + sıfat + than Y|S V X|Karşılaştırma
+This task/is/more interesting than the last one.=Bu görev öncekinden daha ilginç.
+Listening/is/more difficult than reading.=Dinleme okumadan daha zor.
+Practice/is/more important than talent.=Pratik yetenekten önemli.
+The new app/is/more useful than the old one.=Yeni uygulama eskisinden yararlı.
+Online lessons/are/more flexible than classroom ones.=Çevrim içi dersler daha esnek.
+N This is not more expensive than the other.=Bu diğerinden pahalı değil.
+Q Is English more difficult than Turkish?=İngilizce Türkçeden zor mu?
+P X is not as + sıfat + as Y|X, Y kadar ... değil|Eşitsizlik|not as + sıfat + as|S V X|Karşılaştırma
+This exam/is not/as hard as I expected.=Sınav beklediğim kadar zor değil.
+My accent/is not/as clear as hers.=Aksanım onunki kadar net değil.
+The second film/is not/as good as the first.=İkinci film ilki kadar iyi değil.
+Reading/is not/as tiring as listening.=Okuma dinleme kadar yorucu değil.
+The room/is not/as big as ours.=Oda bizimki kadar büyük değil.
+N Grammar is not as scary as people think.=Dil bilgisi sanıldığı kadar korkutucu değil.
+Q Is it as easy as it looks?=Göründüğü kadar kolay mı?
+P The reason is that ...|Sebebi şu ki ...|Gerekçe sunma|The reason is that + cümle|S V X|Gerekçe
+The reason/is that/we learn by doing.=Sebebi, yaparak öğrenmemiz.
+The reason/is that/time is short.=Sebebi zamanın kısa olması.
+One reason/is that/students are different.=Bir sebebi öğrencilerin farklı olması.
+The main reason/is that/it saves time.=Ana sebep zaman kazandırması.
+Another reason/is that/it is free.=Diğer sebep ücretsiz olması.
+N The reason is not that they are lazy.=Sebep tembel olmaları değil.
+Q Why do you think so?=Neden öyle düşünüyorsun?
+P It depends on + isim|...-e bağlı|Koşullu cevap|It depends on + isim|S V X|Görüş
+It/depends on/the student.=Öğrenciye bağlı.
+It/depends on/the situation.=Duruma bağlı.
+It/depends on/how you use it.=Nasıl kullandığına bağlı.
+The answer/depends on/the data.=Cevap veriye bağlı.
+Success/depends on/regular practice.=Başarı düzenli pratiğe bağlı.
+N It doesn't depend on age.=Yaşa bağlı değil.
+Q Does it depend on the weather?=Hava durumuna mı bağlı?
+P For example, ... / such as ...|Örneğin ...|Örnek verme|..., such as + örnek|S V X|Gerekçe
+I/like outdoor activities,/such as hiking.=Doğa yürüyüşü gibi açık hava etkinliklerini severim.
+We/use digital tools,/such as quiz apps.=Sınav uygulamaları gibi dijital araçlar kullanırız.
+Some skills/are hard,/for example listening.=Bazı beceriler zor, örneğin dinleme.
+She/reads many things,/such as articles and novels.=Makale ve roman gibi pek çok şey okur.
+There/are risks,/such as false information.=Yanlış bilgi gibi riskler var.
+N Not everything is easy, for example pronunciation.=Her şey kolay değil, örneğin telaffuz.
+Q Can you give an example?=Örnek verebilir misin?
+@17
+P I'm having trouble + fiil-ing|...-mekte zorlanıyorum|Güçlük bildirme|I'm having trouble + fiil-ing|S V X|Sorun
+I'm/having trouble/understanding the speaker.=Konuşmacıyı anlamakta zorlanıyorum.
+I'm/having trouble/logging in.=Giriş yapmakta zorlanıyorum.
+We're/having trouble/connecting to the internet.=İnternete bağlanamıyoruz.
+She's/having trouble/sleeping.=Uyumakta zorlanıyor.
+He's/having trouble/opening the file.=Dosyayı açamıyor.
+N I'm not having any trouble.=Hiç sorun yaşamıyorum.
+Q Are you having trouble with something?=Bir şeyde zorlanıyor musun?
+P Why don't we + fiil?|Neden ... -miyoruz?|Öneri sunma|Why don't we + yalın fiil|C V X|Öneri
+Why don't we/try/another way?=Neden başka yol denemiyoruz?
+Why don't we/ask/a colleague?=Bir meslektaşa sorsak?
+Why don't we/start/again?=Baştan başlasak?
+Why don't we/take/a break?=Ara versek?
+Why don't we/check/the instructions?=Yönergelere baksak?
+N I don't see why we don't try it.=Neden denemiyoruz anlamıyorum.
+Q Why don't you call them?=Neden onları aramıyorsun?
+P How about + fiil-ing?|... -meye ne dersin?|Alternatif önerme|How about + fiil-ing / isim|C V X|Öneri
+How about/meeting/on Friday instead?=Onun yerine cuma buluşsak?
+How about/using/a different word?=Başka kelime kullansak?
+How about/making/a list?=Liste yapmaya ne dersin?
+How about/asking/the organisers?=Düzenleyicilere sorsak?
+How about/a cup of/tea first?=Önce bir çaya ne dersin?
+N How about not using phones today?=Bugün telefonsuz olsak?
+Q How about you?=Ya sen?
+P What if we + V2?|Ya ...-sak?|Varsayımsal öneri|What if we + V2|C S X|Öneri
+What if we/changed/the order?=Ya sırayı değiştirsek?
+What if we/used/pictures instead?=Ya görsel kullansak?
+What if we/asked/for more time?=Ya ek süre istesek?
+What if we/worked/in smaller groups?=Ya küçük gruplarla çalışsak?
+What if we/recorded/the session?=Ya oturumu kaydetsek?
+N What if it doesn't work?=Ya işe yaramazsa?
+Q What if something goes wrong?=Ya bir şeyler ters giderse?
+P We need to find a way to + fiil|...-menin bir yolunu bulmalıyız|Çözüm arama|We need to find a way to + fiil|S V X|Sorun
+We/need to find a way to/save time.=Zaman kazanmanın bir yolunu bulmalıyız.
+We/need to find a way to/include everyone.=Herkesi katmanın yolunu bulmalıyız.
+I/need to find a way to/remember new words.=Kelimeleri hatırlamanın yolunu bulmalıyım.
+They/need to find a way to/reduce costs.=Maliyeti düşürmenin yolunu bulmalılar.
+She/needs to find a way to/relax.=Rahatlamanın bir yolunu bulmalı.
+N We haven't found a way to fix it yet.=Henüz çözmenin yolunu bulamadık.
+Q Can you find a way to help?=Yardım etmenin bir yolunu bulabilir misin?
+P If I were you, I would + fiil|Yerinde olsam ...-rdim|Tavsiye|If I were you, I would + fiil|C S V|Tavsiye
+If I were you,/I would/talk to the teacher.=Yerinde olsam öğretmenle konuşurdum.
+If I were you,/I would/sleep on it.=Yerinde olsam bir gece düşünürdüm.
+If I were you,/I would/save a copy.=Yerinde olsam bir kopya kaydederdim.
+If I were you,/I would/apply early.=Yerinde olsam erken başvururdum.
+If I were you,/I would/practise aloud.=Yerinde olsam sesli prova yapardım.
+N If I were you, I wouldn't worry.=Yerinde olsam endişelenmezdim.
+Q What would you do if you were me?=Benim yerimde olsan ne yapardın?
+P It might be better to + fiil|...-mek daha iyi olabilir|Yumuşak öneri|It might be better to + fiil|C V X|Öneri
+It might be better to/wait/until tomorrow.=Yarına kadar beklemek daha iyi olabilir.
+It might be better to/send/an email.=E-posta göndermek daha iyi olabilir.
+It might be better to/start/with easy texts.=Kolay metinlerle başlamak daha iyi olabilir.
+It might be better to/ask/for help.=Yardım istemek daha iyi olabilir.
+It might be better to/write/it down first.=Önce yazmak daha iyi olabilir.
+N It might be better not to promise anything.=Söz vermemek daha iyi olabilir.
+Q Would it be better to cancel?=İptal etmek daha mı iyi?
+P Have you tried + fiil-ing?|...-meyi denedin mi?|Çözüm önerme|Have you tried + fiil-ing|C V X|Öneri
+Have you tried/restarting/the computer?=Bilgisayarı yeniden başlatmayı denedin mi?
+Have you tried/listening/more slowly?=Daha yavaş dinlemeyi denedin mi?
+Have you tried/using/flashcards?=Kelime kartı denedin mi?
+Have you tried/speaking/to the manager?=Müdürle konuşmayı denedin mi?
+Have you tried/changing/the battery?=Pili değiştirmeyi denedin mi?
+N I haven't tried that yet.=Onu henüz denemedim.
+Q Have you tried turning it off and on?=Kapatıp açmayı denedin mi?
+P So the problem is + isim/that ...|Yani sorun ...|Sorunu netleştirme|So the problem is + X|S V X|Sorun
+So the problem/is/the time difference.=Yani sorun saat farkı.
+So the problem/is/that the file is too big.=Yani sorun dosyanın büyük olması.
+So the issue/is/a lack of practice.=Yani mesele pratik eksikliği.
+So the question/is/how we measure it.=Yani soru bunu nasıl ölçeceğimiz.
+So the challenge/is/keeping students engaged.=Yani zorluk ilgiyi canlı tutmak.
+N The problem isn't the tool.=Sorun araç değil.
+Q So what exactly is the problem?=Peki sorun tam olarak ne?
+P That sounds like a good + isim|Kulağa iyi bir ... gibi geliyor|Öneriyi olumlu karşılama|That sounds like a + sıfat + isim|S V X|Tartışma
+That sounds like/a good idea./Let's try it.=İyi fikir gibi, deneyelim.
+That/sounds like/a fair plan. I agree.=Adil bir plan, katılıyorum.
+That sounds like/a real challenge./How can I help?=Zor iş, nasıl yardım edebilirim?
+That sounds like/a useful tool./Is it free?=Yararlı araç gibi, ücretsiz mi?
+That/sounds like/a busy week. Take care.=Yoğun bir hafta, kendine iyi bak.
+N That doesn't sound like a solution.=Bu çözüm gibi gelmiyor.
+Q Does that sound like a good plan?=İyi bir plan gibi mi?
+@18
+P I'm so + sıfat + that ...|O kadar ... ki ...|Yoğun duygu|I'm so + sıfat + that + cümle|S V X|Duygu
+I'm/so happy/that you came.=Geldiğine çok sevindim.
+I'm/so tired/that I can't think.=O kadar yorgunum ki düşünemiyorum.
+I'm/so excited/that I can't sleep.=O kadar heyecanlıyım ki uyuyamıyorum.
+She was/so nervous/that she forgot her notes.=O kadar gergindi ki notlarını unuttu.
+We are/so proud/that you did it.=Başardığın için çok gururluyuz.
+N I'm not so sure that it's true.=Doğru olduğundan pek emin değilim.
+Q Why are you so worried?=Neden bu kadar endişelisin?
+P I'm worried about + isim/-ing|...-den endişeliyim|Kaygı paylaşma|I'm worried about + isim/-ing|S V X|Duygu
+I'm/worried about/my accent.=Aksanım için endişeliyim.
+I'm/worried about/forgetting words.=Kelimeleri unutmaktan endişeliyim.
+We're/worried about/the deadline.=Son tarih bizi endişelendiriyor.
+She's/worried about/her exam.=Sınavı için endişeli.
+He's/worried about/speaking in public.=Topluluk önünde konuşmaktan endişeli.
+N I'm not worried about the flight.=Uçuş için endişeli değilim.
+Q Are you worried about something?=Bir şeye mi endişeleniyorsun?
+P It makes me + sıfat|Bu beni ... yapıyor|Duygunun sebebi|It makes me + sıfat|S V X|Duygu
+Music/makes me/relaxed.=Müzik beni rahatlatır.
+Crowds/make me/nervous.=Kalabalık beni gerer.
+Your message/made me/happy.=Mesajın beni mutlu etti.
+Long meetings/make me/tired.=Uzun toplantılar beni yorar.
+Success/makes students/confident.=Başarı öğrencilere güven verir.
+N It doesn't make me angry.=Beni kızdırmıyor.
+Q What makes you happy?=Seni ne mutlu eder?
+P I wish I could + fiil|Keşke ...-ebilsem|Dilek|I wish I could + fiil|S V X|Dilek
+I wish/I could/speak fluently.=Keşke akıcı konuşabilsem.
+I wish/I could/sleep more.=Keşke daha çok uyuyabilsem.
+I wish/I could/come with you.=Keşke seninle gelebilsem.
+She wishes/she could/play the piano.=Keşke piyano çalabilseydim diyor.
+We wish/we could/stay longer.=Keşke daha uzun kalabilsek.
+N I wish I didn't feel so shy.=Keşke bu kadar utanmasam.
+Q What do you wish you could do?=Neyi yapabilmeyi isterdin?
+P Don't worry about + isim/-ing|...-i dert etme|Rahatlatma|Don't worry about + X|C V X|Destek
+Don't worry/about/small mistakes.=Küçük hataları dert etme.
+Don't worry/about/your accent.=Aksanını dert etme.
+Don't worry/about/being slow.=Yavaş olmayı dert etme.
+Don't worry/about/the test.=Testi dert etme.
+Don't worry/about/me.=Beni merak etme.
+N I can't stop worrying about it.=Düşünmeden edemiyorum.
+Q Do you worry about your health?=Sağlığın için endişelenir misin?
+P I'm proud of + isim/-ing|...-le gurur duyuyorum|Gurur ifade etme|I'm proud of + X|S V X|Duygu
+I'm/proud of/you.=Seninle gurur duyuyorum.
+I'm/proud of/my students.=Öğrencilerimle gurur duyuyorum.
+I'm/proud of/finishing the course.=Kursu bitirdiğim için gururluyum.
+We're/proud of/our school.=Okulumuzla gurur duyuyoruz.
+She's/proud of/her research.=Araştırmasıyla gurur duyuyor.
+N I'm not proud of what I said.=Söylediğimle gurur duymuyorum.
+Q What are you proud of?=Neyle gurur duyuyorsun?
+P I used to feel ..., but now ...|Eskiden ... hissederdim ama artık ...|Değişimi anlatma|I used to feel X, but now I + fiil|S V X|Gelişim
+I/used to feel shy,/but now I ask questions.=Eskiden utanırdım, artık soru soruyorum.
+I/used to feel afraid,/but now I try.=Eskiden korkardım, artık deniyorum.
+I/used to be stressed,/but now I plan ahead.=Eskiden stresliydim, artık önceden planlıyorum.
+She/used to be quiet,/but now she leads.=Eskiden sessizdi, artık liderlik ediyor.
+We/used to feel lost,/but now we understand.=Eskiden kaybolurduk, artık anlıyoruz.
+N I used to give up, but not any more.=Eskiden vazgeçerdim, artık değil.
+Q How did you use to feel?=Eskiden nasıl hissederdin?
+P No wonder + cümle|Hiç şaşmamalı ...|Anlayış gösterme|No wonder + özne + fiil|C S X|Sohbet
+No wonder/you/are tired.=Yorgun olman çok doğal.
+No wonder/she/is upset.=Üzülmesine şaşmamalı.
+No wonder/it/was difficult.=Zor olmasına şaşmamalı.
+No wonder/they/are excited.=Heyecanlanmaları doğal.
+No wonder/he/speaks so well.=Bu kadar iyi konuşmasına şaşmamalı.
+N It's no surprise that you're hungry.=Acıkman sürpriz değil.
+Q Is it any wonder she left?=Gitmesine şaşmalı mı?
+P It must be + sıfat|... olmalı|Empati/çıkarım|It must be + sıfat|S V X|Destek
+That/must be/difficult for you.=Senin için zor olmalı.
+You/must be/very happy.=Çok mutlu olmalısın.
+It/must be/exciting to go abroad.=Yurt dışına gitmek heyecanlı olmalı.
+She/must be/tired after the flight.=Uçuştan sonra yorgun olmalı.
+It/must be/hard to teach such a big class.=Bu kadar kalabalık sınıfta ders zor olmalı.
+N It can't be easy.=Kolay olamaz.
+Q Mustn't it be lonely there?=Orası yalnız olmalı, değil mi?
+P Try not to + fiil|...-memeye çalış|Nazik uyarı|Try not to + fiil|C V X|Destek
+Try not to/worry/too much.=Çok endişelenmemeye çalış.
+Try not to/translate/every word.=Her kelimeyi çevirmemeye çalış.
+Try not to/compare/yourself with others.=Kendini başkalarıyla kıyaslamamaya çalış.
+Try not to/stop/in the middle.=Ortada durmamaya çalış.
+Try not to/speak/too fast.=Çok hızlı konuşmamaya çalış.
+N I'm trying not to panic.=Paniklememeye çalışıyorum.
+Q Can you try not to interrupt?=Söz kesmemeye çalışır mısın?
+@19
+P Sorry, could you say that again?|Pardon, tekrar eder misiniz?|Anlamayınca tekrar isteme|Sorry, could you + fiil + that + nasıl|C V X|Konuşma stratejisi
+Sorry, could you/say/that again?=Pardon, tekrar eder misiniz?
+Sorry, could you/repeat/the last part?=Son kısmı tekrar eder misiniz?
+Sorry, could you/speak/a little louder?=Biraz daha yüksek konuşur musunuz?
+Sorry, could you/write/it down?=Yazabilir misiniz?
+Sorry, could you/explain/that word?=O kelimeyi açıklar mısınız?
+N I'm sorry, I didn't catch that.=Pardon, anlayamadım.
+Q Could you say it in simpler words?=Daha basit söyler misiniz?
+P Do you mean (that) ...?|Yani ... mi demek istiyorsunuz?|Anlamayı doğrulama|Do you mean + cümle|C S X|Konuşma stratejisi
+Do you mean/the session/is cancelled?=Oturum iptal mi demek istiyorsunuz?
+Do you mean/I/should wait here?=Burada beklemeliyim mi diyorsunuz?
+Do you mean/this form/or that one?=Bu formu mu, onu mu?
+Do you mean/we/can't use phones?=Telefon kullanamayız mı?
+Do you mean/next week/or next month?=Haftaya mı, gelecek aya mı?
+N That's not what I mean.=Kastettiğim o değil.
+Q What do you mean by that?=Bununla ne demek istiyorsunuz?
+P That's a good question. Let me think.|Güzel soru, bir düşüneyim|Zaman kazanma|Kalıp ifade + cevap|C V X|Konuşma stratejisi
+That's a good question./Let me/think for a moment.=Güzel soru. Bir an düşüneyim.
+That's an interesting point./I'd/say it depends.=İlginç. Bence değişir.
+Well,/let me/see.=Şey, bir bakayım.
+How can I put it?/It is/quite complicated.=Nasıl desem? Oldukça karmaşık.
+Good question./I haven't/thought about it.=Güzel soru, düşünmemiştim.
+N I'm not sure how to answer that.=Buna nasıl cevap vereceğimden emin değilim.
+Q Can I think about it for a second?=Bir saniye düşünebilir miyim?
+P By the way, ...|Bu arada ...|Konu değiştirme|By the way, + cümle/soru|C V X|Konuşma stratejisi
+By the way,/have you/seen the program?=Bu arada programı gördün mü?
+By the way,/I/loved your lesson.=Bu arada dersine bayıldım.
+By the way,/where/are you staying?=Bu arada nerede kalıyorsun?
+By the way,/my name/is Ece.=Bu arada adım Ece.
+Anyway,/let's/go back to our topic.=Neyse, konumuza dönelim.
+N By the way, don't forget the meeting.=Bu arada toplantıyı unutma.
+Q By the way, are you free later?=Bu arada sonra müsait misin?
+P What do you think about + isim?|... hakkında ne düşünüyorsun?|Görüş sorma|What do you think about + X|C V X|Tartışma
+What do you/think about/this idea?=Bu fikre ne dersin?
+What do you/think about/online classes?=Çevrim içi dersler hakkında ne düşünüyorsun?
+What do you/think about/AI in schools?=Okullarda YZ hakkında ne düşünüyorsun?
+What did you/think about/the keynote?=Açılış konuşmasını nasıl buldun?
+What does she/think about/the plan?=O plan hakkında ne düşünüyor?
+N I don't know what to think about it.=Ne düşüneceğimi bilmiyorum.
+Q What about you? What do you think?=Ya sen ne düşünüyorsun?
+P Really? Tell me more about + isim|Sahi mi? ... biraz daha anlat|Sohbeti sürdürme|Tell me more about + X|C V X|Sohbet
+Tell me/more about/your school.=Okulunu biraz daha anlat.
+Tell me/more about/your research.=Araştırmanı biraz daha anlat.
+Tell us/more about/your trip.=Gezini anlat bize.
+I'd like to/hear more about/that project.=O proje hakkında daha çok şey duymak isterim.
+Can you say/more about/the method?=Yöntem hakkında biraz daha konuşur musun?
+N I can't say much more about it.=Daha fazlasını söyleyemem.
+Q Could you tell me more about it?=Biraz daha anlatır mısınız?
+P As I was saying, ...|Dediğim gibi ...|Söze dönme|As I was saying, + cümle|C S X|Konuşma stratejisi
+As I was saying,/the results/were positive.=Dediğim gibi sonuçlar olumluydu.
+As I was saying,/we/started last year.=Dediğim gibi geçen yıl başladık.
+As I mentioned,/the sample/was small.=Belirttiğim gibi örneklem küçüktü.
+As you said,/time/is limited.=Dediğiniz gibi zaman kısıtlı.
+Going back to your question,/the answer/is yes.=Sorunuza dönersek, cevap evet.
+N As I said, I'm not an expert.=Dediğim gibi uzman değilim.
+Q Where was I?=Nerede kalmıştım?
+P Sorry to interrupt, but ...|Böldüğüm için üzgünüm ama ...|Kibarca söze girme|Sorry to interrupt, but + cümle|C S X|Konuşma stratejisi
+Sorry to interrupt, but/we/have only five minutes.=Böldüğüm için üzgünüm, beş dakikamız kaldı.
+Sorry to interrupt, but/I/have a question.=Bölüyorum ama bir sorum var.
+Excuse me, but/your microphone/is off.=Affedersiniz, mikrofonunuz kapalı.
+Sorry to interrupt, but/there/is a call for you.=Bölüyorum, sizi arıyorlar.
+If I may add something,/I/agree with you.=Bir şey ekleyebilirsem, size katılıyorum.
+N I didn't mean to interrupt.=Sözünüzü kesmek istemedim.
+Q May I add something?=Bir şey ekleyebilir miyim?
+P It was nice + fiil-ing with you|Seninle ... güzeldi|Sohbeti kapatma|It was nice + fiil-ing|S V X|Sohbet
+It was nice/talking/to you.=Seninle konuşmak güzeldi.
+It was nice/meeting/you.=Tanışmak güzeldi.
+It was great/chatting/with you.=Sohbet harikaydı.
+It was lovely/seeing/you again.=Seni tekrar görmek güzeldi.
+It was interesting/hearing/about your work.=Çalışmanı dinlemek ilginçti.
+N It wasn't easy saying goodbye.=Veda etmek kolay değildi.
+Q Shall we keep in touch?=İletişimde kalalım mı?
+P You know, the thing you use to ...|Hani ... için kullanılan şey|Kelimeyi bilmeyince tarif|It's the thing you use to + fiil|S V X|Konuşma stratejisi
+It's/the thing you use to/open bottles.=Şişe açmak için kullanılan şey.
+It's/the thing you use to/show slides.=Slayt göstermek için kullanılan şey.
+It's/the place where you/borrow books.=Kitap ödünç alınan yer.
+It's/the person who/organises the event.=Etkinliği düzenleyen kişi.
+It's/a kind of/soup with lentils.=Mercimekli bir tür çorba.
+N I can't remember what it's called.=Adını hatırlayamıyorum.
+Q What's the word for this?=Buna ne denir?
+@20
+P I've just listened to + isim|Az önce ... dinledim|Medya paylaşma|I've just + V3|S V X|Medya
+I've/just listened to/a great podcast.=Az önce harika bir podcast dinledim.
+I've/just watched/a short video.=Az önce kısa bir video izledim.
+I've/just read/an interesting article.=Az önce ilginç bir makale okudum.
+She's/just downloaded/the app.=Uygulamayı yeni indirdi.
+We've/just heard/the news.=Haberi yeni duyduk.
+N I haven't listened to it yet.=Henüz dinlemedim.
+Q Have you seen the latest episode?=Son bölümü izledin mi?
+P It's about + isim/-ing|... hakkında|İçerik anlatma|It's about + konu|S V X|Medya
+It's/about/life in a small town.=Küçük kasaba yaşamı hakkında.
+The podcast/is about/learning languages.=Podcast dil öğrenmeyle ilgili.
+The article/is about/AI in classrooms.=Makale sınıfta YZ hakkında.
+The film/is about/a young teacher.=Film genç bir öğretmeni anlatıyor.
+This episode/is about/staying healthy.=Bu bölüm sağlıklı kalmakla ilgili.
+N It isn't about politics.=Siyasetle ilgili değil.
+Q What is it about?=Ne hakkında?
+P According to + kaynak, ...|...-e göre ...|Kaynak gösterme|According to + kaynak, + cümle|C S X|Akademik
+According to/the news,/it will snow.=Habere göre kar yağacak.
+According to/the speaker,/sleep helps memory.=Konuşmacıya göre uyku belleğe yardım ediyor.
+According to/this article,/teachers need training.=Makaleye göre öğretmen eğitimi gerekli.
+According to/the website,/the museum is free.=Siteye göre müze ücretsiz.
+According to/my students,/games are fun.=Öğrencilerime göre oyunlar eğlenceli.
+N According to the report, it isn't safe.=Rapora göre güvenli değil.
+Q According to whom?=Kime göre?
+P The speaker says (that) ...|Konuşmacı ... diyor|Dinlediğini aktarma|The speaker says + cümle|S V X|Özetleme
+The speaker says/that/practice matters.=Konuşmacı pratiğin önemli olduğunu söylüyor.
+The speaker says/that/we should review often.=Sık tekrar etmeliyiz diyor.
+The host explains/that/the study was small.=Sunucu çalışmanın küçük olduğunu açıklıyor.
+The guest believes/that/AI can help.=Konuk YZ'nin yardımcı olabileceğine inanıyor.
+The author argues/that/schools must change.=Yazar okulların değişmesi gerektiğini savunuyor.
+N The speaker doesn't say why.=Konuşmacı nedenini söylemiyor.
+Q What does the speaker say?=Konuşmacı ne diyor?
+P The main idea is that ...|Ana fikir ...|Özetleme|The main idea is that + cümle|S V X|Özetleme
+The main idea/is that/small habits work.=Ana fikir küçük alışkanlıkların işe yaradığı.
+The main point/is that/listening takes time.=Ana nokta dinlemenin zaman aldığı.
+The key message/is that/teachers are essential.=Temel mesaj öğretmenlerin vazgeçilmez olduğu.
+In short,/the story is/about courage.=Kısacası hikâye cesaret üzerine.
+To sum up,/technology is/only a tool.=Özetle teknoloji yalnızca bir araç.
+N The main idea is not clear to me.=Ana fikir bana net değil.
+Q What is the main idea?=Ana fikir ne?
+P I didn't catch + isim|...-i kaçırdım (anlayamadım)|Dinleme sorunu|I didn't catch + X|S V X|Konuşma stratejisi
+I/didn't catch/your name.=Adınızı anlayamadım.
+I/didn't catch/the last word.=Son kelimeyi kaçırdım.
+I/didn't catch/the number.=Numarayı anlayamadım.
+We/didn't catch/the announcement.=Anonsu duyamadık.
+I/didn't quite catch/what he said.=Ne dediğini tam anlayamadım.
+N I caught only a few words.=Sadece birkaç kelime yakaladım.
+Q Did you catch that?=Anladın mı?
+P Can you send me the + isim?|...-i bana gönderir misin?|Dosya isteme|Can you send me the + X|C V X|Rica
+Can you send me/the/link?=Bağlantıyı gönderir misin?
+Can you send me/the/slides?=Slaytları gönderir misin?
+Can you send me/the/audio file?=Ses dosyasını gönderir misin?
+Can you send us/the/photos?=Fotoğrafları gönderir misin?
+Can you forward me/the/email?=E-postayı iletir misin?
+N I can't send large files.=Büyük dosya gönderemiyorum.
+Q Could you send it by Friday?=Cumaya kadar gönderebilir misin?
+P It's worth + fiil-ing|...-meye değer|Tavsiye|It's worth + fiil-ing|S V X|Tavsiye
+It's/worth/listening twice.=İki kez dinlemeye değer.
+It's/worth/reading the transcript.=Transkripti okumaya değer.
+It's/worth/trying this app.=Bu uygulamayı denemeye değer.
+The series/is worth/watching.=Dizi izlemeye değer.
+The museum/is worth/visiting.=Müze görülmeye değer.
+N It's not worth worrying about.=Endişelenmeye değmez.
+Q Is it worth buying?=Almaya değer mi?
+P The more I ..., the more I ...|Ne kadar ... o kadar ...|Orantılı değişim|The more + cümle, the + -er cümle|S V X|Gelişim
+The more I listen,/the more/I understand.=Ne kadar dinlersem o kadar anlıyorum.
+The more I practise,/the better/I speak.=Pratik yaptıkça daha iyi konuşuyorum.
+The more you read,/the more words/you know.=Okudukça kelime bilgin artar.
+The earlier we start,/the sooner/we finish.=Ne kadar erken başlarsak o kadar erken biteriz.
+The slower he speaks,/the easier/it is.=Yavaş konuştukça kolaylaşıyor.
+N The more I worry, the less I sleep.=Endişelendikçe daha az uyuyorum.
+Q Is it true that the more you try, the more you learn?=Denedikçe daha çok öğrenildiği doğru mu?
+P I'd recommend + isim/-ing|...-i tavsiye ederim|İçerik önerme|I'd recommend + X|S V X|Tavsiye
+I'd/recommend/this podcast.=Bu podcasti tavsiye ederim.
+I'd/recommend/watching it twice.=İki kez izlemeni öneririm.
+I'd/really recommend/the second episode.=İkinci bölümü özellikle öneririm.
+We'd/recommend/starting with short videos.=Kısa videolarla başlamayı öneririz.
+I/can recommend/a good channel.=İyi bir kanal önerebilirim.
+N I wouldn't recommend it to beginners.=Yeni başlayanlara önermem.
+Q What would you recommend?=Ne önerirsin?

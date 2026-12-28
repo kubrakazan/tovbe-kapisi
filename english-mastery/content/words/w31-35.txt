@@ -1,0 +1,203 @@
+# 26|Yapay zekâ okuryazarlığı ve etik|AI literacy and ethics
+ethics|n|etik|Ethics is part of AI literacy.|Etik, YZ okuryazarlığının parçasıdır.|We discussed the ethics of data use.|Veri kullanımının etiğini tartıştık.|research ethics;ethics committee|morality|
+ethical|adj|etik, ahlaki|Is it ethical to use this data?|Bu veriyi kullanmak etik mi?|Students should make ethical choices.|Öğrenciler etik seçimler yapmalı.|ethical issues;ethical use|moral|unethical
+bias|n|yanlılık, önyargı|The data may contain bias.|Veride yanlılık olabilir.|Teachers should check AI output for bias.|Öğretmenler YZ çıktısını yanlılık açısından denetlemeli.|gender bias;reduce bias|prejudice|fairness
+fairness|n|adalet, hakkaniyet|Fairness matters in assessment.|Değerlendirmede adalet önemlidir.|The poster questions the fairness of the tool.|Poster aracın adilliğini sorguluyor.|fairness and equity|justice|unfairness
+fair|adj|adil|That's not fair.|Bu adil değil.|A fair test gives everyone a chance.|Adil sınav herkese şans verir.|fair test;to be fair|just|unfair
+transparent|adj|şeffaf|The rules should be transparent.|Kurallar şeffaf olmalı.|Be transparent about how you used AI.|YZ'yi nasıl kullandığın konusunda açık ol.|transparent process|open|hidden
+transparency|n|şeffaflık|Transparency builds trust.|Şeffaflık güven oluşturur.|We need more transparency from companies.|Şirketlerden daha fazla şeffaflık gerekiyor.|data transparency|openness|secrecy
+accountability|n|hesap verebilirlik|Accountability is essential.|Hesap verebilirlik şarttır.|Who has accountability for errors?|Hatalardan kim sorumlu?|public accountability|responsibility|
+trust|v|güvenmek|I trust my students.|Öğrencilerime güvenirim.|Don't trust every answer you get.|Aldığın her cevaba güvenme.|trust someone;build trust|rely on|distrust
+verify|v|doğrulamak|Verify the source before you cite it.|Alıntılamadan önce kaynağı doğrula.|The system could not verify my identity.|Sistem kimliğimi doğrulayamadı.|verify information|confirm|
+source|n|kaynak|What is your source?|Kaynağın ne?|Good research uses reliable sources.|İyi araştırma güvenilir kaynak kullanır.|reliable source;primary source|origin|
+misinformation|n|yanlış bilgi|Misinformation spreads fast.|Yanlış bilgi hızla yayılır.|AI literacy helps students spot misinformation.|YZ okuryazarlığı öğrencilerin yanlış bilgiyi fark etmesine yardım eder.|spread misinformation|disinformation|facts
+critical thinking|n|eleştirel düşünme|Critical thinking is a key skill.|Eleştirel düşünme temel bir beceridir.|The activity develops critical thinking.|Etkinlik eleştirel düşünmeyi geliştiriyor.|develop critical thinking||
+critical|adj|eleştirel; kritik|Be a critical reader.|Eleştirel bir okur ol.|Feedback plays a critical role.|Geri bildirim kritik rol oynar.|critical analysis;critical role|crucial|
+awareness|n|farkındalık|The project raises awareness.|Proje farkındalık yaratıyor.|Teachers' awareness of AI is growing.|Öğretmenlerin YZ farkındalığı artıyor.|raise awareness;self-awareness|consciousness|ignorance
+aware|adj|farkında|I am aware of the problem.|Sorunun farkındayım.|Students should be aware of the risks.|Öğrenciler risklerin farkında olmalı.|be aware of|conscious|unaware
+consent|n|onam, rıza|We got consent from the parents.|Velilerden onam aldık.|Participants gave informed consent.|Katılımcılar bilgilendirilmiş onam verdi.|informed consent;give consent|permission|refusal
+permission|n|izin|You need permission to use the photo.|Fotoğrafı kullanmak için izin gerekir.|The school gave us permission to observe.|Okul gözlem için izin verdi.|ask permission;give permission|consent|ban
+rule|n|kural|There are clear classroom rules.|Net sınıf kuralları var.|As a rule, I check twice.|Genelde iki kez kontrol ederim.|follow the rules;as a rule|regulation|
+regulation|n|düzenleme, yönetmelik|New regulations protect children.|Yeni düzenlemeler çocukları koruyor.|The regulation of AI is debated.|YZ'nin düzenlenmesi tartışılıyor.|government regulation|rule|
+right|n|hak|Every child has the right to education.|Her çocuğun eğitim hakkı vardır.|Students have a right to privacy.|Öğrencilerin mahremiyet hakkı vardır.|human rights;the right to|entitlement|
+harm|n|zarar|The tool should do no harm.|Araç zarar vermemeli.|Biased results can cause harm.|Yanlı sonuçlar zarar verebilir.|cause harm|damage|benefit
+impact|n|etki|AI has a big impact on education.|YZ'nin eğitime etkisi büyük.|We measured the impact of the program.|Programın etkisini ölçtük.|impact on;positive impact|effect|
+influence|v|etkilemek|Friends influence our choices.|Arkadaşlar seçimlerimizi etkiler.|Training data influences the output.|Eğitim verisi çıktıyı etkiler.|influence someone;strongly influence|affect|
+affect|v|etkilemek|Weather affects my mood.|Hava ruh hâlimi etkiler.|The change affects all teachers.|Değişiklik tüm öğretmenleri etkiliyor.|affect performance|influence|
+effect|n|etki, sonuç|The medicine had no effect.|İlaç etki etmedi.|The effect of the lesson was positive.|Dersin etkisi olumluydu.|have an effect;side effect|impact|cause
+role|n|rol, görev|Teachers play an important role.|Öğretmenler önemli rol oynar.|What is the role of AI in your class?|Sınıfında YZ'nin rolü ne?|play a role;leading role|part|
+citizen|n|yurttaş, vatandaş|Every citizen should vote.|Her yurttaş oy kullanmalı.|Schools prepare digital citizens.|Okullar dijital yurttaşlar yetiştirir.|digital citizen;citizenship education|national|
+autonomy|n|özerklik|Teachers need autonomy.|Öğretmenlerin özerkliğe ihtiyacı var.|The design supports learner autonomy.|Tasarım öğrenen özerkliğini destekliyor.|learner autonomy;teacher autonomy|independence|dependence
+independent|adj|bağımsız|She is an independent learner.|Bağımsız öğrenen biri.|The variables are independent.|Değişkenler bağımsız.|independent study;independent variable|autonomous|dependent
+rely on|phr|güvenmek, dayanmak|You can rely on me.|Bana güvenebilirsin.|Don't rely only on one tool.|Tek bir araca bel bağlama.|rely on technology|depend on|
+depend on|phr|-e bağlı olmak|It depends on the weather.|Havaya bağlı.|Results depend on how you use the tool.|Sonuçlar aracı nasıl kullandığına bağlı.|it depends on|rely on|
+responsible|adj|sorumlu|I am responsible for the science club.|Bilim kulübünden ben sorumluyum.|We teach responsible use of AI.|YZ'nin sorumlu kullanımını öğretiyoruz.|responsible for;responsible use|accountable|irresponsible
+plagiarism|n|intihal|Plagiarism is a serious offence.|İntihal ciddi bir ihlaldir.|AI raises new questions about plagiarism.|YZ intihal konusunda yeni sorular doğuruyor.|avoid plagiarism|copying|originality
+original|adj|özgün|Write an original sentence.|Özgün bir cümle yaz.|The study makes an original contribution.|Çalışma özgün bir katkı sunuyor.|original idea;the original version|new|copied
+concern|n|kaygı|Privacy is a major concern.|Mahremiyet büyük bir kaygı.|Parents raised concerns about screen time.|Veliler ekran süresi konusunda kaygı dile getirdi.|raise concerns;concern about|worry|
+debate|n|tartışma, münazara|There is a debate about AI in exams.|Sınavlarda YZ konusunda tartışma var.|The class held a debate.|Sınıf münazara yaptı.|public debate;open debate|discussion|agreement
+consider|v|göz önünde bulundurmak|Please consider our offer.|Teklifimizi değerlendirin.|We should consider the age of learners.|Öğrenenlerin yaşını dikkate almalıyız.|consider doing;consider the fact|think about|ignore
+ensure|v|sağlamak, güvenceye almak|Please ensure the door is locked.|Kapının kilitli olduğundan emin olun.|The design ensures equal access.|Tasarım eşit erişimi güvence altına alıyor.|ensure that;ensure quality|make sure|
+judge|v|yargıda bulunmak|Don't judge me by my accent.|Beni aksanıma göre yargılama.|Learners must judge the quality of answers.|Öğrenenler cevapların niteliğini tartmalı.|judge the quality|assess|
+question|v|sorgulamak|Never stop questioning.|Sorgulamaktan asla vazgeçme.|Students learn to question AI answers.|Öğrenciler YZ cevaplarını sorgulamayı öğreniyor.|question the results|doubt|accept
+# 27|Araştırma yöntemi|Research methods
+research|n|araştırma|I do research on teacher education.|Öğretmen eğitimi üzerine araştırma yapıyorum.|Recent research supports this view.|Güncel araştırmalar bu görüşü destekliyor.|do research;research findings|study|
+researcher|n|araştırmacı|She is a young researcher.|Genç bir araştırmacı.|Researchers interviewed twenty teachers.|Araştırmacılar yirmi öğretmenle görüştü.|education researcher|scholar|
+study|n|çalışma, araştırma|This study was small.|Bu çalışma küçüktü.|The study was conducted in Turkey.|Çalışma Türkiye'de yürütüldü.|case study;pilot study|investigation|
+purpose|n|amaç|What is the purpose of the study?|Çalışmanın amacı ne?|The purpose of this poster is to share our results.|Bu posterin amacı sonuçlarımızı paylaşmaktır.|the main purpose;on purpose|aim|
+aim|v|amaçlamak|We aim to help teachers.|Öğretmenlere yardım etmeyi amaçlıyoruz.|This study aims to measure AI literacy.|Bu çalışma YZ okuryazarlığını ölçmeyi amaçlıyor.|aim to;aim at|intend|
+research question|n|araştırma sorusu|What is your research question?|Araştırma sorun ne?|We have two research questions.|İki araştırma sorumuz var.|main research question||
+hypothesis|n|hipotez|Our hypothesis was correct.|Hipotezimiz doğruydu.|We tested the hypothesis with a survey.|Hipotezi anketle sınadık.|test a hypothesis|assumption|
+theory|n|kuram|I like this theory of learning.|Bu öğrenme kuramını seviyorum.|In theory, it should work.|Kuramda işe yaraması gerekir.|in theory;learning theory|model|practice
+framework|n|çerçeve|We used an AI literacy framework.|Bir YZ okuryazarlığı çerçevesi kullandık.|The framework has four dimensions.|Çerçevenin dört boyutu var.|theoretical framework|structure|
+literature|n|alanyazın; edebiyat|I reviewed the literature.|Alanyazını taradım.|There is little literature on this topic.|Bu konuda alanyazın az.|literature review;academic literature||
+literature review|n|alanyazın taraması|The literature review took a month.|Alanyazın taraması bir ay sürdü.|Our literature review shows a gap.|Taramamız bir boşluk gösteriyor.|systematic literature review||
+participant|n|katılımcı|There were fifty participants.|Elli katılımcı vardı.|Participants completed an online form.|Katılımcılar çevrim içi form doldurdu.|research participant|subject|
+sample|n|örneklem; örnek|The sample was small.|Örneklem küçüktü.|Here is a sample answer.|İşte örnek bir cevap.|sample size;random sample||
+population|n|nüfus; evren|The population of Toronto is large.|Toronto'nun nüfusu kalabalık.|The population of the study is science teachers.|Çalışmanın evreni fen öğretmenleridir.|study population||
+random|adj|rastgele|Pick a random card.|Rastgele bir kart seç.|Students were placed in random groups.|Öğrenciler rastgele gruplara ayrıldı.|random sample;at random||systematic
+survey|n|anket, tarama|Please fill in our survey.|Lütfen anketimizi doldurun.|The survey had thirty items.|Ankette otuz madde vardı.|online survey;survey results|questionnaire|
+questionnaire|n|soru formu|The questionnaire takes five minutes.|Form beş dakika sürüyor.|We piloted the questionnaire first.|Formu önce pilot uygulamaya aldık.|complete a questionnaire|survey|
+interview|n|görüşme, mülakat|I have a job interview.|İş görüşmem var.|We analysed the interview transcripts.|Görüşme dökümlerini çözümledik.|job interview;semi-structured interview||
+observation|n|gözlem|Classroom observation was used.|Sınıf gözlemi kullanıldı.|That's an interesting observation.|İlginç bir gözlem.|classroom observation;field notes|remark|
+experiment|n|deney|We did a simple experiment.|Basit bir deney yaptık.|The experiment lasted four weeks.|Deney dört hafta sürdü.|conduct an experiment|trial|
+measure|v|ölçmek|How do you measure learning?|Öğrenmeyi nasıl ölçersiniz?|The scale measures AI attitudes.|Ölçek YZ tutumlarını ölçüyor.|measure the effect|assess|
+scale|n|ölçek|Rate it on a scale of one to five.|Birden beşe puanlayın.|We developed a new scale.|Yeni bir ölçek geliştirdik.|rating scale;large scale|measure|
+item|n|madde, öğe|Each item has five choices.|Her maddede beş seçenek var.|Two items were removed from the scale.|Ölçekten iki madde çıkarıldı.|test item|entry|
+variable|n|değişken|Age is one variable.|Yaş bir değişken.|We controlled for other variables.|Diğer değişkenleri kontrol ettik.|dependent variable|factor|constant
+factor|n|etken|Sleep is an important factor.|Uyku önemli bir etken.|Several factors affect the results.|Sonuçları çeşitli etkenler etkiliyor.|key factor|element|
+conduct|v|yürütmek|We conducted a survey.|Bir anket yürüttük.|The interviews were conducted online.|Görüşmeler çevrim içi yapıldı.|conduct research;conduct an interview|carry out|
+collect|v|toplamak|We collected answers from students.|Öğrencilerden cevap topladık.|Data were collected in two schools.|Veriler iki okulda toplandı.|collect data|gather|
+analyse|v|çözümlemek, analiz etmek|We analyse the data together.|Veriyi birlikte çözümlüyoruz.|The interviews were analysed by theme.|Görüşmeler temaya göre çözümlendi.|analyse data|examine|
+analysis|n|analiz, çözümleme|The analysis took two weeks.|Analiz iki hafta sürdü.|We used thematic analysis.|Tematik analiz kullandık.|data analysis;thematic analysis|examination|
+examine|v|incelemek|The doctor examined me.|Doktor beni muayene etti.|The study examines teachers' beliefs.|Çalışma öğretmen inançlarını inceliyor.|examine the relationship|investigate|
+investigate|v|araştırmak|The police are investigating.|Polis araştırıyor.|We investigated how students use chatbots.|Öğrencilerin sohbet robotlarını nasıl kullandığını araştırdık.|investigate whether|explore|
+explore|v|keşfetmek, irdelemek|We explored the old town.|Eski şehri gezdik.|This paper explores AI literacy in schools.|Bu makale okullarda YZ okuryazarlığını irdeliyor.|explore the idea|investigate|
+identify|v|belirlemek|Can you identify the problem?|Sorunu belirleyebilir misin?|We identified three main themes.|Üç ana tema belirledik.|identify a problem|determine|
+qualitative|adj|nitel|This is a qualitative study.|Bu nitel bir çalışma.|Qualitative data give us rich detail.|Nitel veri zengin ayrıntı verir.|qualitative research||quantitative
+quantitative|adj|nicel|We also used quantitative methods.|Nicel yöntemler de kullandık.|The quantitative results are in Table 2.|Nicel sonuçlar Tablo 2'de.|quantitative data||qualitative
+approach|n|yaklaşım|We need a new approach.|Yeni bir yaklaşım lazım.|Our approach combines surveys and interviews.|Yaklaşımımız anket ve görüşmeyi birleştiriyor.|mixed-methods approach|method|
+design|n|desen, tasarım|I like the design of the poster.|Posterin tasarımını beğendim.|The research design was quasi-experimental.|Araştırma deseni yarı deneyseldi.|research design;study design|plan|
+procedure|n|işlem basamakları|Follow the safety procedure.|Güvenlik prosedürünü izleyin.|The procedure had three stages.|İşlem üç aşamalıydı.|data collection procedure|process|
+process|n|süreç|Learning is a process.|Öğrenme bir süreçtir.|The review process takes months.|Hakem süreci aylar sürer.|in the process of;learning process|procedure|
+stage|n|aşama; sahne|We are at an early stage.|Erken bir aşamadayız.|She walked onto the stage.|Sahneye çıktı.|early stage;on stage|phase|
+valid|adj|geçerli|Your ticket is not valid.|Biletin geçerli değil.|Is the test a valid measure of the skill?|Sınav becerinin geçerli bir ölçüsü mü?|valid results|sound|invalid
+validity|n|geçerlik|Validity is important in research.|Araştırmada geçerlik önemlidir.|Experts checked the validity of the scale.|Uzmanlar ölçeğin geçerliğini inceledi.|content validity|soundness|
+reliability|n|güvenirlik|The scale has good reliability.|Ölçeğin güvenirliği iyi.|We report the reliability of each factor.|Her faktörün güvenirliğini raporluyoruz.|high reliability|consistency|
+pilot study|n|pilot çalışma|We first ran a pilot study.|Önce pilot çalışma yaptık.|The pilot study helped us fix unclear items.|Pilot, belirsiz maddeleri düzeltmemizi sağladı.|conduct a pilot study|trial|
+# 28|Veri ve bulgular|Data and findings
+finding|n|bulgu|The main finding is surprising.|Temel bulgu şaşırtıcı.|Our findings suggest that training helps.|Bulgularımız eğitimin işe yaradığını gösteriyor.|key findings;research findings|result|
+evidence|n|kanıt|There is no evidence for this.|Bunun kanıtı yok.|The evidence supports our hypothesis.|Kanıtlar hipotezimizi destekliyor.|strong evidence;evidence-based|proof|
+show|v|göstermek|Show me your work.|Çalışmanı göster.|Table one shows the results.|Tablo bir sonuçları gösteriyor.|show that;show how|demonstrate|hide
+indicate|v|işaret etmek|Dark clouds indicate rain.|Kara bulutlar yağmura işarettir.|The data indicate a positive trend.|Veriler olumlu bir eğilime işaret ediyor.|results indicate|suggest|
+reveal|v|ortaya koymak|He didn't reveal the secret.|Sırrı açıklamadı.|The interviews revealed three challenges.|Görüşmeler üç güçlük ortaya koydu.|analysis reveals|show|conceal
+table|v|masaya getirmek; ertelemek|They tabled the proposal at the meeting.|Öneriyi toplantıda gündeme getirdiler.|Let's table this and return later.|Bunu erteleyip sonra dönelim.|table a motion||
+figure|n|şekil; rakam|Look at Figure 1.|Şekil 1'e bakın.|The figures show a small increase.|Rakamlar küçük bir artış gösteriyor.|sales figures;see figure|number|
+chart|n|grafik|The chart is easy to read.|Grafik kolay okunuyor.|I added a bar chart to the poster.|Postere sütun grafiği ekledim.|bar chart;pie chart|graph|
+graph|n|çizge, grafik|This graph shows progress.|Bu grafik ilerlemeyi gösteriyor.|The line graph goes up after week three.|Çizgi grafik üçüncü haftadan sonra yükseliyor.|line graph|chart|
+number|n|sayı, numara|Choose a number.|Bir sayı seç.|The number of participants was forty.|Katılımcı sayısı kırktı.|phone number;a number of|figure|
+percentage|n|yüzde oranı|A high percentage agreed.|Yüksek bir oran katıldı.|What percentage of teachers use AI?|Öğretmenlerin yüzde kaçı YZ kullanıyor?|a high percentage|proportion|
+percent|n|yüzde|Ten percent of students were absent.|Öğrencilerin yüzde onu yoktu.|Sixty percent reported higher confidence.|Yüzde altmışı daha yüksek özgüven bildirdi.|fifty percent||
+average|adj|ortalama|The average age was thirty.|Yaş ortalaması otuzdu.|It was an average day.|Sıradan bir gündü.|average score;on average|mean|exceptional
+majority|n|çoğunluk|The majority agreed.|Çoğunluk katıldı.|The majority of teachers wanted more training.|Öğretmenlerin çoğu daha fazla eğitim istedi.|the vast majority||minority
+minority|n|azınlık|Only a minority disagreed.|Yalnızca bir azınlık karşı çıktı.|A minority of students never used the tool.|Az sayıda öğrenci aracı hiç kullanmadı.|a small minority||majority
+rate|n|oran; hız|The response rate was high.|Yanıt oranı yüksekti.|He speaks at a fast rate.|Hızlı konuşuyor.|response rate;success rate|ratio|
+amount|n|miktar|I drink a large amount of tea.|Çok miktarda çay içerim.|The study collected a huge amount of data.|Çalışma muazzam veri topladı.|a large amount of|quantity|
+total|n|toplam|The total is fifty lira.|Toplam elli lira.|In total, we analysed 200 answers.|Toplamda 200 cevap çözümledik.|in total;total number|sum|
+increase|n|artış|There was a sharp increase.|Keskin bir artış oldu.|We saw an increase in confidence.|Özgüvende artış gördük.|a significant increase|rise|decrease
+decrease|n|azalış|There is a decrease in errors.|Hatalarda azalma var.|The decrease was not significant.|Düşüş anlamlı değildi.|a decrease in|fall|increase
+rise|v|yükselmek|The sun rises early in summer.|Yazın güneş erken doğar.|Scores rose after the training.|Puanlar eğitimden sonra yükseldi.|rise sharply|increase|fall
+fall|v|düşmek|Don't fall on the ice.|Buzda düşme.|The number of errors fell.|Hata sayısı düştü.|fall asleep;fall by|drop|rise
+trend|n|eğilim|It's a new trend.|Yeni bir akım.|The data show an upward trend.|Veriler yükselen bir eğilim gösteriyor.|current trend;upward trend|tendency|
+significant|adj|anlamlı, önemli|This is a significant change.|Bu önemli bir değişim.|The difference was statistically significant.|Fark istatistiksel olarak anlamlıydı.|statistically significant|considerable|insignificant
+relationship|n|ilişki|We have a good relationship.|İyi bir ilişkimiz var.|There is a relationship between use and confidence.|Kullanım ile özgüven arasında ilişki var.|a relationship between|connection|
+correlation|n|korelasyon, ilişki|There is a positive correlation.|Pozitif bir korelasyon var.|Correlation does not mean cause.|Korelasyon nedensellik demek değildir.|strong correlation|association|
+theme|n|tema|The theme of the party was nature.|Partinin teması doğaydı.|Three themes emerged from the data.|Veriden üç tema çıktı.|main theme;conference theme|topic|
+category|n|kategori|Put each word in a category.|Her kelimeyi bir kategoriye koy.|The answers fell into four categories.|Cevaplar dört kategoriye ayrıldı.|main category|class|
+summary|n|özet|Give me a short summary.|Kısa bir özet ver.|The poster ends with a summary of findings.|Poster bulguların özetiyle bitiyor.|in summary|abstract|
+summarise|v|özetlemek|Can you summarise the story?|Hikâyeyi özetleyebilir misin?|Let me summarise the three main points.|Üç ana noktayı özetleyeyim.|summarise the findings|sum up|expand
+conclusion|n|sonuç|What is your conclusion?|Vardığın sonuç ne?|In conclusion, training matters.|Sonuç olarak eğitim önemlidir.|in conclusion;draw a conclusion|ending|introduction
+conclude|v|sonuca varmak|We concluded the meeting at five.|Toplantıyı beşte bitirdik.|We conclude that more support is needed.|Daha çok desteğe ihtiyaç olduğu sonucuna varıyoruz.|conclude that|deduce|
+interpret|v|yorumlamak|How do you interpret this result?|Bu sonucu nasıl yorumluyorsun?|We interpret the findings carefully.|Bulguları dikkatle yorumluyoruz.|interpret data|explain|
+overall|adv|genel olarak|Overall, I liked it.|Genel olarak beğendim.|Overall, the results were positive.|Genel olarak sonuçlar olumluydu.|overall result|in general|
+approximately|adv|yaklaşık|It takes approximately an hour.|Yaklaşık bir saat sürer.|Approximately half of them agreed.|Yaklaşık yarısı katıldı.|approximately the same|about|exactly
+respectively|adv|sırasıyla|They are five and seven, respectively.|Sırasıyla beş ve yedi yaşındalar.|The scores were 60 and 75, respectively.|Puanlar sırasıyla 60 ve 75'ti.|and ... respectively||
+whereas|conj|oysa, -iken|He likes tea, whereas I like coffee.|O çay sever, bense kahve.|Girls preferred text, whereas boys preferred video.|Kızlar metni, erkekler videoyu tercih etti.|whereas others|while|
+# 29|Akademik yazı ve tartışma|Academic writing and discussion
+abstract|n|özet (bildiri)|I wrote the abstract last week.|Özeti geçen hafta yazdım.|The abstract is limited to 300 words.|Özet 300 kelimeyle sınırlı.|submit an abstract;conference abstract|summary|
+article|n|makale|I read an interesting article.|İlginç bir makale okudum.|Our article is under review.|Makalemiz hakem değerlendirmesinde.|journal article;publish an article|paper|
+journal|n|akademik dergi; günlük|The journal accepts short papers.|Dergi kısa makale kabul ediyor.|I keep a learning journal.|Öğrenme günlüğü tutuyorum.|academic journal;peer-reviewed journal|periodical|
+publish|v|yayımlamak|They published the book in May.|Kitabı mayısta yayımladılar.|I hope to publish these results.|Bu sonuçları yayımlamayı umuyorum.|publish a paper|release|
+publication|n|yayın|This is my first publication.|Bu ilk yayınım.|The list of publications is on her page.|Yayın listesi sayfasında.|academic publication||
+author|n|yazar|Who is the author?|Yazarı kim?|I am the first author of the study.|Çalışmanın birinci yazarıyım.|co-author;first author|writer|reader
+cite|v|atıf yapmak|Please cite the original study.|Lütfen özgün çalışmaya atıf yapın.|Her article is widely cited.|Makalesine çok atıf yapılıyor.|cite a source;as cited in|quote|
+reference|n|kaynakça, referans|Check the reference list.|Kaynakçayı kontrol et.|He asked me for a reference letter.|Benden referans mektubu istedi.|reference list;with reference to|citation|
+quote|v|alıntılamak|She quoted a famous poet.|Ünlü bir şairden alıntı yaptı.|We quote participants' words in the text.|Metinde katılımcıların sözlerini alıntılıyoruz.|quote someone;direct quote|cite|paraphrase
+paraphrase|v|başka sözcüklerle anlatmak|Can you paraphrase this sentence?|Bu cümleyi başka türlü söyleyebilir misin?|Good writers paraphrase and cite.|İyi yazarlar aktarır ve atıf yapar.|paraphrase a text|reword|quote
+define|v|tanımlamak|How do you define success?|Başarıyı nasıl tanımlarsın?|We define AI literacy in four parts.|YZ okuryazarlığını dört boyutta tanımlıyoruz.|define a term|describe|
+definition|n|tanım|Look up the definition.|Tanıma bak.|There is no single definition of intelligence.|Zekânın tek bir tanımı yok.|a clear definition|meaning|
+concept|n|kavram|This concept is new to me.|Bu kavram bana yeni.|The concept of literacy has expanded.|Okuryazarlık kavramı genişledi.|key concept;the concept of|notion|
+term paper|n|dönem ödevi|I'm writing a term paper.|Dönem ödevi yazıyorum.|The term paper is due in June.|Ödev haziranda teslim.|write a term paper|essay|
+argument|n|sav, argüman; tartışma|That is a strong argument.|Güçlü bir sav.|We had an argument about money.|Para yüzünden tartıştık.|main argument;argument for|claim|
+claim|n|iddia|I doubt that claim.|O iddiadan şüpheliyim.|The claim needs more evidence.|İddia daha fazla kanıt istiyor.|make a claim|assertion|
+support|n|destek|Thank you for your support.|Desteğin için teşekkürler.|There is wide support for this view.|Bu görüşe geniş destek var.|with the support of|backing|opposition
+contribute|v|katkıda bulunmak|Everyone can contribute ideas.|Herkes fikir katabilir.|This study contributes to the literature.|Bu çalışma alanyazına katkı sunuyor.|contribute to|add to|
+contribution|n|katkı|Thank you for your contribution.|Katkınız için teşekkürler.|The main contribution is the framework.|Temel katkı çerçevedir.|make a contribution|input|
+implication|n|çıkarım, doğurgu|What are the implications?|Doğurguları neler?|The findings have implications for teacher training.|Bulguların öğretmen eğitimi için çıkarımları var.|implications for;practical implications|consequence|
+recommendation|n|öneri|I followed your recommendation.|Önerine uydum.|We make three recommendations for schools.|Okullar için üç öneri sunuyoruz.|make a recommendation|suggestion|
+further|adj|daha ileri, ek|Do you need further help?|Başka yardım ister misin?|Further research is needed.|Daha fazla araştırmaya ihtiyaç var.|further research;further information|additional|
+previous|adj|önceki|I met him in my previous job.|Onunla önceki işimde tanıştım.|Previous studies found similar results.|Önceki çalışmalar benzer sonuçlar buldu.|previous research;previous year|earlier|next
+current|adj|güncel, mevcut|What is your current job?|Şu anki işin ne?|Current practice does not include AI ethics.|Mevcut uygulama YZ etiğini içermiyor.|current situation|present|former
+recent|adj|yakın tarihli|I saw a recent film.|Yeni bir film izledim.|Recent studies focus on generative AI.|Son çalışmalar üretken YZ'ye odaklanıyor.|recent years;recent research|latest|old
+relevant|adj|ilgili|Is this relevant to the topic?|Bu konuyla ilgili mi?|Choose relevant examples for your audience.|Dinleyicine uygun örnekler seç.|relevant to|related|irrelevant
+specific|adj|belirli, özgül|Can you be more specific?|Daha net olabilir misin?|We focus on a specific group of teachers.|Belirli bir öğretmen grubuna odaklanıyoruz.|specific example|particular|general
+general|adj|genel|Here is some general advice.|İşte genel bir tavsiye.|The general aim is clear.|Genel amaç açık.|in general;general knowledge|overall|specific
+main|adj|ana, temel|The main door is closed.|Ana kapı kapalı.|The main idea is simple.|Temel fikir basit.|main idea;main reason|chief|minor
+key|adj|kilit, temel|Sleep is key.|Uyku kilit önemde.|The key message is on the left.|Ana mesaj solda.|key point;key role|crucial|
+whole|adj|bütün|I read the whole book.|Bütün kitabı okudum.|Look at the whole picture.|Resmin bütününe bak.|the whole day;as a whole|entire|part
+therefore|adv|bu nedenle|I was ill; therefore, I stayed home.|Hastaydım, bu yüzden evde kaldım.|The sample was small; therefore, we should be careful.|Örneklem küçüktü, dolayısıyla temkinli olmalıyız.|and therefore|thus|
+moreover|adv|dahası|It's cheap. Moreover, it's easy.|Ucuz; üstelik kolay.|Moreover, students reported higher interest.|Dahası öğrenciler daha yüksek ilgi bildirdi.|and moreover|furthermore|
+furthermore|adv|ayrıca, bunun yanında|Furthermore, it is free.|Ayrıca ücretsiz.|Furthermore, the method is easy to repeat.|Ayrıca yöntemin yinelenmesi kolaydır.|furthermore, we|in addition|
+thus|adv|böylece, dolayısıyla|He studied hard and thus passed.|Çok çalıştı ve böylece geçti.|Thus, we argue for early training.|Dolayısıyla erken eğitimi savunuyoruz.|and thus|therefore|
+despite|prep|-e rağmen|We walked despite the rain.|Yağmura rağmen yürüdük.|Despite the limitations, the study is useful.|Sınırlılıklara rağmen çalışma yararlı.|despite the fact that|in spite of|
+in addition|phr|ek olarak|In addition, we offer lunch.|Ayrıca öğle yemeği veriyoruz.|In addition to surveys, we used interviews.|Anketlere ek olarak görüşme kullandık.|in addition to|also|
+on the other hand|phr|öte yandan|It's fast; on the other hand, it's costly.|Hızlı; öte yandan pahalı.|On the other hand, some teachers feel unprepared.|Öte yandan bazı öğretmenler hazırlıksız hissediyor.|on the one hand|however|
+according to|phr|-e göre|According to the map, we are here.|Haritaya göre buradayız.|According to the participants, training was helpful.|Katılımcılara göre eğitim yararlıydı.|according to research|as stated by|
+# 30|Konferans ve poster sunumu|Conference and poster session
+conference|n|konferans|The conference is in Toronto.|Konferans Toronto'da.|I am presenting at an education conference.|Bir eğitim konferansında sunum yapıyorum.|annual conference;attend a conference|congress|
+poster|n|poster, afiş|I made a poster about AI literacy.|YZ okuryazarlığı üzerine bir poster hazırladım.|Come and see my poster after lunch.|Öğleden sonra posterimi görmeye gel.|poster session;academic poster||
+session|n|oturum|The morning session was excellent.|Sabah oturumu mükemmeldi.|My poster session starts at two.|Poster oturumum ikide başlıyor.|poster session;Q&A session|meeting|
+presentation|n|sunum|I gave a short presentation.|Kısa bir sunum yaptım.|Prepare a two-minute presentation of your poster.|Posterin için iki dakikalık sunum hazırla.|give a presentation|talk|
+present|v|sunmak|I will present my research.|Araştırmamı sunacağım.|She presented the results clearly.|Sonuçları net biçimde sundu.|present findings;present a paper|show|
+presenter|n|sunucu, sunum yapan|The presenter answered every question.|Sunucu her soruyu yanıtladı.|Presenters should stand next to their posters.|Sunum yapanlar posterlerinin yanında durmalı.|poster presenter|speaker|
+speaker|n|konuşmacı; hoparlör|The speaker was inspiring.|Konuşmacı ilham vericiydi.|The keynote speaker is from Canada.|Ana konuşmacı Kanadalı.|keynote speaker;native speaker|lecturer|listener
+audience|n|dinleyici kitlesi|The audience asked good questions.|Dinleyiciler iyi sorular sordu.|Think about your audience.|Hedef kitleni düşün.|target audience;a large audience|listeners|
+keynote|n|ana konuşma|The keynote starts at nine.|Ana konuşma dokuzda başlıyor.|The keynote was about equity.|Açılış konuşması hakkaniyet üzerineydi.|keynote speech;keynote address||
+workshop|n|atölye|I joined a writing workshop.|Bir yazma atölyesine katıldım.|The workshop had twenty places.|Atölyede yirmi kişilik yer vardı.|run a workshop;attend a workshop|seminar|
+seminar|n|seminer|There is a seminar on Tuesday.|Salı günü seminer var.|I presented my idea in a seminar.|Fikrimi bir seminerde sundum.|research seminar|workshop|
+panel|n|panel|The panel discussed AI policy.|Panel YZ politikasını tartıştı.|She is on the expert panel.|Uzman panelinde.|panel discussion|board|
+registration|n|kayıt|Registration opens at eight.|Kayıt sekizde açılıyor.|The registration fee is high.|Kayıt ücreti yüksek.|registration desk;registration fee|enrolment|
+register|v|kayıt olmak|You need to register online.|İnternetten kayıt olmalısın.|I registered for the conference in January.|Ocakta konferansa kaydoldum.|register for|sign up|cancel
+fee|n|ücret|There is no entry fee.|Giriş ücreti yok.|Students pay a lower fee.|Öğrenciler daha düşük ücret öder.|registration fee|charge|
+badge|n|yaka kartı|Please wear your badge.|Lütfen yaka kartınızı takın.|I collected my badge at the desk.|Yaka kartımı masadan aldım.|name badge|tag|
+proposal|n|öneri (bildiri/proje)|I sent a proposal to the organisers.|Düzenleyicilere öneri gönderdim.|Our proposal was accepted.|Önerimiz kabul edildi.|research proposal;submit a proposal|plan|
+peer review|n|hakem değerlendirmesi|All papers go through peer review.|Tüm bildiriler hakemden geçer.|Peer review improved our proposal.|Hakem değerlendirmesi önerimizi iyileştirdi.|blind peer review||
+reviewer|n|hakem, değerlendirici|The reviewer asked for changes.|Hakem değişiklik istedi.|Two reviewers read my proposal.|Önerimi iki hakem okudu.|anonymous reviewer|referee|
+organiser|n|düzenleyici|Ask the organisers for help.|Düzenleyicilerden yardım isteyin.|The organisers sent the programme.|Düzenleyiciler programı gönderdi.|event organiser|coordinator|
+networking|n|mesleki tanışma, ağ kurma|The dinner is good for networking.|Akşam yemeği tanışmak için iyi.|I was nervous about networking in English.|İngilizce ağ kurma konusunda gergindim.|networking event;networking opportunity||
+highlight|v|vurgulamak|Highlight the new words.|Yeni kelimeleri vurgula.|I would like to highlight one finding.|Bir bulguyu vurgulamak istiyorum.|highlight the importance of|emphasise|
+emphasise|v|altını çizmek|She emphasised safety.|Güvenliğin altını çizdi.|We emphasise the role of the teacher.|Öğretmenin rolünü vurguluyoruz.|emphasise the need|stress|downplay
+clarify|v|netleştirmek|Can you clarify the question?|Soruyu netleştirebilir misiniz?|Let me clarify what I meant.|Ne demek istediğimi açayım.|clarify a point|explain|confuse
+elaborate|v|ayrıntılandırmak|Could you elaborate?|Biraz daha açar mısınız?|He elaborated on the second finding.|İkinci bulguyu ayrıntılandırdı.|elaborate on|expand|summarise
+address|v|ele almak; hitap etmek|We must address this problem.|Bu sorunu ele almalıyız.|The poster addresses two questions.|Poster iki soruyu ele alıyor.|address an issue;address the audience|tackle|ignore
+outline|v|ana hatlarıyla anlatmak|Let me outline the plan.|Planı ana hatlarıyla anlatayım.|I will outline our method in one minute.|Yöntemimizi bir dakikada özetleyeceğim.|outline the main points|sketch|detail
+overview|n|genel bakış|Here is an overview of the day.|İşte günün genel görünümü.|The first panel gives an overview of the study.|İlk bölüm çalışmaya genel bakış sunuyor.|a brief overview|summary|detail
+brief|adj|kısa, öz|Let's have a brief chat.|Kısa bir sohbet edelim.|Give a brief description of your work.|Çalışmanı kısaca anlat.|brief summary;in brief|short|long
+follow-up|n|devam, takip|I sent a follow-up email.|Takip e-postası gönderdim.|That's a great follow-up question.|Harika bir devam sorusu.|follow-up study;follow-up question||
+contact|v|iletişime geçmek|Contact me by email.|Bana e-postayla ulaş.|A researcher contacted me after the session.|Oturumdan sonra bir araştırmacı benimle iletişime geçti.|contact someone;keep in contact|reach|
+handout|n|dağıtım notu|Take a handout.|Bir dağıtım notu alın.|I prepared a one-page handout with the link.|Bağlantılı tek sayfalık bir not hazırladım.|conference handout|leaflet|
+business card|n|kartvizit|Here is my business card.|Buyurun kartım.|We exchanged business cards.|Kartvizit değiş tokuşu yaptık.|exchange business cards||
+insight|n|içgörü|Thank you for the insight.|Bu bakış için teşekkürler.|The interviews gave us new insights.|Görüşmeler bize yeni içgörüler sağladı.|valuable insights;gain insight into|understanding|
+enquiry|n|bilgi talebi, soru|I made an enquiry about the fee.|Ücretle ilgili bilgi istedim.|Thank you for your enquiry about our poster.|Posterimizle ilgili sorunuz için teşekkürler.|make an enquiry|question|
+appreciate|v|minnettar olmak, takdir etmek|I appreciate your help.|Yardımını takdir ediyorum.|I would appreciate any comments.|Her türlü yoruma minnettar olurum.|appreciate it;really appreciate|value|
+inspire|v|ilham vermek|Good teachers inspire us.|İyi öğretmenler bize ilham verir.|Your poster inspired a new idea.|Posterin yeni bir fikre ilham verdi.|inspire someone to|motivate|discourage

@@ -1,0 +1,1310 @@
+{
+ "accident": {
+  "file": "images/accident.webp",
+  "author": "Joel Dueck",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/otherjoel/987060274"
+ },
+ "airport": {
+  "file": "images/airport.webp",
+  "author": "Dave Smith",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/cubwolf/2932097426"
+ },
+ "animal": {
+  "file": "images/animal.webp",
+  "author": "Katerina Hlavata",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kachnch/21793871285"
+ },
+ "apartment": {
+  "file": "images/apartment.webp",
+  "author": "George Parrilla",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/georgeparrilla/3587745055"
+ },
+ "apple": {
+  "file": "images/apple.webp",
+  "author": "nachans",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pancakeplan/5880502739"
+ },
+ "art": {
+  "file": "images/art.webp",
+  "author": "s1ingshot",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/s1ingshot/21159066835"
+ },
+ "audience": {
+  "file": "images/audience.webp",
+  "author": "Expert Infantry",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/expertinfantry/5420201967"
+ },
+ "autumn": {
+  "file": "images/autumn.webp",
+  "author": "Parker Knight",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rocketboom/8219482980"
+ },
+ "back": {
+  "file": "images/back.webp",
+  "author": "Graham Richardson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/didbygraham/3500469555"
+ },
+ "backpack": {
+  "file": "images/backpack.webp",
+  "author": "Imamon",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/imamon/15624577693"
+ },
+ "bakery": {
+  "file": "images/bakery.webp",
+  "author": "Stefano Mazzone",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stefanomazzone68/5182812688/"
+ },
+ "banana": {
+  "file": "images/banana.webp",
+  "author": "Stuart Webster",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stuartwebster/5653913948"
+ },
+ "basket": {
+  "file": "images/basket.webp",
+  "author": "Visit Finger Lakes",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/visitfingerlakes/5039859594"
+ },
+ "bathroom": {
+  "file": "images/bathroom.webp",
+  "author": "David Morris",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/revdave/382112341"
+ },
+ "battery": {
+  "file": "images/battery.webp",
+  "author": "Shop Xtreme",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/shopxtreme/4565404314"
+ },
+ "beach": {
+  "file": "images/beach.webp",
+  "author": "Derek Lee",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/derek-john-lee/20841025128"
+ },
+ "bed": {
+  "file": "images/bed.webp",
+  "author": "au_tiger01",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/au_tiger01/4628421360"
+ },
+ "bedroom": {
+  "file": "images/bedroom.webp",
+  "author": "albertolenz",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/albertolenz/3859505368/?map=1"
+ },
+ "bicycle": {
+  "file": "images/bicycle.webp",
+  "author": "Marcos Dornbusch Lobo",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lobomarcos/4044514709"
+ },
+ "bird": {
+  "file": "images/bird.webp",
+  "author": "Robert Dewar",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fremlin/2385346682/"
+ },
+ "birthday": {
+  "file": "images/birthday.webp",
+  "author": "Jose A. Perez",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nojofoto/7527127720"
+ },
+ "board": {
+  "file": "images/board.webp",
+  "author": "Seth Goodman",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/curiouseth/15210340981"
+ },
+ "boat": {
+  "file": "images/boat.webp",
+  "author": "Greger Ravik",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gregerravik/16114044420"
+ },
+ "book": {
+  "file": "images/book.webp",
+  "author": "Christian Michael Witternigg",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jupiter_farms/8637807986"
+ },
+ "boot": {
+  "file": "images/boot.webp",
+  "author": "Prat PR",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pratpr/9893057973"
+ },
+ "bottle": {
+  "file": "images/bottle.webp",
+  "author": "Tatsuo Yamashita",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yto/9977526634"
+ },
+ "box": {
+  "file": "images/box.webp",
+  "author": "Janine",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/geishabot/3486741084"
+ },
+ "boy": {
+  "file": "images/boy.webp",
+  "author": "Rodrigo Paoletti",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/paoletti/3008334506"
+ },
+ "brain": {
+  "file": "images/brain.webp",
+  "author": "John Fischer",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stickergiant/4793776078"
+ },
+ "bread": {
+  "file": "images/bread.webp",
+  "author": "mazaletel",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/meg-z/5647798005"
+ },
+ "building": {
+  "file": "images/building.webp",
+  "author": "Casper Moller",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/caspermoller/2264374094/"
+ },
+ "bus": {
+  "file": "images/bus.webp",
+  "author": "Calum Cape",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/64836907@N02/10192855004/"
+ },
+ "butterfly": {
+  "file": "images/butterfly.webp",
+  "author": "Marilyn Peddle",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/marilynjane/6001687227"
+ },
+ "button": {
+  "file": "images/button.webp",
+  "author": "Sivam Krish",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/onejustone/8026369717"
+ },
+ "cake": {
+  "file": "images/cake.webp",
+  "author": "brando.n",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bpprice/9242667275"
+ },
+ "calendar": {
+  "file": "images/calendar.webp",
+  "author": "Annie Mole",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/anniemole/121109435"
+ },
+ "camera": {
+  "file": "images/camera.webp",
+  "author": "Mac Vincente | ® ©",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/macluckystar/7727688846"
+ },
+ "candle": {
+  "file": "images/candle.webp",
+  "author": "Dennis Hill",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fontplaydotcom/3288349373"
+ },
+ "car": {
+  "file": "images/car.webp",
+  "author": "Riley",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nzcarfreak/17048968932"
+ },
+ "carpet": {
+  "file": "images/carpet.webp",
+  "author": "Christopher",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/qilin/3923341428"
+ },
+ "carrot": {
+  "file": "images/carrot.webp",
+  "author": "Lissa M. Cowan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gosmall/15098640955/"
+ },
+ "cash": {
+  "file": "images/cash.webp",
+  "author": "Pineapple XVI",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pineapplexvi/127908847"
+ },
+ "cat": {
+  "file": "images/cat.webp",
+  "author": "SharonaGott",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gottshar/11811579824/"
+ },
+ "chair": {
+  "file": "images/chair.webp",
+  "author": "wonderferret",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wonderferret/340557005"
+ },
+ "chicken": {
+  "file": "images/chicken.webp",
+  "author": "Igor Putina",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/igorputina/8255277804"
+ },
+ "child": {
+  "file": "images/child.webp",
+  "author": "Chris_Parfitt",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/chr1sp/2256028614"
+ },
+ "classroom": {
+  "file": "images/classroom.webp",
+  "author": "Anthony Crider",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/acrider/4739755387"
+ },
+ "clock": {
+  "file": "images/clock.webp",
+  "author": "Giorgio Nicodemo",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lullaby_71/2608936116"
+ },
+ "coat": {
+  "file": "images/coat.webp",
+  "author": "Hrvoje",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/hrvoje_goluza/3181967208"
+ },
+ "conversation": {
+  "file": "images/conversation.webp",
+  "author": "USV",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/unionsquareventures/7139404383"
+ },
+ "cup": {
+  "file": "images/cup.webp",
+  "author": "Vernon Chan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vernieman/20812412811"
+ },
+ "currency": {
+  "file": "images/currency.webp",
+  "author": "Rachel Kramer Bussel",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rachelkramerbusseldotcom/3740916366"
+ },
+ "curtain": {
+  "file": "images/curtain.webp",
+  "author": "Marie",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gupfee/14330398245"
+ },
+ "daughter": {
+  "file": "images/daughter.webp",
+  "author": "Antonio Machado",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/antoniomachado/1465053601"
+ },
+ "desk": {
+  "file": "images/desk.webp",
+  "author": "Daniel Filho",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/logan_x/155308351"
+ },
+ "dessert": {
+  "file": "images/dessert.webp",
+  "author": "Purple Slog",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/purpleslog/3736278072"
+ },
+ "dinner": {
+  "file": "images/dinner.webp",
+  "author": "waferboard",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/waferboard/4946906453"
+ },
+ "dish": {
+  "file": "images/dish.webp",
+  "author": "T.Young",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/thegoldencalf/332935351"
+ },
+ "dog": {
+  "file": "images/dog.webp",
+  "author": "Audrey",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/audreyjm529/283585660"
+ },
+ "door": {
+  "file": "images/door.webp",
+  "author": "anyjazz65",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/49024304@N00/3935965806"
+ },
+ "education": {
+  "file": "images/education.webp",
+  "author": "Sasha Taylor",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sashataylor/14170701045"
+ },
+ "egg": {
+  "file": "images/egg.webp",
+  "author": "Kansas City District U.S. Army Corps of Engineers",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/usace-kcd/7006717031"
+ },
+ "exercise": {
+  "file": "images/exercise.webp",
+  "author": "Seattle Yoga News",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/124315057@N06/14376037038"
+ },
+ "family": {
+  "file": "images/family.webp",
+  "author": "Caleb Zahnd",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mobyrock/536723975"
+ },
+ "father": {
+  "file": "images/father.webp",
+  "author": "herval",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/herval/246982727"
+ },
+ "festival": {
+  "file": "images/festival.webp",
+  "author": "Katina Rogers",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/katinalynn/5676811635"
+ },
+ "fish": {
+  "file": "images/fish.webp",
+  "author": "gailhampshire",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gails_pictures/8413511263"
+ },
+ "flight": {
+  "file": "images/flight.webp",
+  "author": "brownpau",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/brownpau/6558299909"
+ },
+ "floor plan": {
+  "file": "images/floor-plan.webp",
+  "author": "Ray Bouknight",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/raybouk/15585401680"
+ },
+ "flower": {
+  "file": "images/flower.webp",
+  "author": "Tonya",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/7616349@N04/9339421914"
+ },
+ "food": {
+  "file": "images/food.webp",
+  "author": "dvs",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dvs/86163827"
+ },
+ "forest": {
+  "file": "images/forest.webp",
+  "author": "Ana_Cotta",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ana_cotta/3066923444"
+ },
+ "fork": {
+  "file": "images/fork.webp",
+  "author": "Nigel Andrews",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/50632229@N04/15892541052"
+ },
+ "garden": {
+  "file": "images/garden.webp",
+  "author": "fauxto_digit",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fauxto_dkp/2605838183"
+ },
+ "glass": {
+  "file": "images/glass.webp",
+  "author": "Gerrilynn Nunley",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vintage19something/6040733524"
+ },
+ "globe": {
+  "file": "images/globe.webp",
+  "author": "Masakazu Matsumoto",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vitroids/2814230360"
+ },
+ "glove": {
+  "file": "images/glove.webp",
+  "author": "cakersandco",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/knitgirl63/349194461"
+ },
+ "grandmother": {
+  "file": "images/grandmother.webp",
+  "author": "David Lisbona",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dlisbona/1051984778/"
+ },
+ "grape": {
+  "file": "images/grape.webp",
+  "author": "Craig Wyzik",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wyzik/19120369"
+ },
+ "hat": {
+  "file": "images/hat.webp",
+  "author": "Amy  Truter",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/amysjoy/2861962548/"
+ },
+ "helicopter": {
+  "file": "images/helicopter.webp",
+  "author": "Stuart Grout",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pigpilot/19443353511"
+ },
+ "holiday": {
+  "file": "images/holiday.webp",
+  "author": "Jon  Perry",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rebel-without-applause/16896554092"
+ },
+ "homework": {
+  "file": "images/homework.webp",
+  "author": "thelondonclassic",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/46233276@N07/6898502752/"
+ },
+ "horse": {
+  "file": "images/horse.webp",
+  "author": "Imágenes Gratis Online",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/130481724@N06/21211626706"
+ },
+ "hospital": {
+  "file": "images/hospital.webp",
+  "author": "Ryo Chijiiwa",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ryochijiiwa/5090872128"
+ },
+ "hotel": {
+  "file": "images/hotel.webp",
+  "author": "Mikey",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/raver_mikey/12182304884/"
+ },
+ "house": {
+  "file": "images/house.webp",
+  "author": "inyucho",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/inyucho/4306501874"
+ },
+ "ice cream": {
+  "file": "images/ice-cream.webp",
+  "author": "Chris Owen",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/chriscruises/15082459134"
+ },
+ "keyboard": {
+  "file": "images/keyboard.webp",
+  "author": "Ion Todirel",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/iontodirel/4386765086/"
+ },
+ "kitchen": {
+  "file": "images/kitchen.webp",
+  "author": "Jimmy Tan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jimmytst/19355033680"
+ },
+ "knife": {
+  "file": "images/knife.webp",
+  "author": "Didriks",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dinnerseries/17862647801"
+ },
+ "lake": {
+  "file": "images/lake.webp",
+  "author": "Valdiney Pimenta",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/valdiney/1351664491"
+ },
+ "lamp": {
+  "file": "images/lamp.webp",
+  "author": "m anima",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/banky177/396593395"
+ },
+ "laptop": {
+  "file": "images/laptop.webp",
+  "author": "SOCIALisBETTER",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/27620885@N02/3512680754"
+ },
+ "library": {
+  "file": "images/library.webp",
+  "author": "jwalsh",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jwalsh_/10483486783"
+ },
+ "luggage": {
+  "file": "images/luggage.webp",
+  "author": "Ralph Hockens",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rhockens/2917219268"
+ },
+ "lunch": {
+  "file": "images/lunch.webp",
+  "author": "Kuruman",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kuruman/9772036283"
+ },
+ "machine": {
+  "file": "images/machine.webp",
+  "author": "Rosenfeld Media",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rosenfeldmedia/11496741923"
+ },
+ "magazine": {
+  "file": "images/magazine.webp",
+  "author": "Nesster",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nesster/3778302067"
+ },
+ "man": {
+  "file": "images/man.webp",
+  "author": "West Point - The U.S. Military Academy",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/west_point/5610115282"
+ },
+ "map": {
+  "file": "images/map.webp",
+  "author": "Kanesue",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/36749444@N06/5311121013"
+ },
+ "market": {
+  "file": "images/market.webp",
+  "author": "rduta",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rduta/3152606864"
+ },
+ "meat": {
+  "file": "images/meat.webp",
+  "author": "Emily C",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/603to212/5975467266"
+ },
+ "medicine": {
+  "file": "images/medicine.webp",
+  "author": "Health Gauge",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/healthgauge/20521050433"
+ },
+ "menu": {
+  "file": "images/menu.webp",
+  "author": "Missy Meyer",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/missymeyer/770629717"
+ },
+ "microscope": {
+  "file": "images/microscope.webp",
+  "author": "tuchodi",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tuchodi/4029430691"
+ },
+ "milk": {
+  "file": "images/milk.webp",
+  "author": "Day Donaldson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/thespeakernews/15479047167"
+ },
+ "mirror": {
+  "file": "images/mirror.webp",
+  "author": "geopungo",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/36319440@N05/15659350538"
+ },
+ "money": {
+  "file": "images/money.webp",
+  "author": "ANA BELÉN CANTERO PAZ",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/belencantero/5564182664"
+ },
+ "moon": {
+  "file": "images/moon.webp",
+  "author": "Graeme Maclean",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gee01/409254299"
+ },
+ "mother": {
+  "file": "images/mother.webp",
+  "author": "Sheila Hudson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/79557817@N00/16438924944"
+ },
+ "motorcycle": {
+  "file": "images/motorcycle.webp",
+  "author": "MattJo-tw",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mattjo/215905856"
+ },
+ "mountain": {
+  "file": "images/mountain.webp",
+  "author": "ogwen",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ogwen/58716737"
+ },
+ "museum": {
+  "file": "images/museum.webp",
+  "author": "Lonnie",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/hanataro/11402777163/"
+ },
+ "news": {
+  "file": "images/news.webp",
+  "author": "tirtmaster",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/78708032@N06/7981241971"
+ },
+ "newspaper": {
+  "file": "images/newspaper.webp",
+  "author": "Tomás J. Sepúlveda",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/tuguriodetom/627081047"
+ },
+ "olive": {
+  "file": "images/olive.webp",
+  "author": "Jorge Mejía peralta",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mejiaperalta/7027207573"
+ },
+ "onion": {
+  "file": "images/onion.webp",
+  "author": "HarmonyRae",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/harmonyraelingen/11923568224"
+ },
+ "oven": {
+  "file": "images/oven.webp",
+  "author": "CRYSTAL ROLFE",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/cryrolfe/3478369550"
+ },
+ "passenger": {
+  "file": "images/passenger.webp",
+  "author": "b r e n t",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bmh4you/224252972"
+ },
+ "passport": {
+  "file": "images/passport.webp",
+  "author": "Damian Bariexca",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/damian613/5077609023"
+ },
+ "pen": {
+  "file": "images/pen.webp",
+  "author": "kosheahan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kosheahan/8739090988"
+ },
+ "pencil": {
+  "file": "images/pencil.webp",
+  "author": "Jonathan Stonehouse",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gizmo_bunny/13976363507"
+ },
+ "people": {
+  "file": "images/people.webp",
+  "author": "Scott Rubin",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/apreche/6916715072/"
+ },
+ "performance": {
+  "file": "images/performance.webp",
+  "author": "Steven Depolo",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stevendepolo/6221538391"
+ },
+ "pharmacy": {
+  "file": "images/pharmacy.webp",
+  "author": "Sascha Pohflepp",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/saschapohflepp/2686818720"
+ },
+ "phone": {
+  "file": "images/phone.webp",
+  "author": "Ross Harmes",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/rossharmes/2911012830"
+ },
+ "photo": {
+  "file": "images/photo.webp",
+  "author": "Jerry Meaden",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/sworldguy/15230410357"
+ },
+ "pillow": {
+  "file": "images/pillow.webp",
+  "author": "Personal Creations",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/personalcreations/19736551928"
+ },
+ "pizza": {
+  "file": "images/pizza.webp",
+  "author": "Play Nice",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/playnice/5321762889"
+ },
+ "plate": {
+  "file": "images/plate.webp",
+  "author": "Keith Williamson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/elwillo/4726902602"
+ },
+ "police": {
+  "file": "images/police.webp",
+  "author": "AJD-999",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/emergencyalex999/17453280384"
+ },
+ "potato": {
+  "file": "images/potato.webp",
+  "author": "Wonderlane",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wonderlane/11037242196"
+ },
+ "presentation": {
+  "file": "images/presentation.webp",
+  "author": "FORES",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fores_se/9082596801"
+ },
+ "projector": {
+  "file": "images/projector.webp",
+  "author": "MIKI Yoshihito",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mujitra/3140617044"
+ },
+ "quarter": {
+  "file": "images/quarter.webp",
+  "author": "diveofficer",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/diveofficer/3111599944"
+ },
+ "radio": {
+  "file": "images/radio.webp",
+  "author": "Dwayne",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/twostoutmonks/635405165"
+ },
+ "receipt": {
+  "file": "images/receipt.webp",
+  "author": "Ben Sutherland",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/bensutherland/6303001082"
+ },
+ "research": {
+  "file": "images/research.webp",
+  "author": "Cameron Neylon",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/24801682@N08/2978799610"
+ },
+ "researcher": {
+  "file": "images/researcher.webp",
+  "author": "Bratislavská župa",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fotopavolfreso/5494315964"
+ },
+ "restaurant": {
+  "file": "images/restaurant.webp",
+  "author": "gsloan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gsloan/2710510635"
+ },
+ "rice": {
+  "file": "images/rice.webp",
+  "author": "babbagecabbage",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/babbagecabbage/3277081873"
+ },
+ "robot": {
+  "file": "images/robot.webp",
+  "author": "Marc Nozell",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/marcn/6801833004"
+ },
+ "ruler": {
+  "file": "images/ruler.webp",
+  "author": "mauroguanandi",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mauroguanandi/14796170428"
+ },
+ "salad": {
+  "file": "images/salad.webp",
+  "author": "Farther Along",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jcbrandon/20233767145"
+ },
+ "sandwich": {
+  "file": "images/sandwich.webp",
+  "author": "Lehigh Valley, PA",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/lehighvalleypa/5909644438"
+ },
+ "scarf": {
+  "file": "images/scarf.webp",
+  "author": "Martha W McQuade",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/uniform-studio/3231281499"
+ },
+ "school": {
+  "file": "images/school.webp",
+  "author": "romancerx9x",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/12978596@N06/15536579375/"
+ },
+ "scissors": {
+  "file": "images/scissors.webp",
+  "author": "Lauri Rantala",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wstryder/3402442472"
+ },
+ "screen": {
+  "file": "images/screen.webp",
+  "author": "FuFu Wolf",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/fufuwolf/8345201655"
+ },
+ "sea": {
+  "file": "images/sea.webp",
+  "author": "danny chu",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dan-nyc/4183537181"
+ },
+ "secondary school": {
+  "file": "images/secondary-school.webp",
+  "author": "Pascal Scheffers",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pascalscheffers/5719136319"
+ },
+ "seminar": {
+  "file": "images/seminar.webp",
+  "author": "Gobierno de Chile",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gobiernodechile/14879388683"
+ },
+ "server": {
+  "file": "images/server.webp",
+  "author": "Domas Mituzas",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/midom/423471686"
+ },
+ "shelf": {
+  "file": "images/shelf.webp",
+  "author": "Yuko Hara",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/yuko_ppp/2901816490"
+ },
+ "shirt": {
+  "file": "images/shirt.webp",
+  "author": "rødt.no",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/132060046@N04/17376971661"
+ },
+ "shoe": {
+  "file": "images/shoe.webp",
+  "author": "Stephanie Watson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/stephaniewatson/2630685151"
+ },
+ "shower": {
+  "file": "images/shower.webp",
+  "author": "Spring Dew",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/spring_dew/44588780"
+ },
+ "sign": {
+  "file": "images/sign.webp",
+  "author": "Braden Kowitz",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/kowitz/332301869"
+ },
+ "sofa": {
+  "file": "images/sofa.webp",
+  "author": "Mirry",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/la-mirry/2294746810"
+ },
+ "soup": {
+  "file": "images/soup.webp",
+  "author": "Toshimasa TANABE",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/ttanabe/3440517604"
+ },
+ "speech": {
+  "file": "images/speech.webp",
+  "author": "Nazionale Calcio",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nazionalecalcio/15112193271"
+ },
+ "stairs": {
+  "file": "images/stairs.webp",
+  "author": "Women&#x27;s eNews",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/wenews/4153354127/"
+ },
+ "star": {
+  "file": "images/star.webp",
+  "author": "thalling55",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/thalling/1347341011"
+ },
+ "strawberry": {
+  "file": "images/strawberry.webp",
+  "author": "Denis Vahrushev",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/dvahrushev/14477923034"
+ },
+ "street": {
+  "file": "images/street.webp",
+  "author": "Sascha Erni, .rb",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nggalai/7369308376"
+ },
+ "student": {
+  "file": "images/student.webp",
+  "author": "jim simonson",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://flickr.com/photos/68153746@N00/515236342"
+ },
+ "suitcase": {
+  "file": "images/suitcase.webp",
+  "author": "Art Poskanzer",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/posk/4125203115"
+ },
+ "sun": {
+  "file": "images/sun.webp",
+  "author": "Katrina Montivagant",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/asenseofplacephotography/3423473908"
+ },
+ "taxi": {
+  "file": "images/taxi.webp",
+  "author": "durdaneta",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/diego440/20682488820"
+ },
+ "tea": {
+  "file": "images/tea.webp",
+  "author": "netstrolling",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/netstrolling/5083141908"
+ },
+ "teacher": {
+  "file": "images/teacher.webp",
+  "author": "Matt DiGirolamo",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/medigirol/6996433654"
+ },
+ "team": {
+  "file": "images/team.webp",
+  "author": "Klearchos Kapoutsis",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/klearchos/3932335697"
+ },
+ "television": {
+  "file": "images/television.webp",
+  "author": "nyuhuhuu",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/nyuhuhuu/3139823688"
+ },
+ "text": {
+  "file": "images/text.webp",
+  "author": "Team Mendeley",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mendeley/19837191934"
+ },
+ "ticket": {
+  "file": "images/ticket.webp",
+  "author": "MyLifeStory",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mylifestory/2125375033"
+ },
+ "tooth": {
+  "file": "images/tooth.webp",
+  "author": "Bob  M ~",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/12463666@N03/20660066829"
+ },
+ "towel": {
+  "file": "images/towel.webp",
+  "author": "ong",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vairoj/5213629898"
+ },
+ "tradition": {
+  "file": "images/tradition.webp",
+  "author": "Selda Eigler",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/selda_eigler/8689414682"
+ },
+ "traffic": {
+  "file": "images/traffic.webp",
+  "author": "Joe Taylor",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/118037539@N03/12621203683"
+ },
+ "train": {
+  "file": "images/train.webp",
+  "author": "Michael",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/mgobbi/3159235034"
+ },
+ "training": {
+  "file": "images/training.webp",
+  "author": "Matt Morton-Allen",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/serilium/3075496603/"
+ },
+ "tree": {
+  "file": "images/tree.webp",
+  "author": "Justin Henry",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/zappowbang/158899734"
+ },
+ "trousers": {
+  "file": "images/trousers.webp",
+  "author": "LosMocanos.com",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/losmocanos/6531141887"
+ },
+ "truck": {
+  "file": "images/truck.webp",
+  "author": "Jasonk.",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jasonkelm/5296322265/"
+ },
+ "umbrella": {
+  "file": "images/umbrella.webp",
+  "author": "kiukey",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/77rain/238125340"
+ },
+ "university": {
+  "file": "images/university.webp",
+  "author": "Go Ikeda",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/usgo55/2410181395"
+ },
+ "vegetable": {
+  "file": "images/vegetable.webp",
+  "author": "El Gran Dee",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/elgrandee/3268360212"
+ },
+ "video": {
+  "file": "images/video.webp",
+  "author": "Robert MacEwan",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/macewan/3278674991"
+ },
+ "village": {
+  "file": "images/village.webp",
+  "author": "edmondo gnerre",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/edgnerre/2853819318"
+ },
+ "wall": {
+  "file": "images/wall.webp",
+  "author": "Moriz mdz",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/26947400@N06/3112131864"
+ },
+ "washing machine": {
+  "file": "images/washing-machine.webp",
+  "author": "July Pastorello",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/pucky_longfellow/10035002833"
+ },
+ "water": {
+  "file": "images/water.webp",
+  "author": "JennRation Design",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/jennrationdesign/4969185611"
+ },
+ "website": {
+  "file": "images/website.webp",
+  "author": "anh vu nguyen",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/vuxuong/21592795765"
+ },
+ "wedding": {
+  "file": "images/wedding.webp",
+  "author": "followsean",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/51035749991@N01/2093474520"
+ },
+ "wheel": {
+  "file": "images/wheel.webp",
+  "author": "Iwan Gabovitch",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/qubodup/20599520061"
+ },
+ "window": {
+  "file": "images/window.webp",
+  "author": "Marko Ahtisaari",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/moia/6138870321"
+ },
+ "woman": {
+  "file": "images/woman.webp",
+  "author": "Bundestagsfraktion Bündnis 90/Die Grünen",
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/gruene-bundestag/14328445614"
+ },
+ "key": {
+  "file": "images/key.webp",
+  "author": "Pittigrilli",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Door_key_for_lock_type_BKS_Janus_on_keyring.jpg"
+ },
+ "computer": {
+  "file": "images/computer.webp",
+  "author": "Microrao",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Classic_desktop_computer.jpg"
+ },
+ "soap": {
+  "file": "images/soap.webp",
+  "author": "Bernard Gagnon",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aleppo_soap_01.jpg"
+ },
+ "coffee": {
+  "file": "images/coffee.webp",
+  "author": "Julius Schorzman",
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG"
+ },
+ "lemon": {
+  "file": "images/lemon.webp",
+  "author": "Ivar Leidus",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg"
+ },
+ "pepper": {
+  "file": "images/pepper.webp",
+  "author": "Ryan Snyder",
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Peppercorns_(4422070187).jpg"
+ },
+ "city": {
+  "file": "images/city.webp",
+  "author": "King of Hearts",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg"
+ },
+ "baby": {
+  "file": "images/baby.webp",
+  "author": "Vyacheslav Argenberg",
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Baby,_Baby_face,_Moscow,_Russia.jpg"
+ },
+ "salt": {
+  "file": "images/salt.webp",
+  "author": "Dubravko Sorić SoraZG on Flickr",
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg"
+ },
+ "juice": {
+  "file": "images/juice.webp",
+  "author": "Agency of the United States Department of Agriculture Edited Version by: Arad",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg"
+ },
+ "orange": {
+  "file": "images/orange.webp",
+  "author": "Ivar Leidus",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+ },
+ "mouth": {
+  "file": "images/mouth.webp",
+  "author": "Original: Genusfotografen (Tomas Gunnarsson) Modified: Own work",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Adult_human_mouth_(modified).jpg"
+ },
+ "arm": {
+  "file": "images/arm.webp",
+  "author": "אנדר-ויק",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arm2.jpg"
+ },
+ "paper": {
+  "file": "images/paper.webp",
+  "author": "Simon Blackler (Krystal Hosting t/a PublicBenefit.uk)",
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nominet-2021-egm-members-list-on-paper-575-pages.jpg"
+ },
+ "colour": {
+  "file": "images/colour.webp",
+  "author": "Chevre",
+  "license": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Colored_pencils_chevre.jpg"
+ },
+ "station": {
+  "file": "images/station.webp",
+  "author": "Syohei Arai",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Odawara-eki-2005-5-4_13.jpg"
+ },
+ "platform": {
+  "file": "images/platform.webp",
+  "author": "User:Araisyohei",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Station-2005-7-21_4.jpg"
+ },
+ "tourist": {
+  "file": "images/tourist.webp",
+  "author": "Roger Jones",
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tourists_posing_for_the_camera_-_geograph.org.uk_-_2803924.jpg"
+ },
+ "author": {
+  "file": "images/author.webp",
+  "author": "Dash8mama",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Author_Christian_Hurst_at_Tattered_Corners_Bookstore.jpg"
+ },
+ "panel": {
+  "file": "images/panel.webp",
+  "author": "Sajid Reza Karim",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wikinandini_panel_discussion_1.jpg"
+ }
+}

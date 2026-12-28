@@ -1,0 +1,120 @@
+# 19|Karşılıklı konuşma|Conversation
+conversation|n|sohbet, konuşma|We had a long conversation.|Uzun bir sohbet ettik.|I want to keep a conversation going.|Sohbeti sürdürebilmek istiyorum.|start a conversation;have a conversation|talk|
+talk|v|konuşmak|Can we talk for a minute?|Bir dakika konuşabilir miyiz?|She talked about her research.|Araştırmasından bahsetti.|talk about;talk to|speak|
+chat|v|sohbet etmek|We chatted over coffee.|Kahve içerken sohbet ettik.|I chat with teachers from other countries.|Başka ülkelerden öğretmenlerle sohbet ederim.|chat with;chat online|talk|
+message|n|mesaj|Did you get my message?|Mesajımı aldın mı?|What is the key message of your poster?|Posterinin ana mesajı ne?|send a message;key message|note|
+email|n|e-posta|I'll send you an email.|Sana e-posta göndereceğim.|She answers emails in the morning.|E-postaları sabah yanıtlar.|send an email;email address||
+reply|v|yanıtlamak|Please reply by Monday.|Lütfen pazartesiye kadar yanıtlayın.|He didn't reply to my question.|Soruma karşılık vermedi.|reply to;reply all|respond|ask
+respond|v|karşılık vermek|How did the students respond?|Öğrenciler nasıl tepki verdi?|I need time to respond to difficult questions.|Zor sorulara cevap vermek için zamana ihtiyacım var.|respond to;respond quickly|reply|ignore
+interrupt|v|sözünü kesmek|Sorry to interrupt.|Böldüğüm için özür dilerim.|The coach doesn't interrupt every mistake.|Koç her hatada söz kesmiyor.|interrupt someone|cut in|
+mention|v|bahsetmek|You mentioned a new study.|Yeni bir çalışmadan söz ettin.|Don't forget to mention your co-author.|Ortak yazarını anmayı unutma.|as mentioned;not to mention|refer to|
+describe|v|betimlemek, tarif etmek|Can you describe your school?|Okulunu anlatabilir misin?|The paper describes a new tool.|Makale yeni bir aracı tanımlıyor.|describe in detail|portray|
+express|v|ifade etmek|I can't express my idea well.|Fikrimi iyi ifade edemiyorum.|She expressed her thanks.|Teşekkürlerini iletti.|express an opinion;express yourself|convey|
+pronounce|v|telaffuz etmek|How do you pronounce this?|Bu nasıl telaffuz edilir?|I find it hard to pronounce the th sound.|Th sesini çıkarmakta zorlanıyorum.|pronounce a word;pronounce correctly|say|
+pronunciation|n|telaffuz|My pronunciation is getting better.|Telaffuzum iyileşiyor.|Listen to the pronunciation twice.|Telaffuzu iki kez dinle.|good pronunciation|accent|
+accent|n|aksan|I have a Turkish accent.|Türk aksanım var.|The speaker has a Canadian accent.|Konuşmacının Kanada aksanı var.|strong accent;British accent||
+voice|n|ses|She has a clear voice.|Net bir sesi var.|Don't be afraid to use your voice.|Sesini kullanmaktan çekinme.|loud voice;in a low voice|tone|
+sound|v|gibi gelmek, kulağa gelmek|That sounds great.|Kulağa harika geliyor.|Your sentence sounds natural now.|Cümlen artık doğal duyuluyor.|sounds good;sound like|seem|
+loud|adj|yüksek sesli|The music is too loud.|Müzik çok yüksek.|Read the dialogue in a loud voice.|Diyaloğu yüksek sesle oku.|loud noise;loud voice|noisy|quiet
+clear|adj|net, açık|Your explanation was very clear.|Açıklaman çok netti.|Is that clear?|Anlaşıldı mı?|clear idea;make it clear|plain|unclear
+slowly|adv|yavaşça|Please speak slowly.|Lütfen yavaş konuşun.|Slowly, my listening improved.|Zamanla dinlemem gelişti.|speak slowly||quickly
+quickly|adv|hızla|He quickly understood the task.|Görevi çabucak kavradı.|Words are forgotten quickly without review.|Tekrar edilmeyen kelimeler hızla unutulur.|very quickly|fast|slowly
+again|adv|tekrar, yine|Could you say that again?|Tekrar söyler misiniz?|I listened again and understood more.|Tekrar dinleyince daha çok anladım.|once again;try again|once more|
+anyway|adv|neyse, her hâlükârda|Anyway, let's get back to our topic.|Neyse, konumuza dönelim.|It was raining, but we went anyway.|Yağmur yağıyordu ama yine de gittik.|anyway, so|anyhow|
+by the way|phr|bu arada|By the way, did you see the email?|Bu arada e-postayı gördün mü?|I'm from Turkey, by the way.|Bu arada ben Türkiye'denim.|by the way|incidentally|
+of course|phr|tabii ki|Of course you can.|Tabii ki yapabilirsin.|Of course, there are limits.|Elbette sınırlar var.|of course not|certainly|
+in fact|phr|aslında, hatta|In fact, I agree with you.|Aslında sana katılıyorum.|It is not rare; in fact, it is common.|Nadir değil, hatta yaygın.|in fact|actually|
+I see|phr|anlıyorum|I see, so you teach science.|Anladım, yani fen öğretiyorsunuz.|I see your point.|Ne demek istediğini anlıyorum.|I see what you mean|I understand|
+I guess|phr|sanırım|I guess you're right.|Sanırım haklısın.|It will take an hour, I guess.|Bir saat sürer herhalde.|I guess so|I suppose|
+exactly|adv|aynen, tam olarak|Yes, exactly.|Evet, aynen öyle.|That's not exactly what I meant.|Demek istediğim tam olarak bu değildi.|not exactly|precisely|
+absolutely|adv|kesinlikle|Absolutely, I agree.|Kesinlikle katılıyorum.|It's absolutely necessary to rest.|Dinlenmek kesinlikle gerekli.|absolutely right|totally|
+kind of|phr|bir bakıma, sanki|I'm kind of tired.|Biraz yorgun gibiyim.|What kind of music do you like?|Ne tür müzik seversin?|kind of like;what kind of|sort of|
+let me think|phr|bir düşüneyim|Let me think for a second.|Bir saniye düşüneyim.|That's a good question; let me think.|Güzel soru, bir düşüneyim.|let me think about it||
+go on|phr|devam etmek|Please go on.|Lütfen devam edin.|What is going on here?|Burada neler oluyor?|go on doing|continue|stop
+come up with|phr|(fikir) bulmak|She came up with a great idea.|Harika bir fikir buldu.|I can't come up with the right word.|Doğru kelimeyi bulamıyorum.|come up with a plan|think of|
+find out|phr|öğrenmek, keşfetmek|I want to find out more.|Daha fazlasını öğrenmek istiyorum.|We found out that the room had changed.|Salonun değiştiğini öğrendik.|find out about|discover|
+give up|phr|vazgeçmek|Don't give up.|Vazgeçme.|She never gives up on a student.|Hiçbir öğrencisinden vazgeçmez.|give up on;give up doing|quit|continue
+figure out|phr|çözmek, anlamak|I can't figure out this sentence.|Bu cümleyi çözemiyorum.|We figured out how to use the software.|Yazılımın nasıl kullanıldığını çözdük.|figure out how|work out|
+look forward to|phr|dört gözle beklemek|I look forward to your reply.|Yanıtınızı bekliyorum.|We are looking forward to the conference.|Konferansı iple çekiyoruz.|look forward to meeting|anticipate|dread
+take part in|phr|-e katılmak|Many teachers took part in the study.|Birçok öğretmen çalışmaya katıldı.|Would you like to take part in the workshop?|Atölyeye katılmak ister misiniz?|take part in a project|participate|
+keep in touch|phr|iletişimde kalmak|Let's keep in touch.|Haberleşelim.|I keep in touch with my old students.|Eski öğrencilerimle iletişimi sürdürürüm.|keep in touch with|stay in contact|
+# 20|Medya, podcast ve teknoloji|Media, podcasts and technology
+podcast|n|podcast|I listen to a podcast every morning.|Her sabah bir podcast dinlerim.|This podcast is about education.|Bu podcast eğitimle ilgili.|podcast episode;host a podcast||
+episode|n|bölüm|Did you hear the last episode?|Son bölümü dinledin mi?|Each episode is five minutes long.|Her bölüm beş dakika.|new episode|part|
+news|n|haber|I read the news in English.|Haberleri İngilizce okuyorum.|That's great news!|Harika haber!|breaking news;good news||
+newspaper|n|gazete|My father reads a newspaper.|Babam gazete okur.|The story appeared in a local newspaper.|Haber yerel bir gazetede çıktı.|daily newspaper|paper|
+magazine|n|dergi|I bought a science magazine.|Bir bilim dergisi aldım.|She writes for an education magazine.|Bir eğitim dergisine yazıyor.|fashion magazine|journal|
+radio|n|radyo|I heard it on the radio.|Radyoda duydum.|Radio helps you train your ear.|Radyo kulağını eğitir.|on the radio;radio station||
+film|n|film|We watched a French film.|Bir Fransız filmi izledik.|The film has English subtitles.|Filmin İngilizce altyazısı var.|watch a film|movie|
+series|n|dizi; seri|I'm watching a new series.|Yeni bir dizi izliyorum.|We planned a series of workshops.|Bir dizi atölye planladık.|TV series;a series of||
+scene|n|sahne|That was a funny scene.|Komik bir sahneydi.|Practise the scene with a partner.|Sahneyi bir eşle çalış.|opening scene||
+character|n|karakter|Which character do you like?|Hangi karakteri seviyorsun?|She played the main character.|Başrolü oynadı.|main character|role|
+subtitle|n|altyazı|Turn on the subtitles.|Altyazıyı aç.|Try watching without subtitles first.|Önce altyazısız izlemeyi dene.|English subtitles|caption|
+screen|n|ekran|The screen is too small.|Ekran çok küçük.|Please share your screen.|Lütfen ekranını paylaş.|share your screen;touch screen|display|
+video|n|video|I watched a video about space.|Uzayla ilgili bir video izledim.|The students made a short video.|Öğrenciler kısa bir video çekti.|video clip;make a video|clip|
+audio|n|ses kaydı|The audio quality is poor.|Ses kalitesi kötü.|Listen to the audio and repeat.|Ses kaydını dinleyip tekrar edin.|audio file;audio guide|sound|
+record|v|kaydetmek|Can I record the lesson?|Dersi kaydedebilir miyim?|Record your voice and compare it.|Sesini kaydet ve karşılaştır.|record a video;voice recording|tape|
+play|v|oynatmak; oynamak; çalmak|Press here to play the audio.|Sesi çalmak için buraya bas.|The children are playing outside.|Çocuklar dışarıda oynuyor.|play a game;play music||pause
+pause|v|duraklatmak|Pause the video and repeat.|Videoyu durdurup tekrar et.|She paused before answering.|Cevap vermeden önce duraksadı.|pause for a moment|stop|play
+download|v|indirmek|Download the app.|Uygulamayı indir.|I downloaded the article.|Makaleyi indirdim.|download a file|save|upload
+upload|v|yüklemek|Upload your poster by Friday.|Posterini cumaya kadar yükle.|He uploaded a video of his talk.|Konuşmasının videosunu yükledi.|upload a file||download
+internet|n|internet|The internet is slow here.|Burada internet yavaş.|I found it on the internet.|İnternette buldum.|internet connection;on the internet|web|
+website|n|web sitesi|Check the conference website.|Konferansın sitesine bak.|Our school website has been updated.|Okul sitemiz güncellendi.|visit a website|site|
+online|adj|çevrim içi|I take an online course.|Çevrim içi bir kurs alıyorum.|Registration is online.|Kayıt internetten.|online course;go online|virtual|offline
+app|n|uygulama|This app reminds me to study.|Bu uygulama çalışmamı hatırlatıyor.|I use a flashcard app.|Kelime kartı uygulaması kullanıyorum.|mobile app;download an app|application|
+phone|n|telefon|My phone is charging.|Telefonum şarj oluyor.|Can I call you on the phone?|Seni telefondan arayabilir miyim?|mobile phone;on the phone||
+laptop|n|dizüstü bilgisayar|I bring my laptop to school.|Okula dizüstümü getiririm.|Her laptop is very light.|Dizüstü çok hafif.|open a laptop|notebook computer|
+keyboard|n|klavye|I type fast on this keyboard.|Bu klavyede hızlı yazıyorum.|The keyboard is not working.|Klavye çalışmıyor.|keyboard shortcut||
+password|n|şifre|I forgot my password.|Şifremi unuttum.|Never share your password.|Şifreni asla paylaşma.|reset your password|code|
+account|n|hesap (üyelik)|Create a free account.|Ücretsiz hesap oluştur.|I logged into my account.|Hesabıma giriş yaptım.|bank account;create an account||
+search|v|aramak|I searched for the article.|Makaleyi aradım.|Search the library database first.|Önce kütüphane veri tabanını tara.|search for;search engine|look for|
+click|v|tıklamak|Click the word to hear it.|Duymak için kelimeye tıkla.|I clicked the wrong button.|Yanlış düğmeye tıkladım.|click on;double click|press|
+button|n|düğme|Press the red button.|Kırmızı düğmeye bas.|There's a button for slow speed.|Yavaş hız için bir düğme var.|press a button|key|
+file|n|dosya|I saved the file.|Dosyayı kaydettim.|Please send the file as a PDF.|Lütfen dosyayı PDF olarak gönderin.|open a file;attach a file|document|
+link|n|bağlantı|Send me the link.|Bağlantıyı gönder.|There is a link between sleep and memory.|Uyku ile hafıza arasında bağ var.|click a link;a link between|connection|
+connection|n|bağlantı|The connection is weak.|Bağlantı zayıf.|I see a connection between these ideas.|Bu fikirler arasında bir bağ görüyorum.|internet connection|link|
+device|n|cihaz|Students can use any device.|Öğrenciler istedikleri cihazı kullanabilir.|Turn off your electronic devices.|Elektronik cihazlarınızı kapatın.|mobile device;electronic device|gadget|
+battery|n|pil, batarya|My battery is low.|Şarjım az.|The camera needs a new battery.|Kameraya yeni pil lazım.|battery life;low battery||
+social media|n|sosyal medya|I spend too much time on social media.|Sosyal medyada fazla vakit geçiriyorum.|Teachers share ideas on social media.|Öğretmenler sosyal medyada fikir paylaşır.|social media account||
+information|n|bilgi|I need more information.|Daha fazla bilgiye ihtiyacım var.|Check the information before you share it.|Paylaşmadan önce bilgiyi doğrula.|personal information;for your information|data|
+technology|n|teknoloji|Technology changes fast.|Teknoloji hızlı değişiyor.|We use technology to support learning.|Öğrenmeyi desteklemek için teknoloji kullanıyoruz.|educational technology;new technology||
+# 21|Kişisel gelişim ve alışkanlıklar|Personal growth and habits
+habit|n|alışkanlık|Reading is a good habit.|Okumak iyi bir alışkanlık.|I want to build a study habit.|Çalışma alışkanlığı kazanmak istiyorum.|build a habit;bad habit|routine|
+progress|n|ilerleme|You are making progress.|İlerliyorsun.|The app tracks my progress.|Uygulama ilerlememi takip ediyor.|make progress;progress report|advance|
+effort|n|çaba|It takes time and effort.|Zaman ve çaba ister.|Thank you for your effort.|Emeğin için teşekkürler.|make an effort;worth the effort||
+skill|n|beceri|Speaking is a skill.|Konuşmak bir beceridir.|We practise listening skills daily.|Her gün dinleme becerisi çalışırız.|language skills;develop a skill|ability|
+ability|n|yetenek, yeti|She has the ability to explain clearly.|Net anlatma yeteneği var.|The test measures reading ability.|Test okuma becerisini ölçüyor.|ability to;natural ability|capacity|inability
+knowledge|n|bilgi birikimi|He has a good knowledge of history.|Tarih bilgisi iyi.|Knowledge grows when we share it.|Bilgi paylaştıkça büyür.|general knowledge;prior knowledge|understanding|ignorance
+confidence|n|özgüven|I need more confidence.|Daha fazla özgüvene ihtiyacım var.|Small successes build confidence.|Küçük başarılar özgüven kazandırır.|build confidence;with confidence|self-belief|doubt
+focus|v|odaklanmak|Focus on one thing at a time.|Her seferinde tek şeye odaklan.|The study focuses on teachers.|Çalışma öğretmenlere odaklanıyor.|focus on|concentrate|
+concentrate|v|dikkatini toplamak|I can't concentrate with this noise.|Bu gürültüde dikkatimi toplayamıyorum.|Concentrate on the meaning first.|Önce anlama yoğunlaş.|concentrate on|focus|
+motivate|v|motive etmek|Good feedback motivates me.|İyi geri bildirim beni motive eder.|How do you motivate your students?|Öğrencilerini nasıl motive ediyorsun?|motivate students|encourage|discourage
+encourage|v|teşvik etmek|My teacher encouraged me to speak.|Öğretmenim beni konuşmaya teşvik etti.|We encourage questions.|Soru sorulmasını teşvik ederiz.|encourage someone to|support|discourage
+develop|v|geliştirmek|I want to develop my speaking.|Konuşmamı geliştirmek istiyorum.|They developed a new curriculum.|Yeni bir öğretim programı geliştirdiler.|develop skills;develop a plan|build|
+increase|v|artırmak|We will increase the speed gradually.|Hızı kademeli artıracağız.|The number of users increased.|Kullanıcı sayısı arttı.|increase by;increase in|raise|decrease
+reduce|v|azaltmak|I want to reduce screen time.|Ekran süresini azaltmak istiyorum.|The app reduces the daily load if needed.|Uygulama gerekirse günlük yükü azaltır.|reduce stress;reduce costs|lower|increase
+balance|n|denge|Keep a balance between work and rest.|İş ve dinlenme arasında denge kur.|The course has a good balance of skills.|Derste beceriler iyi dengelenmiş.|work-life balance;keep your balance|equilibrium|
+energy|n|enerji|I have no energy today.|Bugün hiç enerjim yok.|The lesson was full of energy.|Ders enerji doluydu.|full of energy;save energy|vigour|
+wellbeing|n|esenlik, iyi oluş|Exercise improves wellbeing.|Egzersiz esenliği artırır.|Schools should care about teacher wellbeing.|Okullar öğretmen iyi oluşunu önemsemeli.|student wellbeing|welfare|
+review|v|tekrar etmek, gözden geçirmek|I review words before bed.|Yatmadan önce kelime tekrar ederim.|Two experts reviewed the paper.|Makaleyi iki uzman değerlendirdi.|review notes;peer review|revise|
+memorize|v|ezberlemek|I don't want to just memorize rules.|Sadece kural ezberlemek istemiyorum.|He memorized the whole speech.|Bütün konuşmayı ezberledi.|memorize words|learn by heart|forget
+recall|v|geri çağırmak, anımsamak|Try to recall the word before you look.|Bakmadan önce kelimeyi hatırlamaya çalış.|I can't recall the author's name.|Yazarın adını anımsayamıyorum.|active recall|remember|forget
+repetition|n|tekrar|Repetition helps memory.|Tekrar belleğe yardım eder.|Spaced repetition is very effective.|Aralıklı tekrar çok etkilidir.|spaced repetition|review|
+attitude|n|tutum|A positive attitude helps.|Olumlu tutum yardımcı olur.|The survey measures teachers' attitudes.|Anket öğretmen tutumlarını ölçüyor.|positive attitude;attitude towards|outlook|
+behaviour|n|davranış|The child's behaviour improved.|Çocuğun davranışı düzeldi.|We observed classroom behaviour.|Sınıf içi davranışı gözlemledik.|good behaviour|conduct|
+mind|n|zihin|Keep your mind active.|Zihnini aktif tut.|Please keep this in mind.|Lütfen bunu aklında tut.|keep in mind;make up your mind|brain|body
+brain|n|beyin|The brain needs sleep to learn.|Beyin öğrenmek için uykuya ihtiyaç duyar.|Use your brain before the app.|Uygulamadan önce kafanı kullan.|human brain;brain activity|mind|
+strength|n|güçlü yön|Patience is my strength.|Sabır güçlü yanımdır.|We all have strengths and weaknesses.|Hepimizin güçlü ve zayıf yanları var.|strengths and weaknesses|asset|weakness
+weakness|n|zayıf yön|Listening is my weakness.|Dinleme zayıf yönüm.|The study has one main weakness.|Çalışmanın temel bir zayıflığı var.|main weakness|limitation|strength
+feedback|n|geri bildirim|Thanks for your feedback.|Geri bildirimin için teşekkürler.|Students need quick feedback.|Öğrencilerin hızlı geri bildirime ihtiyacı var.|give feedback;constructive feedback|comments|
+gradually|adv|kademeli olarak|My English is gradually improving.|İngilizcem yavaş yavaş gelişiyor.|The text gets harder gradually.|Metin kademeli olarak zorlaşıyor.|increase gradually|little by little|suddenly
+regularly|adv|düzenli olarak|I exercise regularly.|Düzenli spor yaparım.|Review regularly to remember.|Hatırlamak için düzenli tekrar et.|meet regularly|consistently|rarely
+efficient|adj|verimli|This is an efficient way to study.|Bu verimli bir çalışma yolu.|The new system is more efficient.|Yeni sistem daha verimli.|energy efficient;highly efficient|productive|inefficient
+effective|adj|etkili|Shadowing is effective for fluency.|Gölgeleme akıcılık için etkilidir.|We need effective feedback.|Etkili geri bildirime ihtiyacımız var.|highly effective;effective method|successful|ineffective
+challenge yourself|phr|kendini zorlamak|Challenge yourself to speak for two minutes.|İki dakika konuşmak için kendini zorla.|I like to challenge myself with new texts.|Yeni metinlerle kendimi zorlamayı severim.|challenge yourself to|push yourself|
+accomplish|v|başarıyla tamamlamak|I accomplished a lot today.|Bugün çok iş başardım.|What do you want to accomplish this year?|Bu yıl neyi başarmak istiyorsun?|accomplish a task;accomplish a goal|achieve|
+fluent|adj|akıcı|I want to become fluent.|Akıcı konuşmak istiyorum.|She is fluent in three languages.|Üç dili akıcı konuşuyor.|fluent in;fluent speaker|articulate|
+fluency|n|akıcılık|Fluency comes from using what you know.|Akıcılık bildiğini kullanmaktan gelir.|The activity builds reading fluency.|Etkinlik okuma akıcılığını geliştirir.|improve fluency|ease|
+accurate|adj|doğru, hatasız|Try to be accurate, but don't stop talking.|Doğru olmaya çalış ama konuşmayı kesme.|We need accurate data.|Doğru veriye ihtiyacımız var.|accurate information|precise|inaccurate
+vocabulary|n|söz varlığı|I want a larger vocabulary.|Daha geniş bir kelime dağarcığı istiyorum.|This text has academic vocabulary.|Bu metinde akademik sözcükler var.|expand your vocabulary|words|
+grammar|n|dil bilgisi|My grammar is better than my speaking.|Dil bilgim konuşmamdan iyi.|Grammar helps you express meaning.|Dil bilgisi anlam aktarmana yardım eder.|grammar rule;grammar mistake||

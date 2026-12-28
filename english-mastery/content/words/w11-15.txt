@@ -1,0 +1,157 @@
+# 11|Seyahat ve havalimanı|Travel and the airport
+travel|v|seyahat etmek|I love travelling by train.|Trenle seyahat etmeyi severim.|She travels abroad for conferences.|Konferanslar için yurt dışına gider.|travel abroad;travel by plane|journey|stay
+trip|n|gezi, seyahat|We had a great trip to Cappadocia.|Kapadokya'ya harika bir gezi yaptık.|How was your business trip?|İş seyahatin nasıldı?|business trip;school trip|journey|
+holiday|n|tatil|Where did you go on holiday?|Tatilde nereye gittin?|The school holiday starts next week.|Okul tatili haftaya başlıyor.|on holiday;summer holiday|vacation|
+airport|n|havalimanı|We arrived at the airport early.|Havalimanına erken geldik.|The airport is far from the city.|Havalimanı şehre uzak.|at the airport;airport shuttle||
+flight|n|uçuş|My flight to Toronto is long.|Toronto uçuşum uzun.|The flight was cancelled.|Uçuş iptal edildi.|direct flight;catch a flight||
+passport|n|pasaport|May I see your passport?|Pasaportunuzu görebilir miyim?|My passport expires next year.|Pasaportumun süresi gelecek yıl doluyor.|passport control;renew a passport||
+visa|n|vize|I need a visa to visit Canada.|Kanada'ya gitmek için vizeye ihtiyacım var.|Apply for your visa early.|Vizene erken başvur.|apply for a visa;visitor visa||
+luggage|n|bagaj|Where can I collect my luggage?|Bagajımı nereden alabilirim?|You can take one piece of hand luggage.|Bir parça el bagajı alabilirsiniz.|hand luggage;luggage tag|baggage|
+suitcase|n|valiz, bavul|I packed my suitcase last night.|Dün gece valizimi hazırladım.|His suitcase is very heavy.|Valizi çok ağır.|pack a suitcase|case|
+pack|v|bavul hazırlamak|I haven't packed yet.|Henüz bavulumu hazırlamadım.|Don't forget to pack your charger.|Şarj aletini koymayı unutma.|pack a bag;pack up||unpack
+gate|n|kapı (havalimanı)|Please go to gate twelve.|Lütfen on iki numaralı kapıya gidin.|The gate closes in ten minutes.|Kapı on dakika sonra kapanıyor.|boarding gate;departure gate||
+boarding pass|n|biniş kartı|Show your boarding pass at the gate.|Kapıda biniş kartınızı gösterin.|I saved my boarding pass on my phone.|Biniş kartımı telefonuma kaydettim.|print a boarding pass||
+check in|phr|giriş yapmak (check-in)|We can check in online.|İnternetten check-in yapabiliriz.|I'd like to check in, please.|Giriş yapmak istiyorum lütfen.|online check-in;check-in desk|register|check out
+departure|n|kalkış, ayrılış|The departure time has changed.|Kalkış saati değişti.|Wait in the departure lounge.|Gidiş salonunda bekleyin.|departure time;departure board||arrival
+arrival|n|varış, geliş|Our arrival was delayed.|Varışımız gecikti.|Meet me in the arrivals hall.|Gelen yolcu salonunda karşıla beni.|arrival time;on arrival||departure
+customs|n|gümrük|We went through customs quickly.|Gümrükten hızlıca geçtik.|Do you have anything to declare at customs?|Gümrükte beyan edeceğiniz bir şey var mı?|customs officer;go through customs||
+abroad|adv|yurt dışında|I have never studied abroad.|Hiç yurt dışında okumadım.|She often goes abroad for work.|İş için sık sık yurt dışına gider.|go abroad;study abroad|overseas|at home
+foreign|adj|yabancı|Learning a foreign language takes time.|Yabancı dil öğrenmek zaman alır.|We had foreign guests at school.|Okulda yabancı konuklarımız vardı.|foreign language;foreign country|overseas|domestic
+tourist|n|turist|The city is full of tourists.|Şehir turist dolu.|I'm here as a tourist.|Turist olarak buradayım.|tourist information;tourist attraction|visitor|local
+guide|n|rehber|Our guide spoke slowly and clearly.|Rehberimiz yavaş ve net konuştu.|This guide explains the poster rules.|Bu kılavuz poster kurallarını açıklıyor.|tour guide;study guide||
+museum|n|müze|The museum is free on Sundays.|Müze pazar günleri ücretsiz.|We spent the afternoon at the museum.|Öğleden sonrayı müzede geçirdik.|art museum;science museum|gallery|
+sea|n|deniz|We swam in the sea.|Denizde yüzdük.|Our hotel has a sea view.|Otelimiz deniz manzaralı.|by the sea;sea view|ocean|
+beach|n|plaj|The children played on the beach.|Çocuklar plajda oynadı.|I like walking on the beach in winter.|Kışın sahilde yürümeyi severim.|sandy beach;on the beach|shore|
+mountain|n|dağ|We climbed a mountain near Bolu.|Bolu yakınında bir dağa tırmandık.|I have a mountain of papers to read.|Okuyacak yığınla kâğıdım var.|climb a mountain;mountain village|peak|
+lake|n|göl|There is a huge lake near Toronto.|Toronto yakınında kocaman bir göl var.|We had a picnic by the lake.|Göl kenarında piknik yaptık.|by the lake;lake shore||
+camera|n|fotoğraf makinesi, kamera|I took my camera with me.|Kameramı yanıma aldım.|Turn on your camera for the online meeting.|Çevrim içi toplantıda kameranı aç.|digital camera;camera lens||
+photo|n|fotoğraf|Can you take a photo of us?|Bizim bir fotoğrafımızı çeker misiniz?|I took a photo of the poster.|Posterin fotoğrafını çektim.|take a photo;family photo|picture|
+view|n|manzara; görüş|The view from the room is amazing.|Odadan manzara harika.|In my view, the method is useful.|Bence yöntem yararlı.|point of view;room with a view|scene|
+weather|n|hava durumu|What's the weather like today?|Bugün hava nasıl?|The weather in April can change quickly.|Nisanda hava çabuk değişebilir.|good weather;weather forecast|climate|
+sunny|adj|güneşli|It's a sunny day.|Güneşli bir gün.|We hope for sunny weather.|Güneşli hava umuyoruz.|sunny day;sunny weather|bright|cloudy
+rain|v|yağmur yağmak|It's raining again.|Yine yağmur yağıyor.|If it rains, we'll stay inside.|Yağmur yağarsa içeride kalırız.|heavy rain;rain hard|pour|
+snow|n|kar|There is snow on the roads.|Yollarda kar var.|The children love playing in the snow.|Çocuklar karda oynamayı sever.|heavy snow;snow storm||
+warm|adj|ılık, sıcak|Wear warm clothes.|Sıcak tutan giysiler giy.|They gave us a warm welcome.|Bizi sıcak karşıladılar.|warm weather;warm welcome|mild|cool
+cold|adj|soğuk|The water is cold.|Su soğuk.|It's too cold to walk.|Yürümek için fazla soğuk.|cold weather;freezing cold|chilly|hot
+hot|adj|sıcak|Be careful, the coffee is hot.|Dikkat et, kahve sıcak.|Summers are hot in Adana.|Adana'da yazlar sıcaktır.|hot water;hot topic|warm|cold
+wind|n|rüzgâr|The wind is very strong near the lake.|Göl kenarında rüzgâr çok sert.|The wind blew my papers away.|Rüzgâr kâğıtlarımı uçurdu.|strong wind;wind speed|breeze|
+embassy|n|büyükelçilik|I have an appointment at the embassy.|Büyükelçilikte randevum var.|The embassy asked for more documents.|Büyükelçilik ek belge istedi.|the Canadian embassy|consulate|
+currency|n|para birimi|What currency do they use in Canada?|Kanada'da hangi para birimi kullanılıyor?|You can exchange currency at the airport.|Havalimanında döviz bozdurabilirsiniz.|local currency;foreign currency|money|
+border|n|sınır|We crossed the border by bus.|Sınırı otobüsle geçtik.|Good ideas cross borders.|İyi fikirler sınır tanımaz.|cross the border;border control|frontier|
+# 12|Otel ve restoran|Hotel and restaurant
+hotel|n|otel|The hotel is close to the conference center.|Otel konferans merkezine yakın.|We stayed in a small hotel.|Küçük bir otelde kaldık.|stay at a hotel;hotel room||
+book|v|rezervasyon yapmak|I'd like to book a room.|Bir oda ayırtmak istiyorum.|Book your flights early.|Uçak biletini erken al.|book a room;book a table|reserve|cancel
+reservation|n|rezervasyon|I have a reservation under Kaya.|Kaya adına rezervasyonum var.|You can change your reservation online.|Rezervasyonunuzu internetten değiştirebilirsiniz.|make a reservation;confirm a reservation|booking|
+reception|n|resepsiyon; karşılama|Ask at reception.|Resepsiyona sorun.|There is a welcome reception on Friday.|Cuma günü karşılama resepsiyonu var.|reception desk;welcome reception||
+guest|n|misafir|Hotel guests can use the gym.|Otel misafirleri spor salonunu kullanabilir.|We have a guest speaker today.|Bugün konuk konuşmacımız var.|guest speaker;hotel guest|visitor|host
+stay|v|kalmak|How long are you going to stay?|Ne kadar kalacaksınız?|I stayed at my cousin's flat.|Kuzenimin dairesinde kaldım.|stay at;stay up|remain|leave
+double room|n|çift kişilik oda|We need a double room for three nights.|Üç gece için çift kişilik oda lazım.|The double room has a balcony.|Çift kişilik odanın balkonu var.|a double room with a view||single room
+include|v|içermek, dahil olmak|Breakfast is included.|Kahvaltı dahil.|The fee includes lunch and coffee.|Ücrete öğle yemeği ve kahve dahil.|include breakfast;be included|contain|exclude
+floor plan|n|kat planı|Check the floor plan to find your room.|Odanı bulmak için kat planına bak.|The floor plan shows the poster area.|Kat planı poster alanını gösteriyor.|hotel floor plan|layout|
+lift|n|asansör|Take the lift to the fifth floor.|Beşinci kata asansörle çıkın.|The lift is out of order.|Asansör arızalı.|take the lift|elevator|
+restaurant|n|restoran|Is there a good restaurant nearby?|Yakında iyi bir restoran var mı?|The restaurant is fully booked.|Restoran tamamen dolu.|family restaurant;at a restaurant||
+café|n|kafe|Let's meet at the café.|Kafede buluşalım.|I often work in a café.|Sık sık bir kafede çalışırım.|internet café;café table|coffee shop|
+menu|n|menü|Can I see the menu, please?|Menüyü görebilir miyim?|There are vegetarian dishes on the menu.|Menüde vejetaryen yemekler var.|on the menu;set menu||
+waiter|n|garson|The waiter brought our drinks.|Garson içeceklerimizi getirdi.|Ask the waiter for some water.|Garsondan su iste.|call the waiter|server|
+dish|n|yemek; tabak|What is your favorite dish?|En sevdiğin yemek ne?|I'll wash the dishes.|Bulaşıkları ben yıkarım.|main dish;side dish|meal|
+starter|n|başlangıç yemeği|I'll have soup as a starter.|Başlangıç olarak çorba alacağım.|The starters were excellent.|Başlangıçlar mükemmeldi.|as a starter|appetizer|dessert
+main course|n|ana yemek|What would you like for your main course?|Ana yemek olarak ne istersiniz?|The main course was fish.|Ana yemek balıktı.|choose a main course|entrée|
+dessert|n|tatlı|Would you like a dessert?|Tatlı ister misiniz?|Baklava is a famous Turkish dessert.|Baklava ünlü bir Türk tatlısıdır.|chocolate dessert;for dessert|pudding|
+sandwich|n|sandviç|I'll have a cheese sandwich.|Peynirli sandviç alacağım.|She made sandwiches for the trip.|Gezi için sandviç yaptı.|cheese sandwich||
+cake|n|kek, pasta|This chocolate cake is wonderful.|Bu çikolatalı pasta harika.|We ordered coffee and cake.|Kahve ve kek söyledik.|a piece of cake;birthday cake||
+ice cream|n|dondurma|The children want ice cream.|Çocuklar dondurma istiyor.|Maraş ice cream is very famous.|Maraş dondurması çok ünlüdür.|vanilla ice cream||
+vegetarian|adj|vejetaryen|Do you have vegetarian food?|Vejetaryen yemeğiniz var mı?|My friend is vegetarian.|Arkadaşım vejetaryen.|vegetarian option;vegetarian dish||
+allergy|n|alerji|I have a nut allergy.|Fındık alerjim var.|Please tell us about any allergies.|Lütfen alerjilerinizi belirtin.|food allergy;nut allergy||
+recommend|v|tavsiye etmek|What do you recommend?|Ne tavsiye edersiniz?|I recommend this podcast to my students.|Bu podcasti öğrencilerime tavsiye ediyorum.|highly recommend|suggest|
+serve|v|servis etmek; hizmet vermek|Dinner is served at seven.|Akşam yemeği yedide servis edilir.|He served the community for years.|Yıllarca topluma hizmet etti.|serve food;serve as|provide|
+taste|v|tadına bakmak|Would you like to taste it?|Tadına bakmak ister misiniz?|The soup tastes great.|Çorbanın tadı harika.|taste good;a sense of taste|try|
+enjoy|v|keyif almak|Enjoy your meal!|Afiyet olsun!|I really enjoyed your talk.|Konuşmanı gerçekten çok beğendim.|enjoy yourself;enjoy doing|like|hate
+tip|n|bahşiş; ipucu|We left a tip for the waiter.|Garsona bahşiş bıraktık.|Can you give me some tips on speaking?|Konuşma için birkaç ipucu verebilir misin?|leave a tip;useful tip|advice|
+service|n|hizmet, servis|The service was very slow.|Servis çok yavaştı.|The library offers a free service.|Kütüphane ücretsiz hizmet sunuyor.|customer service;room service||
+complain|v|şikâyet etmek|I want to complain about the noise.|Gürültüden şikâyetçiyim.|Guests complained about the cold water.|Misafirler soğuk sudan yakındı.|complain about;complain to|object|praise
+problem|n|sorun|There is a problem with my room.|Odamla ilgili bir sorun var.|No problem, I can help.|Sorun değil, yardımcı olabilirim.|solve a problem;no problem|issue|solution
+noisy|adj|gürültülü|The room was too noisy.|Oda çok gürültülüydü.|My class is noisy but curious.|Sınıfım gürültücü ama meraklı.|noisy street|loud|quiet
+dirty|adj|kirli|This fork is dirty.|Bu çatal kirli.|Put your dirty clothes in the basket.|Kirli çamaşırlarını sepete koy.|dirty clothes|unclean|clean
+broken|adj|bozuk, kırık|The air conditioner is broken.|Klima bozuk.|She has a broken arm.|Kolu kırık.|broken window;broken down|damaged|
+confirm|v|onaylamak, teyit etmek|Please confirm your booking.|Lütfen rezervasyonunuzu teyit edin.|The organisers confirmed my poster time.|Düzenleyiciler poster saatimi teyit etti.|confirm a reservation;confirm that|verify|deny
+cancel|v|iptal etmek|I need to cancel my reservation.|Rezervasyonumu iptal etmem gerekiyor.|They cancelled the afternoon session.|Öğleden sonraki oturumu iptal ettiler.|cancel a flight;cancel an appointment|call off|confirm
+available|adj|müsait, mevcut|Is there a room available tonight?|Bu gece boş oda var mı?|The slides are available online.|Slaytlar internette mevcut.|available now;make available|free|unavailable
+# 13|Şehir ve yön tarifi|The city and directions
+bank|n|banka|I need to go to the bank.|Bankaya gitmem gerekiyor.|We sat on the river bank.|Nehir kıyısında oturduk.|bank account;bank card||
+post office|n|postane|The post office is opposite the park.|Postane parkın karşısında.|I sent the documents from the post office.|Belgeleri postaneden gönderdim.|at the post office||
+pharmacy|n|eczane|Is there a pharmacy open now?|Şu an açık eczane var mı?|I got the medicine from the pharmacy.|İlacı eczaneden aldım.|night pharmacy|chemist|
+bakery|n|fırın (dükkân)|The bakery smells of fresh bread.|Fırından taze ekmek kokusu geliyor.|I buy simit at the bakery.|Simidi fırından alırım.|local bakery||
+police|n|polis|Call the police.|Polisi arayın.|The police helped us find the hotel.|Polis oteli bulmamıza yardım etti.|police officer;police station||
+cinema|n|sinema|Let's go to the cinema.|Sinemaya gidelim.|The cinema is next to the mall.|Sinema alışveriş merkezinin yanında.|go to the cinema|movie theater|
+theatre|n|tiyatro|We saw a play at the theatre.|Tiyatroda bir oyun izledik.|The lecture theatre was full.|Amfi doluydu.|lecture theatre;go to the theatre|theater|
+building|n|bina|Our office is in that building.|Ofisimiz şu binada.|The conference building has five floors.|Konferans binası beş katlı.|office building;apartment building|structure|
+square|n|meydan; kare|Let's meet in the main square.|Ana meydanda buluşalım.|Draw a square around the answer.|Cevabı kare içine al.|town square|plaza|
+centre|n|merkez|The hotel is in the city centre.|Otel şehir merkezinde.|She works at a research centre.|Bir araştırma merkezinde çalışıyor.|city centre;research centre|center|outskirts
+village|n|köy|My grandparents live in a village.|Büyükannemle büyükbabam köyde yaşıyor.|It is a global village now.|Artık küresel bir köy.|small village;global village||city
+neighbourhood|n|mahalle|It is a safe neighbourhood.|Güvenli bir mahalle.|There are many cafés in my neighbourhood.|Mahallemde çok kafe var.|quiet neighbourhood|district|
+opposite|prep|karşısında|The school is opposite the hospital.|Okul hastanenin karşısında.|He sat opposite me.|Karşıma oturdu.|opposite the station|facing|
+between|prep|arasında|The bank is between the café and the shop.|Banka kafe ile dükkânın arasında.|What is the difference between these words?|Bu kelimeler arasındaki fark nedir?|between A and B;in between||
+behind|prep|arkasında|The car park is behind the hotel.|Otopark otelin arkasında.|She stands behind her ideas.|Fikirlerinin arkasında durur.|behind the building;fall behind||in front of
+in front of|phr|önünde|I'll wait in front of the museum.|Müzenin önünde beklerim.|It is hard to speak in front of people.|İnsanların önünde konuşmak zor.|in front of the class|before|behind
+next to|phr|yanında|Sit next to me.|Yanıma otur.|The café is next to the library.|Kafe kütüphanenin yanında.|next to the door|beside|
+across|prep|karşıya, karşısında|Walk across the square.|Meydanı yürüyerek geç.|The study was used across different countries.|Çalışma farklı ülkelerde kullanıldı.|across the street|over|
+along|prep|boyunca|We walked along the river.|Nehir boyunca yürüdük.|Go along this road for five minutes.|Bu yolda beş dakika ilerleyin.|along the road;get along||
+inside|prep|içinde|Wait inside the building.|Binanın içinde bekleyin.|It's warmer inside.|İçerisi daha sıcak.|inside the room|within|outside
+outside|prep|dışında|The taxi is outside.|Taksi dışarıda.|Outside school, she plays the violin.|Okul dışında keman çalar.|outside the building|beyond|inside
+above|prep|üstünde, yukarısında|The clock is above the door.|Saat kapının üstünde.|The score was above average.|Puan ortalamanın üstündeydi.|above average;above all|over|below
+under|prep|altında|The cat is under the table.|Kedi masanın altında.|Children under five travel free.|Beş yaş altı ücretsiz seyahat eder.|under pressure;under the bed|below|over
+entrance|n|giriş|The entrance is on the left.|Giriş solda.|Meet me at the main entrance.|Ana girişte buluşalım.|main entrance;entrance fee||exit
+exit|n|çıkış|Where is the emergency exit?|Acil çıkış nerede?|Take exit three from the station.|İstasyondan üç numaralı çıkışı kullanın.|emergency exit||entrance
+sign|n|tabela, işaret|Follow the signs to the gate.|Kapıya giden tabelaları izleyin.|That is a good sign.|Bu iyiye işaret.|road sign;a sign of|notice|
+find|v|bulmak|I can't find the address.|Adresi bulamıyorum.|Researchers find new patterns in data.|Araştırmacılar verilerde yeni örüntüler bulur.|find out;find a way|discover|lose
+lose|v|kaybetmek|I often lose my keys.|Anahtarlarımı sık sık kaybederim.|Don't lose hope.|Umudunu kaybetme.|lose weight;lose your way|misplace|find
+follow|v|takip etmek, izlemek|Follow this road to the bridge.|Köprüye kadar bu yolu izleyin.|I follow several researchers online.|İnternette birkaç araştırmacıyı takip ediyorum.|follow the instructions;follow up||lead
+cross|v|karşıdan karşıya geçmek|Cross the road carefully.|Yoldan dikkatlice geçin.|The idea never crossed my mind.|Bu fikir hiç aklıma gelmedi.|cross the street;cross out||
+safe|adj|güvenli|Is this area safe at night?|Bu bölge gece güvenli mi?|The classroom should be a safe place.|Sınıf güvenli bir yer olmalı.|safe place;safe and sound|secure|dangerous
+dangerous|adj|tehlikeli|It is dangerous to cross here.|Buradan geçmek tehlikeli.|Unchecked information can be dangerous.|Doğrulanmamış bilgi tehlikeli olabilir.|dangerous road|risky|safe
+crowded|adj|kalabalık|The square was crowded.|Meydan kalabalıktı.|I don't like crowded buses.|Kalabalık otobüsleri sevmem.|crowded room;crowded with|packed|empty
+empty|adj|boş|The streets were empty.|Sokaklar boştu.|The glass is half empty.|Bardağın yarısı boş.|empty seat;empty room|vacant|full
+popular|adj|popüler, sevilen|This café is popular with students.|Bu kafe öğrenciler arasında popüler.|Podcasts are becoming more popular.|Podcastler gitgide popülerleşiyor.|popular with;very popular||unpopular
+modern|adj|modern, çağdaş|The library has a modern design.|Kütüphanenin modern bir tasarımı var.|Modern classrooms use digital tools.|Çağdaş sınıflar dijital araçlar kullanır.|modern art;modern technology|contemporary|traditional
+ancient|adj|antik, çok eski|We visited an ancient city.|Antik bir kent gezdik.|Storytelling is an ancient skill.|Hikâye anlatmak çok eski bir beceridir.|ancient city;ancient history|old|modern
+local|adj|yerel|Try the local food.|Yerel yemekleri deneyin.|Local teachers joined the project.|Yerel öğretmenler projeye katıldı.|local people;local time|regional|global
+# 14|Geçmiş olaylar ve anılar|Past events and memories
+memory|n|anı; hafıza|I have happy memories of that summer.|O yaza dair mutlu anılarım var.|Sleep helps your memory.|Uyku hafızaya yardım eder.|childhood memory;good memory|recollection|
+childhood|n|çocukluk|I spent my childhood in Konya.|Çocukluğum Konya'da geçti.|Childhood experiences shape us.|Çocukluk deneyimleri bizi biçimlendirir.|happy childhood|youth|adulthood
+born|adj|doğmuş|I was born in 1990.|1990'da doğdum.|She is a born teacher.|Doğuştan öğretmen.|be born in;born leader||
+grow up|phr|büyümek|I grew up in a small town.|Küçük bir kasabada büyüdüm.|What do you want to be when you grow up?|Büyüyünce ne olmak istiyorsun?|grow up in|mature|
+happen|v|olmak, meydana gelmek|What happened yesterday?|Dün ne oldu?|It happened during my first lesson.|İlk dersim sırasında oldu.|what happened;happen to|occur|
+decide|v|karar vermek|I decided to learn English properly.|İngilizceyi düzgün öğrenmeye karar verdim.|We couldn't decide where to go.|Nereye gideceğimize karar veremedik.|decide to;decide on|choose|hesitate
+become|v|olmak (dönüşmek)|She became a teacher in 2012.|2012'de öğretmen oldu.|The topic has become very important.|Konu çok önemli hâle geldi.|become a teacher;become popular|turn into|
+begin|v|başlamak|The story begins in a village.|Hikâye bir köyde başlar.|I began to enjoy reading in English.|İngilizce okumaktan keyif almaya başladım.|begin with;to begin with|start|end
+end|v|sona ermek|The film ends happily.|Film mutlu bitiyor.|How did the meeting end?|Toplantı nasıl bitti?|end up;at the end|finish|begin
+win|v|kazanmak|Our school won the competition.|Okulumuz yarışmayı kazandı.|She won a travel grant.|Seyahat bursu kazandı.|win a prize;win a game||lose
+send|v|göndermek|I sent the email last night.|E-postayı dün gece gönderdim.|Please send me your abstract.|Lütfen özetini bana gönder.|send a message;send back|deliver|receive
+receive|v|almak (teslim almak)|I received your message.|Mesajını aldım.|We received positive feedback.|Olumlu geri bildirim aldık.|receive an email;receive support|get|send
+call|v|aramak; adlandırmak|I called my mother yesterday.|Dün annemi aradım.|We call this method shadowing.|Bu yönteme gölgeleme diyoruz.|call back;phone call|phone|
+tell|v|söylemek, anlatmak|Tell me about your day.|Bana gününü anlat.|She told us a story.|Bize bir hikâye anlattı.|tell a story;tell the truth|inform|
+say|v|demek, söylemek|What did you say?|Ne dedin?|The report says that results improved.|Rapora göre sonuçlar iyileşti.|say hello;that is to say|state|
+think|v|düşünmek|I think you're right.|Bence haklısın.|I'm thinking about my presentation.|Sunumumu düşünüyorum.|think about;I think so|believe|
+know|v|bilmek, tanımak|I know the answer.|Cevabı biliyorum.|Do you know our new colleague?|Yeni meslektaşımızı tanıyor musun?|know how to;get to know|understand|
+see|v|görmek|I saw an interesting poster.|İlginç bir poster gördüm.|I see what you mean.|Ne demek istediğini anlıyorum.|see you;let me see|notice|
+hear|v|duymak|I heard a strange noise.|Garip bir ses duydum.|I've heard a lot about this conference.|Bu konferans hakkında çok şey duydum.|hear about;hear from|listen|
+look|v|bakmak; görünmek|Look at this photo.|Şu fotoğrafa bak.|You look happy today.|Bugün mutlu görünüyorsun.|look at;look for;look forward to|seem|
+make|v|yapmak, üretmek|I made a cake.|Kek yaptım.|This song makes me happy.|Bu şarkı beni mutlu ediyor.|make a decision;make sense|create|destroy
+do|v|yapmak, etmek|What did you do at the weekend?|Hafta sonu ne yaptın?|I do my homework in the evening.|Ödevimi akşam yaparım.|do homework;do research|perform|
+have|v|sahip olmak|I have two children.|İki çocuğum var.|We had a great time.|Harika vakit geçirdik.|have breakfast;have a look|own|lack
+get|v|almak, elde etmek; olmak|I got a new phone.|Yeni bir telefon aldım.|It is getting dark.|Hava kararıyor.|get home;get better|obtain|
+put|v|koymak|Where did you put the map?|Haritayı nereye koydun?|Put your name at the top.|Adını en üste yaz.|put on;put away|place|remove
+keep|v|tutmak, saklamak; sürdürmek|Keep the change.|Para üstü kalsın.|Keep practising every day.|Her gün pratik yapmaya devam et.|keep in touch;keep doing|hold|discard
+story|n|hikâye|He told us a funny story.|Bize komik bir hikâye anlattı.|Every data set tells a story.|Her veri seti bir hikâye anlatır.|tell a story;short story|tale|
+experience|n|deneyim|It was a great experience.|Harika bir deneyimdi.|Do you have any teaching experience?|Öğretmenlik deneyimin var mı?|work experience;learning experience||inexperience
+event|n|olay, etkinlik|The school event was a success.|Okul etkinliği başarılıydı.|There are many events during the conference.|Konferans boyunca çok etkinlik var.|special event;social event|occasion|
+accident|n|kaza|There was an accident on the road.|Yolda kaza oldu.|I met her by accident.|Onunla tesadüfen tanıştım.|car accident;by accident|crash|
+surprise|n|sürpriz|What a nice surprise!|Ne güzel sürpriz!|To my surprise, I understood everything.|Şaşırdım, her şeyi anladım.|to my surprise;surprise party|shock|
+holiday home|n|yazlık|They have a holiday home near the sea.|Deniz kenarında yazlıkları var.|We rented a holiday home for a week.|Bir haftalığına yazlık kiraladık.|rent a holiday home|summer house|
+festival|n|festival, bayram|We celebrate the festival with family.|Bayramı ailecek kutlarız.|There is a science festival in May.|Mayısta bilim şenliği var.|music festival;science festival|celebration|
+celebrate|v|kutlamak|We celebrated her birthday.|Doğum gününü kutladık.|Let's celebrate small successes.|Küçük başarıları kutlayalım.|celebrate a birthday|mark|
+tradition|n|gelenek|It is a family tradition.|Bu bir aile geleneği.|Drinking tea is part of our tradition.|Çay içmek geleneğimizin parçası.|family tradition;old tradition|custom|
+culture|n|kültür|I want to learn about Canadian culture.|Kanada kültürünü öğrenmek istiyorum.|School culture affects learning.|Okul kültürü öğrenmeyi etkiler.|popular culture;school culture||
+nature|n|doğa; nitelik|We love spending time in nature.|Doğada vakit geçirmeyi severiz.|What is the nature of the problem?|Sorunun niteliği ne?|human nature;in nature||
+tree|n|ağaç|We sat under a big tree.|Büyük bir ağacın altında oturduk.|The students planted trees.|Öğrenciler ağaç dikti.|plant a tree;family tree||
+animal|n|hayvan|What is your favorite animal?|En sevdiğin hayvan ne?|The farm has many animals.|Çiftlikte çok hayvan var.|wild animal;farm animal|creature|

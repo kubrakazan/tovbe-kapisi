@@ -1,0 +1,780 @@
+#61
+? Do you have any questions?=Sorunuz var mı?
+May I/ask/something about the homework?=Ödevle ilgili bir şey sorabilir miyim?
+May I/leave/early today?=Bugün erken çıkabilir miyim?
+May I/sit/next to you?=Yanınıza oturabilir miyim?
+May I/use/your computer?=Bilgisayarınızı kullanabilir miyim?
+May I/add/a comment?=Bir yorum ekleyebilir miyim?
+May I/see/your passport?=Pasaportunuzu görebilir miyim?
+May I/take/your order?=Siparişinizi alabilir miyim?
+May I/introduce/my colleague?=Meslektaşımı tanıtabilir miyim?
+May I/open/the window?=Camı açabilir miyim?
+May I/have/your attention?=Dikkatinizi alabilir miyim?
+! May I to ask?>May I ask?|may + yalın fiil.
+#62
+? You can ask me anything.=Bana her şeyi sorabilirsin.
+How do you/cook/this?=Bunu nasıl pişiriyorsun?
+How do you/turn on/this?=Bunu nasıl açıyorsun?
+How do you/open/this?=Bunu nasıl açarsın (kapak)?
+How do you/manage/this?=Bunu nasıl idare ediyorsun?
+How do you/know/this?=Bunu nereden biliyorsun?
+How do you/remember/this?=Bunu nasıl aklında tutuyorsun?
+How do you/teach/this?=Bunu nasıl öğretiyorsun?
+How do you/measure/this?=Bunu nasıl ölçüyorsun?
+How do you/explain/this?=Bunu nasıl açıklıyorsun?
+How do you/fix/this?=Bunu nasıl tamir ediyorsun?
+! How do you call this?>What do you call this?|İsim sorarken "what".
+#63
+? This word is new for me.=Bu kelime benim için yeni.
+What does/this word/mean?=Bu kelime ne demek?
+What does/"literacy"/mean?="Literacy" ne demek?
+What does/this symbol/mean?=Bu sembol ne demek?
+What does/this expression/mean?=Bu ifade ne demek?
+What does/that gesture/mean?=O hareket ne anlama geliyor?
+What does/"bias"/mean?="Bias" ne demek?
+What does/this red light/mean?=Bu kırmızı ışık ne demek?
+What does/your name/mean?=Adının anlamı ne?
+What does/this message/mean?=Bu mesaj ne demek?
+What does/this result/mean?=Bu sonuç ne anlama geliyor?
+! What means this word?>What does this word mean?|What does … mean?
+#64
+? Is everything clear?=Her şey anlaşıldı mı?
+I/don't understand/this part.=Bu kısmı anlamadım.
+I/don't understand/your question.=Sorunuzu anlamadım.
+I/don't understand/this sentence.=Bu cümleyi anlamıyorum.
+I/don't understand/the accent.=Aksanı anlamıyorum.
+I/don't understand/the difference.=Farkı anlamıyorum.
+I/don't understand/why it happened.=Neden olduğunu anlamıyorum.
+I/don't understand/this chart.=Bu grafiği anlamıyorum.
+She/doesn't understand/the joke.=Şakayı anlamıyor.
+I/didn't understand/the last example.=Son örneği anlamadım.
+We/don't understand/each other.=Birbirimizi anlamıyoruz.
+! I am not understand.>I don't understand.|understand ile "am not" kullanılmaz.
+#65
+? What should we do now?=Şimdi ne yapalım?
+Open/your notebooks/and write the date.=Defterlerinizi açıp tarih yazın.
+Close/your books,/please.=Kitaplarınızı kapatın lütfen.
+Open/the app/on your tablet.=Tabletinizde uygulamayı açın.
+Close/the curtains,/please.=Perdeleri kapatın lütfen.
+Underline/the verbs/in the text.=Metindeki fiillerin altını çizin.
+Choose/a partner/for this task.=Bu etkinlik için eş seçin.
+Listen/to the recording/twice.=Kaydı iki kez dinleyin.
+Write/three sentences/about your day.=Gününüzle ilgili üç cümle yazın.
+Read/the first paragraph/silently.=İlk paragrafı sessizce okuyun.
+Share/your answer/with the class.=Cevabınızı sınıfla paylaşın.
+! Open yours books.>Open your books.|İsimden önce "your".
+#66
+? We have ten minutes left.=On dakikamız kaldı.
+Let's/review/the new words.=Yeni kelimeleri tekrar edelim.
+Let's/begin/the meeting.=Toplantıya başlayalım.
+Let's/try/again.=Tekrar deneyelim.
+Let's/go/for a walk.=Yürüyüşe çıkalım.
+Let's/have/lunch together.=Birlikte öğle yemeği yiyelim.
+Let's/talk/about your weekend.=Hafta sonundan konuşalım.
+Let's/watch/a short video.=Kısa bir video izleyelim.
+Let's/meet/tomorrow.=Yarın buluşalım.
+Let's/not/waste time.=Zaman kaybetmeyelim.
+Let's/see/what happens.=Bakalım ne olacak.
+! Let's to start.>Let's start.|let's + yalın fiil.
+#67
+? What topics do you enjoy?=Hangi konulardan hoşlanırsın?
+I/am interested in/educational technology.=Eğitim teknolojisiyle ilgileniyorum.
+I/am interested in/your project.=Projenle ilgileniyorum.
+I/am interested in/studying abroad.=Yurt dışında okumakla ilgileniyorum.
+I/am interested in/this job.=Bu işle ilgileniyorum.
+I/am interested in/how children learn.=Çocukların nasıl öğrendiğiyle ilgileniyorum.
+He/is interested in/astronomy.=Astronomiyle ilgileniyor.
+We/are interested in/joining the study.=Çalışmaya katılmak istiyoruz.
+They/are interested in/local culture.=Yerel kültürle ilgileniyorlar.
+I/am not interested in/sports news.=Spor haberleri ilgimi çekmez.
+Many teachers/are interested in/AI tools.=Birçok öğretmen yapay zekâ araçlarıyla ilgileniyor.
+! I am interested with science.>I am interested in science.|interested in.
+#68
+? What advice do you give your students?=Öğrencilerine ne tavsiye edersin?
+It is important to/sleep/enough.=Yeterince uyumak önemli.
+It is important to/be/on time.=Zamanında olmak önemli.
+It is important to/check/the source.=Kaynağı kontrol etmek önemli.
+It is important to/stay/curious.=Meraklı kalmak önemli.
+It is important to/take/breaks.=Mola vermek önemli.
+It is important to/speak/without fear.=Korkmadan konuşmak önemli.
+It is important to/save/your work.=Çalışmanı kaydetmek önemli.
+It is important to/protect/personal data.=Kişisel veriyi korumak önemli.
+It is important to/give/feedback.=Geri bildirim vermek önemli.
+It is important not to/give/up.=Pes etmemek önemli.
+! It is important listen.>It is important to listen.|It is important to + fiil.
+#69
+? What is your job?=İşin ne?
+I/teach/physics to high school students.=Lise öğrencilerine fizik öğretiyorum.
+I/teach/Turkish to foreigners.=Yabancılara Türkçe öğretiyorum.
+I/teach/reading to first graders.=Birinci sınıflara okuma öğretiyorum.
+I/teach/coding to children.=Çocuklara kodlama öğretiyorum.
+I/teach/research methods to students.=Öğrencilere araştırma yöntemleri öğretiyorum.
+He/teaches/history to teenagers.=Gençlere tarih öğretiyor.
+She/teaches/art to adults.=Yetişkinlere resim öğretiyor.
+They/teach/swimming to beginners.=Yeni başlayanlara yüzme öğretiyorlar.
+We/teach/online safety to pupils.=Öğrencilere çevrimiçi güvenlik öğretiyoruz.
+I/used to teach/science to adults.=Eskiden yetişkinlere fen öğretirdim.
+! I teach to science.>I teach science.|teach + ders (edatsız).
+#70
+? Is the rule clear?=Kural anlaşıldı mı?
+Can you give me/an example of/the past tense?=Geçmiş zamana örnek verir misin?
+Can you give me/an example of/a polite request?=Kibar bir rica örneği verir misin?
+Can you give me/an example of/a good answer?=İyi bir cevap örneği verir misin?
+Can you give me/an example of/this word?=Bu kelimeye örnek verir misin?
+Can you give me/an example of/AI bias?=Yapay zekâ yanlılığına örnek verir misin?
+Can you give me/an example of/your feedback?=Geri bildirimine örnek verir misin?
+Can you give me/an example of/a warm-up activity?=Isınma etkinliği örneği verir misin?
+Can you give me/an example of/the problem?=Soruna örnek verir misin?
+Can you give me/an example of/a research question?=Araştırma sorusu örneği verir misin?
+Can you give me/an example of/when you use it?=Ne zaman kullandığına örnek verir misin?
+! Give me an example about it.>Give me an example of it.|example of.
+#71
+? Can I help you?=Yardımcı olabilir miyim?
+How much/is/this scarf?=Bu atkı ne kadar?
+How much/is/a ticket to the museum?=Müze bileti ne kadar?
+How much/is/the fare?=Yol ücreti ne kadar?
+How much/is/a single room?=Tek kişilik oda ne kadar?
+How much/is/the entrance fee?=Giriş ücreti ne kadar?
+How much/are/these apples?=Bu elmalar ne kadar?
+How much/are/the tickets?=Biletler ne kadar?
+How much/is/it altogether?=Toplam ne kadar?
+How much/is/the delivery?=Teslimat ne kadar?
+How much/are/those sunglasses?=Şu güneş gözlüğü ne kadar?
+! How much cost this?>How much does this cost?|Soruda "does".
+#72
+? Can I help you find something?=Bir şey bulmanıza yardım edeyim mi?
+I/am looking for/a blue dress.=Mavi bir elbise arıyorum.
+I/am looking for/my keys.=Anahtarlarımı arıyorum.
+I/am looking for/a cheap hotel.=Ucuz bir otel arıyorum.
+I/am looking for/a new job.=Yeni iş arıyorum.
+I/am looking for/running shoes.=Koşu ayakkabısı arıyorum.
+I/am looking for/the manager.=Müdürü arıyorum.
+We/are looking for/a flat.=Ev arıyoruz.
+He/is looking for/information.=Bilgi arıyor.
+I/am looking for/a good article.=İyi bir makale arıyorum.
+I/am just looking for/ideas.=Sadece fikir arıyorum.
+! I am searching a gift.>I am looking for a gift.|look for.
+#73
+? This coat is very popular.=Bu palto çok tutuluyor.
+Can I try/it/on?=Deneyebilir miyim?
+Can I try/these jeans/on?=Bu kotu deneyebilir miyim?
+Can I try/that jacket/on?=Şu ceketi deneyebilir miyim?
+Can I try/the dress/on?=Elbiseyi deneyebilir miyim?
+Can I try/these shoes/on?=Bu ayakkabıları deneyebilir miyim?
+Can I try/a smaller size/on?=Daha küçük bedeni deneyebilir miyim?
+Can I try/the sunglasses/on?=Gözlüğü deneyebilir miyim?
+Can I try/this sweater/on?=Bu kazağı deneyebilir miyim?
+Can I try/the green one/on?=Yeşil olanı deneyebilir miyim?
+Can I try/both of them/on?=İkisini de deneyebilir miyim?
+! Can I try on it?>Can I try it on?|Zamir try ile on arasına girer.
+#74
+? Can I help you with anything else?=Başka bir şey için yardımcı olayım mı?
+Do you have/this/in blue?=Bunun mavisi var mı?
+Do you have/this jacket/in a medium?=Bu ceketin M bedeni var mı?
+Do you have/these jeans/in black?=Bu kotun siyahı var mı?
+Do you have/this dress/in a smaller size?=Bunun küçük bedeni var mı?
+Do you have/these boots/in size 38?=38 numarası var mı?
+Do you have/this shirt/in cotton?=Pamuklusu var mı?
+Do you have/this model/in grey?=Bu modelin grisi var mı?
+Do you have/this book/in English?=Bu kitabın İngilizcesi var mı?
+Do you have/this/in another colour?=Başka rengi var mı?
+Do you have/anything/in wool?=Yünlü bir şey var mı?
+! Have you got this blue?>Do you have this in blue?|in + renk.
+#75
+? Which one would you like?=Hangisini istersiniz?
+I'll/take/the red one.=Kırmızıyı alayım.
+I'll/take/this jacket.=Bu ceketi alıyorum.
+I'll/take/three of them.=Üç tane alayım.
+I'll/take/the cheaper one.=Ucuz olanı alayım.
+I'll/take/half a kilo.=Yarım kilo alayım.
+I'll/take/the large size.=Büyük boyu alayım.
+I'll/take/a bag too.=Bir de poşet alayım.
+We'll/take/the room.=Odayı tutuyoruz.
+She'll/take/the blue shoes.=O mavi ayakkabıyı alacak.
+I'll/take/it.=Alıyorum.
+! I take this one.>I'll take this one.|Anlık karar için will.
+#76
+? That's twenty dollars.=Yirmi dolar.
+Can I/pay/with my card?=Kartımla ödeyebilir miyim?
+Can I/pay/online?=İnternetten ödeyebilir miyim?
+Can I/pay/in euros?=Euro ile ödeyebilir miyim?
+Can I/pay/tomorrow?=Yarın ödeyebilir miyim?
+Can I/pay/at the desk?=Bankoda ödeyebilir miyim?
+Can I/pay/in instalments?=Taksitle ödeyebilir miyim?
+Can we/pay/together?=Birlikte ödeyebilir miyiz?
+Can I/pay/when I leave?=Ayrılırken ödeyebilir miyim?
+Can I/pay/for both?=İkisini de ödeyebilir miyim?
+Can I/pay/you back later?=Sana sonra ödeyebilir miyim?
+! Can I pay with cash?>Can I pay in cash?|in cash, by card.
+#77
+? Why do you shop at the market?=Neden pazardan alışveriş yapıyorsun?
+It/is/cheaper than the supermarket.=Süpermarketten ucuz.
+This road/is/shorter than the other one.=Bu yol diğerinden kısa.
+My new flat/is/smaller than the old one.=Yeni evim eskisinden küçük.
+Summer/is/hotter than spring.=Yaz bahardan sıcak.
+The train/is/faster than the bus.=Tren otobüsten hızlı.
+English spelling/is/harder than Turkish spelling.=İngilizce yazım Türkçeden zor.
+My sister/is/older than me.=Ablam benden büyük.
+Today/is/warmer than yesterday.=Bugün dünden sıcak.
+This chair/is/softer than that one.=Bu sandalye ondan yumuşak.
+The second test/is/easier than the first.=İkinci sınav birinciden kolay.
+! It is more cheaper than that.>It is cheaper than that.|-er varken "more" olmaz.
+#78
+? How can I help you?=Nasıl yardımcı olabilirim?
+I would like to/return/this jacket.=Bu ceketi iade etmek istiyorum.
+I would like to/change/the size.=Bedeni değiştirmek istiyorum.
+I would like to/report/a problem.=Bir sorun bildirmek istiyorum.
+I would like to/book/a table.=Masa ayırtmak istiyorum.
+I would like to/open/an account.=Hesap açmak istiyorum.
+I would like to/make/a complaint.=Şikâyette bulunmak istiyorum.
+I would like to/speak/to the manager.=Müdürle konuşmak istiyorum.
+I would like to/change/my reservation.=Rezervasyonumu değiştirmek istiyorum.
+I would like to/send/this parcel.=Bu paketi göndermek istiyorum.
+I would like to/ask/about the price.=Fiyatı sormak istiyorum.
+! I would like return it.>I would like to return it.|would like to.
+#79
+? How much do I owe you?=Borcum ne kadar?
+That/comes to/twenty pounds.=Yirmi sterlin tutuyor.
+The total/comes to/ninety lira.=Toplam doksan lira.
+Your order/comes to/fifteen dollars.=Siparişiniz on beş dolar.
+It/comes to/sixty euros altogether.=Hepsi altmış euro.
+The room/comes to/eighty a night.=Oda geceliği seksen.
+The shopping/came to/two hundred lira.=Alışveriş iki yüz lira tuttu.
+With delivery, it/comes to/thirty.=Teslimatla otuz ediyor.
+The repair/comes to/five hundred.=Tamir beş yüz tutuyor.
+Lunch/came to/less than I expected.=Öğle yemeği beklediğimden az tuttu.
+The tickets/come to/forty dollars.=Biletler kırk dolar ediyor.
+! It comes fifty lira.>It comes to fifty lira.|come to.
+#80
+? Are you new in town?=Şehre yeni mi geldin?
+Do you know where I can/buy/a ticket?=Nereden bilet alabileceğimi biliyor musun?
+Do you know where I can/park/my car?=Arabamı nereye park edebilirim?
+Do you know where I can/eat/something?=Nerede bir şeyler yiyebilirim?
+Do you know where I can/rent/a bike?=Nereden bisiklet kiralayabilirim?
+Do you know where I can/exchange/money?=Nerede para bozdurabilirim?
+Do you know where I can/find/a doctor?=Nerede doktor bulabilirim?
+Do you know where I can/leave/my luggage?=Bavulumu nereye bırakabilirim?
+Do you know where I can/get/a coffee?=Nereden kahve alabilirim?
+Do you know where I can/post/this letter?=Bu mektubu nereden gönderebilirim?
+Do you know where I can/learn/more?=Daha fazlasını nereden öğrenebilirim?
+! Do you know where can I buy it?>Do you know where I can buy it?|Dolaylı soruda düz sıra.
+#81
+? You look lost.=Kaybolmuş gibisin.
+How do I/get to/the hospital?=Hastaneye nasıl giderim?
+How do I/get to/the bus station?=Otogara nasıl giderim?
+How do I/get to/the library?=Kütüphaneye nasıl giderim?
+How do I/get to/this address?=Bu adrese nasıl giderim?
+How do I/get to/the conference centre?=Kongre merkezine nasıl giderim?
+How do I/get to/platform three?=Üç numaralı perona nasıl giderim?
+How do I/get to/the old town?=Eski şehre nasıl giderim?
+How do I/get to/the car park?=Otoparka nasıl giderim?
+How do we/get to/the beach?=Sahile nasıl gideriz?
+How can I/get to/your office?=Ofisine nasıl gelebilirim?
+! How can I go to home?>How can I get home?|home'dan önce "to" yok.
+#82
+? Is the school far?=Okul uzak mı?
+It takes/fifteen minutes/to walk.=Yürüyerek on beş dakika.
+It takes/half an hour/to get home.=Eve varmak yarım saat.
+It takes/three hours/to drive there.=Arabayla üç saat.
+It takes/a week/to get a reply.=Yanıt almak bir hafta sürüyor.
+It takes/ten minutes/to make dinner.=Yemek yapmak on dakika.
+It takes/a while/to understand.=Anlamak biraz sürüyor.
+It takes/years/to become fluent.=Akıcı olmak yıllar alır.
+It takes/courage/to speak up.=Konuşmak cesaret ister.
+It takes/only a second/to save it.=Kaydetmek bir saniye.
+It took/two days/to finish.=Bitirmek iki gün sürdü.
+! It takes twenty minutes for go.>It takes twenty minutes to go.|to + fiil.
+#83
+? How do you get to work?=İşe nasıl gidiyorsun?
+I/go/to work by car.=İşe arabayla gidiyorum.
+I/go/to the office on foot.=Ofise yürüyerek giderim.
+I/go/to town by tram.=Şehre tramvayla giderim.
+We/go/to the village by car.=Köye arabayla gideriz.
+He/goes/to university by ferry.=Üniversiteye vapurla gider.
+She/goes/to the gym by bike.=Spora bisikletle gider.
+They/go/to school by minibus.=Okula minibüsle giderler.
+I/go/to the airport by taxi.=Havalimanına taksiyle giderim.
+My parents/go/to Bursa by coach.=Ailem Bursa'ya otobüsle gider.
+I/usually go/to the market on foot.=Pazara genelde yürürüm.
+! I go with bus.>I go by bus.|by + araç.
+#84
+? Are you getting on?=Biniyor musun?
+Does this bus/go/to the city centre?=Bu otobüs merkeze gider mi?
+Does this bus/stop/at the hospital?=Bu otobüs hastanede durur mu?
+Does this train/stop/at every station?=Bu tren her istasyonda durur mu?
+Does this ferry/go/to the island?=Bu vapur adaya gider mi?
+Does this bus/pass/the university?=Bu otobüs üniversiteden geçer mi?
+Does this line/go/to the old town?=Bu hat eski şehre gider mi?
+Does this train/leave/from platform two?=Bu tren iki numaradan mı kalkıyor?
+Does this shuttle/go/to the hotel?=Bu servis otele gider mi?
+Does this road/go/to the beach?=Bu yol sahile gider mi?
+Does this bus/run/on Sundays?=Bu otobüs pazar çalışır mı?
+! Is this bus go there?>Does this bus go there?|Fiil cümlesinde "does".
+#85
+? How do I find the bank?=Bankayı nasıl bulurum?
+Turn/right/at the second corner.=İkinci köşeden sağa dön.
+Turn/left/after the school.=Okuldan sonra sola dön.
+Go/straight/for two hundred metres.=İki yüz metre düz git.
+Take/the first turning/on the right.=Sağdaki ilk sapaktan gir.
+Cross/the bridge/and turn left.=Köprüyü geçip sola dön.
+Walk/past/the pharmacy.=Eczaneyi geç.
+Go/up/these stairs.=Bu merdivenden çık.
+Turn/around/at the roundabout.=Kavşaktan geri dön.
+Follow/this road/to the end.=Bu yolu sonuna kadar izle.
+Stop/just/before the lights.=Işıklardan hemen önce dur.
+! Turn to left.>Turn left.|left/right önünde "to" yok.
+#86
+? Did we miss the bus?=Otobüsü kaçırdık mı?
+The next one/is/in ten minutes.=Sıradaki on dakika sonra.
+The next train/is/at three o'clock.=Sıradaki tren saat üçte.
+The next ferry/leaves/at quarter past two.=Sıradaki vapur ikiyi çeyrek geçe.
+The next flight/is/tomorrow morning.=Sıradaki uçuş yarın sabah.
+The next shuttle/arrives/at eight.=Sıradaki servis sekizde gelir.
+The next session/starts/after lunch.=Sıradaki oturum öğleden sonra.
+The next lesson/is/at ten fifty.=Sıradaki ders on elli.
+The next bus/comes/in five minutes.=Sıradaki otobüs beş dakikaya gelir.
+The next tour/begins/at four.=Sıradaki tur dörtte.
+The next station/is/our stop.=Sıradaki istasyon bizim durak.
+! Next bus is in nine o'clock.>The next bus is at nine o'clock.|Saatle "at".
+#87
+? Why are you late?=Neden geç kaldın?
+I/missed/the train.=Treni kaçırdım.
+I/missed/my connection.=Aktarmayı kaçırdım.
+I/missed/the ferry.=Vapuru kaçırdım.
+I/missed/your call.=Aramanı kaçırdım.
+I/missed/the deadline.=Son tarihi kaçırdım.
+I/missed/the beginning of the film.=Filmin başını kaçırdım.
+We/missed/the announcement.=Anonsu kaçırdık.
+He/missed/the meeting.=Toplantıyı kaçırdı.
+They/missed/the exit.=Çıkışı kaçırdılar.
+I/missed/the chance.=Fırsatı kaçırdım.
+! I escaped the bus.>I missed the bus.|Kaçırmak = miss.
+#88
+? We can walk to the museum.=Müzeye yürüyebiliriz.
+Is it/far/from the station?=İstasyondan uzak mı?
+Is it/far/on foot?=Yürüyerek uzak mı?
+Is it/far/from your house?=Evinden uzak mı?
+Is the airport/far/from the city?=Havalimanı şehirden uzak mı?
+Is the hotel/far/from the beach?=Otel sahilden uzak mı?
+Is the toilet/near/here?=Tuvalet yakın mı?
+Is there a café/close/by?=Yakında kafe var mı?
+Is your office/near/the university?=Ofisin üniversiteye yakın mı?
+Is it/too far/to walk?=Yürümek için çok mu uzak?
+Is the bus stop/next/to the bank?=Durak bankanın yanında mı?
+! Is it far to here?>Is it far from here?|far from.
+#89
+? What are you doing here?=Burada ne yapıyorsun?
+I/am waiting for/my daughter.=Kızımı bekliyorum.
+I/am waiting for/the doctor.=Doktoru bekliyorum.
+I/am waiting for/a phone call.=Telefon bekliyorum.
+I/am waiting for/the results.=Sonuçları bekliyorum.
+I/am waiting for/my turn.=Sıramı bekliyorum.
+I/am waiting for/the rain to stop.=Yağmurun dinmesini bekliyorum.
+We/are waiting for/the teacher.=Öğretmeni bekliyoruz.
+He/is waiting for/a reply.=Yanıt bekliyor.
+She/is waiting for/her luggage.=Bavulunu bekliyor.
+They/are waiting for/the meeting to begin.=Toplantının başlamasını bekliyorlar.
+! I am waiting the bus.>I am waiting for the bus.|wait for.
+#90
+? Why is the road closed?=Yol neden kapalı?
+There is/a detour/because of the marathon.=Maraton yüzünden yol çevrilmiş.
+There is/a delay/because of fog.=Sis yüzünden gecikme var.
+There is/a queue/because of the sale.=İndirim yüzünden kuyruk var.
+There is/no water/because of repairs.=Tamirat yüzünden su yok.
+There is/no class/because of the holiday.=Tatil yüzünden ders yok.
+There is/a traffic jam/because of the match.=Maç yüzünden trafik var.
+There is/a power cut/because of the storm.=Fırtına yüzünden elektrik kesik.
+There is/a problem/because of the update.=Güncelleme yüzünden sorun var.
+There is/less time/because of the change.=Değişiklik yüzünden daha az zaman var.
+There are/delays/because of the strike.=Grev yüzünden gecikmeler var.
+! because of it rains>because of the rain|because of + isim.
+#91
+? Sorry, what time is it?=Pardon, saat kaç?
+It/is/nine o'clock.=Saat dokuz.
+It/is/quarter past three.=Üçü çeyrek geçiyor.
+It/is/half past six.=Altı buçuk.
+It/is/twenty to five.=Beşe yirmi var.
+It/is/five past two.=İkiyi beş geçiyor.
+It/is/nearly noon.=Neredeyse öğle.
+It/is/just after seven.=Yediyi biraz geçti.
+It/is/about ten.=On civarı.
+It/is/exactly twelve.=Tam on iki.
+It/is/time to go.=Gitme vakti.
+! The clock is nine.>It is nine o'clock.|Saat "it is" ile.
+#92
+? Shall we watch that film?=O filmi izleyelim mi?
+I/have already/seen it.=Onu çoktan gördüm.
+I/have already/eaten.=Çoktan yedim.
+I/have already/paid.=Ödemeyi yaptım bile.
+I/have already/checked the answers.=Cevapları kontrol ettim bile.
+I/have already/told her.=Ona söyledim bile.
+We/have already/started.=Çoktan başladık.
+He/has already/gone home.=Eve gitti bile.
+She/has already/signed the form.=Formu imzaladı bile.
+They/have already/heard the news.=Haberi duydular bile.
+The shop/has already/closed.=Dükkân kapandı bile.
+! I already have saw it.>I have already seen it.|have already + V3.
+#93
+? Are you ready for the trip?=Geziye hazır mısın?
+I/haven't/bought the ticket yet.=Henüz bileti almadım.
+I/haven't/eaten yet.=Henüz yemedim.
+I/haven't/finished yet.=Henüz bitirmedim.
+I/haven't/heard from them yet.=Henüz onlardan haber almadım.
+I/haven't/tried it yet.=Henüz denemedim.
+We/haven't/started yet.=Henüz başlamadık.
+She/hasn't/answered yet.=Henüz cevap vermedi.
+It/hasn't/stopped raining yet.=Yağmur henüz dinmedi.
+They/haven't/chosen a date yet.=Henüz tarih seçmediler.
+I/haven't/had time yet.=Henüz vaktim olmadı.
+! I didn't finish yet.>I haven't finished yet.|yet ile present perfect.
+#94
+? When did you move here?=Buraya ne zaman taşındın?
+I/moved here/three years ago.=Üç yıl önce taşındım.
+I/graduated/ten years ago.=On yıl önce mezun oldum.
+I/met her/a month ago.=Onunla bir ay önce tanıştım.
+I/finished it/two days ago.=İki gün önce bitirdim.
+We/bought this house/last year.=Bu evi geçen yıl aldık.
+He/called me/five minutes ago.=Beş dakika önce aradı.
+The lesson/started/half an hour ago.=Ders yarım saat önce başladı.
+I/learned to drive/long ago.=Araba kullanmayı çok önce öğrendim.
+She/sent it/a week ago.=Bir hafta önce gönderdi.
+They/opened the shop/months ago.=Dükkânı aylar önce açtılar.
+! I moved before two years.>I moved two years ago.|süre + ago.
+#95
+? When are you free?=Ne zaman boşsun?
+On Tuesday/I/have no lessons.=Salı dersim yok.
+On Saturdays/I/go to the market.=Cumartesileri pazara giderim.
+On Friday evening/we/play games.=Cuma akşamı oyun oynarız.
+On Wednesday/she/has a course.=Çarşamba kursu var.
+On Thursdays/he/works late.=Perşembeleri geç çalışır.
+On New Year's Day/we/stay at home.=Yılbaşında evde kalırız.
+On Monday morning/the school/holds a meeting.=Pazartesi sabahı okulda toplantı olur.
+On my day off/I/sleep late.=İzin günümde geç kalkarım.
+On the first day/I/was nervous.=İlk gün gergindim.
+On weekends/they/visit friends.=Hafta sonu arkadaş ziyaret ederler.
+! In Monday I work.>On Monday I work.|Günlerle "on".
+#96
+? When is your birthday?=Doğum günün ne zaman?
+My birthday/is/in June.=Doğum günüm haziranda.
+The exam/is/in May.=Sınav mayısta.
+We/got married/in 2014.=2014'te evlendik.
+It/snows/in winter.=Kışın kar yağar.
+The festival/takes place/in autumn.=Festival sonbaharda.
+I/started teaching/in September.=Eylülde öğretmenliğe başladım.
+The museum/opened/in 1998.=Müze 1998'de açıldı.
+Flowers/bloom/in spring.=Çiçekler ilkbaharda açar.
+The results/come out/in July.=Sonuçlar temmuzda açıklanır.
+Our holiday/is/in August.=Tatilimiz ağustosta.
+! on April>in April|Ay, yıl, mevsimle "in".
+#97
+? I speak a bit of French.=Biraz Fransızca konuşurum.
+How long have you/studied/French?=Ne zamandır Fransızca çalışıyorsun?
+How long have you/had/this car?=Bu araba ne zamandır sende?
+How long have you/taught/at this school?=Ne zamandır bu okulda öğretiyorsun?
+How long have you/played/the guitar?=Ne zamandır gitar çalıyorsun?
+How long have you/been/here?=Ne zamandır buradasın?
+How long have you/used/this app?=Bu uygulamayı ne zamandır kullanıyorsun?
+How long have you/waited/for me?=Beni ne zamandır bekliyorsun?
+How long have you/had/this headache?=Baş ağrın ne zamandır var?
+How long have you/known/each other?=Birbirinizi ne zamandır tanıyorsunuz?
+How long have you/been/a researcher?=Ne zamandır araştırmacısın?
+! How long do you live here?>How long have you lived here?|Süren durum: present perfect.
+#98
+? Have you lived here long?=Uzun süredir mi buradasın?
+I/have lived here/for five years.=Beş yıldır burada yaşıyorum.
+I/have known him/for a decade.=Onu on yıldır tanıyorum.
+I/have had this phone/since January.=Bu telefon ocaktan beri bende.
+We/have been married/for eight years.=Sekiz yıldır evliyiz.
+He/has worked here/since 2019.=2019'dan beri burada çalışıyor.
+She/has been asleep/for two hours.=İki saattir uyuyor.
+I/haven't seen her/for ages.=Onu çoktandır görmedim.
+They/have been open/since spring.=İlkbahardan beri açıklar.
+I/have been a vegetarian/for a year.=Bir yıldır vejetaryenim.
+It/has been cold/since Sunday.=Pazardan beri hava soğuk.
+! since five years>for five years|Süre uzunluğu "for".
+#99
+? I have two cinema tickets.=İki sinema biletim var.
+Are you/free/this evening?=Bu akşam boş musun?
+Are you/free/tomorrow morning?=Yarın sabah boş musun?
+Are you/free/at the weekend?=Hafta sonu boş musun?
+Are you/free/for lunch?=Öğle yemeğine müsait misin?
+Are you/free/on Friday?=Cuma boş musun?
+Are you/available/at three?=Üçte müsait misiniz?
+Are you/busy/right now?=Şu an meşgul müsün?
+Are you/ready/to go?=Gitmeye hazır mısın?
+Are you/coming/tonight?=Bu akşam geliyor musun?
+Are you/around/next week?=Gelecek hafta buralarda mısın?
+! Do you free tonight?>Are you free tonight?|Sıfatla "are".
+#100
+? When and where shall we meet?=Ne zaman, nerede buluşalım?
+Let's/meet/at the station.=İstasyonda buluşalım.
+Let's/meet/at seven sharp.=Tam yedide buluşalım.
+Let's/meet/outside the cinema.=Sinemanın önünde buluşalım.
+Let's/meet/next week.=Gelecek hafta buluşalım.
+Let's/meet/for coffee.=Kahve için buluşalım.
+Let's/meet/after work.=İş çıkışı buluşalım.
+Let's/meet/in the lobby.=Lobide buluşalım.
+Let's/meet/halfway.=Yarı yolda buluşalım.
+Let's/meet/online.=İnternette buluşalım.
+Let's/meet/again soon.=Yakında yine buluşalım.
+! Let's meet in five o'clock.>Let's meet at five o'clock.|Saatle "at".
+#101
+? What are your plans for the summer?=Yaz planın ne?
+I/am going to/see my family.=Ailemi göreceğim.
+I/am going to/take a course.=Kursa gideceğim.
+I/am going to/rest.=Dinleneceğim.
+I/am going to/write my article.=Makalemi yazacağım.
+I/am going to/learn to swim.=Yüzme öğreneceğim.
+We/are going to/paint the house.=Evi boyayacağız.
+He/is going to/start a new job.=Yeni işe başlayacak.
+It/is going to/rain.=Yağmur yağacak.
+I/am not going to/work in August.=Ağustosta çalışmayacağım.
+They/are going to/have a baby.=Bebekleri olacak.
+! I going to travel.>I am going to travel.|"am" atlanmaz.
+#102
+? What brings you here?=Sizi buraya ne getirdi?
+I'm/here for/an interview.=Görüşme için buradayım.
+I'm/here for/a week.=Bir haftalığına buradayım.
+I'm/here for/a training course.=Eğitim için buradayım.
+I'm/here for/my sister's wedding.=Kardeşimin düğünü için buradayım.
+I'm/here for/the AERA meeting.=AERA toplantısı için buradayım.
+I'm/here for/a check-up.=Kontrol için geldim.
+We're/here for/the weekend.=Hafta sonu için buradayız.
+He's/here for/the job.=İş için burada.
+I'm/here for/you.=Senin için buradayım.
+They're/here for/two nights.=İki gecelik buradalar.
+! I am here since a week.>I'm here for a week.|Süre için "for".
+#103
+? You just landed, didn't you?=Yeni indin, değil mi?
+Where can I/find/the information desk?=Danışmayı nerede bulabilirim?
+Where can I/buy/a bus card?=Otobüs kartı nereden alabilirim?
+Where can I/rent/a car?=Nereden araba kiralayabilirim?
+Where can I/charge/my phone?=Telefonumu nerede şarj edebilirim?
+Where can I/get/some cash?=Nereden nakit alabilirim?
+Where can I/leave/my bags?=Çantalarımı nereye bırakabilirim?
+Where can I/eat/something quick?=Hızlıca nerede bir şeyler yiyebilirim?
+Where can I/catch/the shuttle?=Servise nereden binebilirim?
+Where can I/print/my boarding pass?=Biniş kartımı nerede yazdırabilirim?
+Where can we/meet/our guide?=Rehberimizle nerede buluşabiliriz?
+! Where I can find it?>Where can I find it?|Soruda can özneden önce.
+#104
+? You look worried. What happened?=Endişeli görünüyorsun. Ne oldu?
+I've/lost/my wallet.=Cüzdanımı kaybettim.
+I've/lost/my keys.=Anahtarlarımı kaybettim.
+I've/lost/my boarding pass.=Biniş kartımı kaybettim.
+I've/lost/my glasses.=Gözlüğümü kaybettim.
+I've/lost/the receipt.=Fişi kaybettim.
+I've/lost/the file.=Dosyayı kaybettim.
+We've/lost/our room key.=Oda anahtarını kaybettik.
+He's/lost/his job.=İşini kaybetti.
+I've/lost/the address.=Adresi kaybettim.
+I've/lost/count.=Sayısını unuttum.
+! I've losted my bag.>I've lost my bag.|lose – lost – lost.
+#105
+? I love trying new things.=Yeni şeyler denemeyi severim.
+Have you ever/tried/Japanese food?=Hiç Japon yemeği denedin mi?
+Have you ever/been/to Canada?=Hiç Kanada'ya gittin mi?
+Have you ever/swum/in a lake?=Hiç gölde yüzdün mü?
+Have you ever/ridden/a horse?=Hiç ata bindin mi?
+Have you ever/given/a talk in English?=Hiç İngilizce konuşma yaptın mı?
+Have you ever/lost/your passport?=Hiç pasaportunu kaybettin mi?
+Have you ever/met/a famous person?=Hiç ünlü biriyle tanıştın mı?
+Have you ever/written/an article?=Hiç makale yazdın mı?
+Have you ever/slept/in a tent?=Hiç çadırda uyudun mu?
+Have you ever/driven/abroad?=Hiç yurt dışında araba kullandın mı?
+! Did you ever been there?>Have you ever been there?|ever ile present perfect.
+#106
+? Have you ever presented at a conference?=Hiç konferansta sunum yaptın mı?
+I've/never presented/at a conference before.=Daha önce hiç konferansta sunmadım.
+I've/never been/to Toronto before.=Daha önce Toronto'ya gitmedim.
+I've/never flown/alone before.=Daha önce yalnız uçmadım.
+I've/never seen/anything like this before.=Daha önce böyle bir şey görmedim.
+I've/never written/in English before.=Daha önce İngilizce yazmadım.
+I've/never heard/that word before.=O kelimeyi daha önce duymadım.
+We've/never met/before.=Daha önce tanışmadık.
+He's/never driven/a van before.=Daha önce minibüs kullanmadı.
+I've/never used/this software before.=Bu yazılımı daha önce kullanmadım.
+They've/never visited/a museum before.=Daha önce müze gezmediler.
+! I never have saw it.>I've never seen it.|never + V3.
+#107
+? What will you do if it rains?=Yağmur yağarsa ne yapacaksın?
+If it rains,/we'll/watch a film.=Yağarsa film izleriz.
+If it's sunny,/we'll/go to the park.=Güneşliyse parka gideriz.
+If the shop is closed,/we'll/order online.=Dükkân kapalıysa internetten alırız.
+If I finish early,/I'll/join you.=Erken bitirirsem katılırım.
+If you call me,/I'll/pick you up.=Ararsan seni alırım.
+If the bus is late,/we'll/walk.=Otobüs gecikirse yürürüz.
+If I pass,/I'll/celebrate.=Geçersem kutlayacağım.
+If they agree,/we'll/start on Monday.=Kabul ederlerse pazartesi başlarız.
+If it gets cold,/I'll/wear my coat.=Soğursa paltomu giyerim.
+If you're hungry,/I'll/make something.=Açsan bir şeyler yaparım.
+! If it will rain>If it rains|if cümlesinde will kullanılmaz.
+#108
+? I can't feel my hands!=Ellerimi hissetmiyorum!
+It's/freezing today,/isn't it?=Bugün buz gibi, değil mi?
+It's/really hot,/isn't it?=Çok sıcak, değil mi?
+It's/a beautiful view,/isn't it?=Güzel manzara, değil mi?
+It's/a bit noisy,/isn't it?=Biraz gürültülü, değil mi?
+It's/a great film,/isn't it?=Harika film, değil mi?
+It's/quite expensive,/isn't it?=Hayli pahalı, değil mi?
+It's/so crowded,/isn't it?=Çok kalabalık, değil mi?
+It's/a long day,/isn't it?=Uzun bir gün, değil mi?
+It's/lovely weather,/isn't it?=Hava çok güzel, değil mi?
+It's/an interesting talk,/isn't it?=İlginç konuşma, değil mi?
+! It's cold, is it?>It's cold, isn't it?|Olumlu cümleye olumsuz ek.
+#109
+? Would you like to visit our school?=Okulumuzu ziyaret etmek ister misin?
+I'd/love to/come.=Gelmeyi çok isterim.
+I'd/love to/meet your students.=Öğrencilerinle tanışmayı çok isterim.
+I'd/love to/live by the sea.=Deniz kenarında yaşamayı çok isterim.
+I'd/love to/learn Spanish.=İspanyolca öğrenmeyi çok isterim.
+I'd/love to/hear more.=Daha fazlasını duymak isterim.
+I'd/love to/work with you.=Seninle çalışmayı çok isterim.
+We'd/love to/have you with us.=Aramızda olmanı çok isteriz.
+He'd/love to/see the lake.=Gölü görmeyi çok ister.
+I'd/love to/join, but I can't.=Katılmak isterdim ama gelemem.
+They'd/love to/try it.=Denemeyi çok isterler.
+! I'd love visit it.>I'd love to visit it.|would love to.
+#110
+? Excuse me, I work at the information desk.=Danışmada çalışıyorum.
+Could you tell me/where/the lift is?=Asansörün nerede olduğunu söyler misiniz?
+Could you tell me/what time/the shop closes?=Dükkânın kaçta kapandığını söyler misiniz?
+Could you tell me/how/this machine works?=Bu makinenin nasıl çalıştığını söyler misiniz?
+Could you tell me/where/I can sit?=Nereye oturabileceğimi söyler misiniz?
+Could you tell me/why/the flight is late?=Uçuşun neden geciktiğini söyler misiniz?
+Could you tell me/whether/it is open?=Açık olup olmadığını söyler misiniz?
+Could you tell me/who/I should ask?=Kime sormam gerektiğini söyler misiniz?
+Could you tell me/how long/it takes?=Ne kadar sürdüğünü söyler misiniz?
+Could you tell me/which/bus goes there?=Hangi otobüsün gittiğini söyler misiniz?
+Could you tell me/what/this means?=Bunun ne demek olduğunu söyler misiniz?
+! Could you tell me where is it?>Could you tell me where it is?|Dolaylı soruda düz sıra.
+#111
+? Good evening. Can I help you?=İyi akşamlar, yardımcı olabilir miyim?
+I/have a reservation/under Kaya.=Kaya adına rezervasyonum var.
+I/have a reservation/for two nights.=İki gecelik rezervasyonum var.
+I/have a reservation/for a single room.=Tek kişilik oda ayırttım.
+I/have a reservation/for eight o'clock.=Saat sekize rezervasyonum var.
+I/have a booking/for Saturday.=Cumartesi için rezervasyonum var.
+We/have a reservation/for a table by the window.=Cam kenarı masa ayırttık.
+We/have a reservation/for four people.=Dört kişilik yerimiz var.
+He/has a reservation/under my name.=Onun rezervasyonu benim adıma.
+I/don't have a reservation/for tonight.=Bu gece için rezervasyonum yok.
+I/made a reservation/last week.=Geçen hafta ayırttım.
+! I have reservation.>I have a reservation.|a gerekir.
+#112
+? This is the room price.=Oda fiyatı bu.
+Is/dinner/included?=Akşam yemeği dahil mi?
+Is/the service charge/included?=Servis ücreti dahil mi?
+Is/the entrance fee/included?=Giriş ücreti dahil mi?
+Is/insurance/included?=Sigorta dahil mi?
+Is/the airport transfer/included?=Havalimanı transferi dahil mi?
+Are/towels/included?=Havlular dahil mi?
+Are/the materials/included?=Materyaller dahil mi?
+Is/lunch/included in the ticket?=Öğle yemeği bilete dahil mi?
+Are/taxes/included?=Vergiler dahil mi?
+Is/everything/included?=Her şey dahil mi?
+! Does breakfast included?>Is breakfast included?|included ile "is".
+#113
+? Is everything all right with your room?=Odanızda her şey yolunda mı?
+The heater/isn't working/at all.=Isıtıcı hiç çalışmıyor.
+The television/isn't working/properly.=Televizyon düzgün çalışmıyor.
+The hot water/isn't working/this morning.=Bu sabah sıcak su yok.
+The printer/isn't working/again.=Yazıcı yine çalışmıyor.
+The lamp/isn't working/in my room.=Odamda lamba çalışmıyor.
+The phone/isn't working/well.=Telefon iyi çalışmıyor.
+The fridge/isn't working/today.=Buzdolabı bugün çalışmıyor.
+The projector/isn't working/in class.=Sınıfta projeksiyon çalışmıyor.
+The door lock/isn't working/correctly.=Kapı kilidi doğru çalışmıyor.
+My laptop/isn't working/anymore.=Bilgisayarım artık çalışmıyor.
+! The wifi doesn't working.>The wifi isn't working.|isn't + -ing.
+#114
+? Reception, how can I help?=Resepsiyon, buyurun.
+Could you send/a hairdryer/to my room?=Odama saç kurutma makinesi gönderir misiniz?
+Could you send/more towels/to room 12?=12 numaraya havlu gönderir misiniz?
+Could you send/breakfast/to my room?=Kahvaltıyı odama gönderir misiniz?
+Could you send/the invoice/to my address?=Faturayı adresime gönderir misiniz?
+Could you send/the details/to my phone?=Ayrıntıları telefonuma gönderir misiniz?
+Could you send/a technician/to the classroom?=Sınıfa teknisyen gönderir misiniz?
+Could you send/the slides/to the team?=Slaytları ekibe gönderir misin?
+Could you send/a blanket/upstairs?=Yukarı battaniye gönderir misiniz?
+Could you send/the form/to our office?=Formu ofisimize gönderir misiniz?
+Could you send/the photos/to me?=Fotoğrafları bana gönderir misin?
+! send to me the file>send me the file|send + kişi + nesne.
+#115
+? I'm checking in now.=Giriş yapıyorum.
+What time/is/dinner?=Akşam yemeği kaçta?
+What time/is/the meeting?=Toplantı kaçta?
+What time/is/your lesson?=Dersin kaçta?
+What time/is/the opening session?=Açılış oturumu kaçta?
+What time/is/the last bus?=Son otobüs kaçta?
+What time/is/the film?=Film kaçta?
+What time/is/the poster session?=Poster oturumu kaçta?
+What time/is/lunch break?=Öğle arası kaçta?
+What time/is/sunset?=Güneş kaçta batıyor?
+What time/is/our appointment?=Randevumuz kaçta?
+! At what time is it breakfast?>What time is breakfast?|Gereksiz "it" yok.
+#116
+? What would you like to eat?=Ne yemek istersiniz?
+I'll/have/the chicken.=Tavuk alayım.
+I'll/have/a bowl of soup.=Bir kâse çorba alayım.
+I'll/have/the vegetable pasta.=Sebzeli makarna alayım.
+I'll/have/a glass of ayran.=Bir bardak ayran alayım.
+I'll/have/some rice.=Biraz pilav alayım.
+I'll/have/the set menu.=Fiks menüyü alayım.
+We'll/have/a large pizza.=Büyük pizza alalım.
+She'll/have/a fruit juice.=O meyve suyu alacak.
+I'll/have/nothing for dessert.=Tatlı almayacağım.
+I'll/have/a tea, please.=Bir çay alayım.
+! I will eat a tea.>I'll have a tea.|Siparişte "have".
+#117
+? Does the sauce contain nuts?=Sosta fındık var mı?
+I'm/allergic to/peanuts.=Yer fıstığına alerjim var.
+I'm/allergic to/seafood.=Deniz ürününe alerjim var.
+I'm/allergic to/gluten.=Glutene alerjim var.
+I'm/allergic to/pollen.=Polene alerjim var.
+I'm/allergic to/dust.=Toza alerjim var.
+I'm/allergic to/penicillin.=Penisiline alerjim var.
+He's/allergic to/dogs.=Köpeklere alerjisi var.
+My daughter's/allergic to/strawberries.=Kızımın çileğe alerjisi var.
+We're/allergic to/nothing.=Hiçbir şeye alerjimiz yok.
+I'm/not allergic to/anything.=Hiçbir şeye alerjim yok.
+! I have allergy to nuts.>I'm allergic to nuts.|allergic to.
+#118
+? Yes? Is something wrong?=Buyurun, bir sorun mu var?
+Excuse me, there's/a fly/in my drink.=Affedersiniz, içeceğimde sinek var.
+Excuse me, there's/no towel/in the bathroom.=Banyoda havlu yok.
+Excuse me, there's/a mistake/in my booking.=Rezervasyonumda hata var.
+Excuse me, there's/no soap/here.=Burada sabun yok.
+Excuse me, there's/a problem/with my seat.=Koltuğumla ilgili sorun var.
+Excuse me, there's/water/on the floor.=Yerde su var.
+Excuse me, there's/a strange smell/in the room.=Odada tuhaf bir koku var.
+Excuse me, there's/a charge/I don't understand.=Anlamadığım bir ücret var.
+Excuse me, there's/someone/in my seat.=Koltuğumda biri var.
+Excuse me, there's/no pillow/on the bed.=Yatakta yastık yok.
+! Excuse me, have a problem.>Excuse me, there's a problem.|"Var" = there is.
+#119
+? Sure, what can I do for you?=Tabii, ne yapabilirim?
+Would you mind/opening/the door?=Kapıyı açar mısınız?
+Would you mind/repeating/the question?=Soruyu tekrarlar mısınız?
+Would you mind/moving/your bag?=Çantanızı çeker misiniz?
+Would you mind/speaking/more slowly?=Daha yavaş konuşur musunuz?
+Would you mind/taking/a photo of us?=Fotoğrafımızı çeker misiniz?
+Would you mind/sending/it again?=Tekrar gönderir misiniz?
+Would you mind/sharing/your notes?=Notlarınızı paylaşır mısınız?
+Would you mind/switching/seats?=Yer değiştirir misiniz?
+Would you mind/lending/me a pen?=Kalem ödünç verir misiniz?
+Would you mind/signing/here?=Burayı imzalar mısınız?
+! Would you mind to wait?>Would you mind waiting?|mind + -ing.
+#120
+? Good afternoon. How can we help?=İyi günler, nasıl yardımcı olalım?
+We'd/like to/see the menu.=Menüyü görmek isteriz.
+We'd/like to/sit outside.=Dışarıda oturmak isteriz.
+We'd/like to/have two rooms.=İki oda isteriz.
+We'd/like to/cancel the booking.=Rezervasyonu iptal etmek isteriz.
+We'd/like to/visit your school.=Okulunuzu ziyaret etmek isteriz.
+We'd/like to/thank you.=Size teşekkür etmek isteriz.
+We'd/like to/ask a question.=Soru sormak isteriz.
+We'd/like to/leave our bags.=Çantalarımızı bırakmak isteriz.
+We'd/like to/buy two tickets.=İki bilet almak isteriz.
+We'd/like to/start now.=Şimdi başlamak isteriz.
+! We'd like book a table.>We'd like to book a table.|would like to.
