@@ -1,6 +1,6 @@
 // Uygulama kabuğu ve içerik önbelleği + Web Push
-const CACHE = 'em-v1'
-const PRECACHE = ['./', './content/words.json', './content/lex.json', './content/patterns.json', './content/podcasts.json', './content/scenes.json', './content/grammar.json', './content/themes.json']
+const CACHE = 'em-v2'
+const PRECACHE = ['./', './content/words.json', './content/lex.json', './content/patterns.json', './content/podcasts.json', './content/scenes.json', './content/grammar.json', './content/themes.json', './content/speaking-patterns-tr-en.json']
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then(async (c) => {
   await c.addAll(PRECACHE)
   const html = await (await c.match('./')).text()

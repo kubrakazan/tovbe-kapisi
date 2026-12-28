@@ -2,6 +2,19 @@
 
 Türkçe konuşan bir öğretmen/araştırmacı için kişisel İngilizce çalışma uygulaması (React + TypeScript + Vite + Tailwind, PWA, IndexedDB, Node/Express + SQLite).
 
+## Sade mod: günlük kalıp dersi (varsayılan)
+
+Uygulama açılınca yalnızca **Ders · Tekrar · Kalıplar · Ayarlar** görünür. Her gün 5 bölüm, her bölüm 4 kalıp:
+
+1. 👂 **Dinle ve oku** – kalıp, Türkçe anlamı ve 5 örnek ("Hepsini dinle")
+2. ✅ **Test** – dinleme (4), boşluk doldurma (4), kelime sıralama (4)
+3. ✍️ **Cümle kur** – her kalıpla kendi cümlen (yazarak; destekleyen tarayıcıda konuşarak)
+4. 🏆 **Sonuç** – puan ve yanlışların; yanlış kalıplar erken tekrara girer
+
+Bir kalıp, en az bir doğru hatırlama ve kendi cümlenle "öğrenildi" olur. Tekrar aralıkları 1, 3, 7, 14, 30 gün.
+İçerik: `public/content/speaking-patterns-tr-en.json` (50 gün, 1000 kalıp çalışması, 5000 örnek; değiştirilmeden kullanılır).
+Diğer bölümler silinmedi: **Ayarlar → Tüm bölümleri göster**.
+
 ## MacBook'ta başlatma
 
 Gerekli: [Node.js](https://nodejs.org) 22 veya üstü.

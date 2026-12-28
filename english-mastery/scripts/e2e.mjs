@@ -38,6 +38,41 @@ const idb = (store) => page.evaluate((s) => new Promise((res) => {
   r.onsuccess = () => { const q = r.result.transaction(s).objectStore(s).getAll(); q.onsuccess = () => res(q.result) }
 }), store)
 
+await check('sade mod: yalnızca günlük ders (dinle, test, cümle kur, sonuç)', async () => {
+  await go('/')
+  await page.getByText('Bugünün dersi').waitFor()
+  must(await page.getByTestId('section').count() === 5, '5 bölüm yok')
+  must(await page.locator('nav a').count() === 4 && !await page.locator('nav a', { hasText: 'Paketler' }).count(), 'gereksiz menü var')
+  await page.screenshot({ path: join(shots, 'today.png'), fullPage: true })
+  await page.getByTestId('section').first().click()
+  for (let i = 0; i < 4; i++) {
+    await page.getByText(`Kalıp ${i + 1} / 4`).waitFor()
+    if (!i) { await btn('▶ Hepsini dinle').click(); await page.screenshot({ path: join(shots, 'lesson.png') }) }
+    await btn(i < 3 ? 'Sonraki kalıp ›' : 'Teste geç ›').click()
+  }
+  const data = JSON.parse(await page.evaluate(() => fetch('./content/speaking-patterns-tr-en.json').then((r) => r.text())))
+  const patterns = data.days[0].sections[0].patterns
+  for (let n = 0; n < 12; n++) {
+    await page.getByTestId('progress').getByText(`Soru ${n + 1} / 12`).waitFor()
+    if (n < 4) await page.locator('.opt[data-correct="true"]').click()
+    else if (n < 8) { const e = patterns[n - 4].examples[1]; await page.getByLabel('recall').fill(n === 4 ? 'zzz' : e.english.length ? await page.getByTestId('cloze').innerText().then((t) => { const [a, b] = t.split('\u00a0').map((x) => x.trim()); return e.english.slice(a.length, e.english.length - b.length).trim() }) : ''); await btn('Kontrol et').click() }
+    else {
+      const e = patterns[n - 8].examples[2]
+      for (const w of e.english.split(' ')) await page.getByTestId('tokens').getByRole('button', { name: w, exact: true }).first().click()
+      await btn('Kontrol et').click()
+      await page.getByText('✓ Doğru!').waitFor()
+    }
+    if (n === 1) await page.screenshot({ path: join(shots, 'test.png') })
+    await btn('Devam ›').click()
+  }
+  for (let i = 0; i < 4; i++) {
+    await page.getByText(`(${i + 1}/4)`).waitFor()
+    await page.getByLabel('own sentence').fill(patterns[i].examples[0].english); await btn('Kontrol et').click(); await btn('Kaydet ve devam').click()
+  }
+  await page.getByTestId('score').getByText('11 / 12').waitFor()
+  await go('/'); await page.getByText('1/5 bölüm tamamlandı').waitFor()
+  await go('/settings'); await btn('Tüm bölümleri göster').click(); await page.locator('nav a', { hasText: 'Paketler' }).waitFor()
+})
 await check('ana ekran', async () => {
   await go('/')
   await page.getByText('Bugünün dersi').waitFor()
@@ -230,6 +265,62 @@ await check('Öğretmen: yapay zekâ yolu (sunucu yanıtı taklit edilir): doğa
   await p2.goto(`${base}/#/settings`); await p2.locator('select').filter({ hasText: 'Anthropic' }).first().selectOption('none')
   await p2.close()
 })
+await check('Kalıp Laboratuvarı: 20 başlık, öğren, hatırla (3 tür), dönüştür, konuş, kalıcılık', async () => {
+  const before = JSON.stringify([await idb('words'), await idb('patterns')])
+  await go('/lab'); await page.getByRole('link', { name: /Kalıp Laboratuvarı/ }).click()
+  await page.getByText(/^[0-4]\/20 başlık öğrenildi/).waitFor()
+  must(await page.locator('a[href^="#/kalip/p/"]').count() >= 20, '20 başlık yok')
+  await go('/kalip/p/P0001')
+  await page.getByText('I want to improve my English.').first().waitFor()
+  must(await page.getByTestId('english').count() === 5, '5 örnek yok')
+  must(await page.getByTestId('english').first().innerText() === 'I want to improve my English.', 'cümle değiştirilmiş')
+  await btn('Türkçeyi gizle').click(); must(!await page.getByText('İngilizcemi geliştirmek istiyorum.').count(), 'Türkçe gizlenmedi')
+  await page.getByRole('button', { name: /^Dinle: I want to improve/ }).first().click()
+  await btn('Favori').click()
+  await btn('Hatırla').click()
+  await page.getByLabel('recall').fill('wrong answer'); await btn('Kontrol et').click(); await page.getByTestId('answer').waitFor(); await btn('Cevabım anlamca doğru').click()
+  await btn('Boşluk doldur').click(); await page.getByLabel('recall').fill('improve'); await btn('Kontrol et').click(); await page.getByText('✓ Doğru.').waitFor()
+  await btn('Sırala').click()
+  for (const w of 'I want to improve my English.'.split(' ')) await page.getByTestId('tokens').getByRole('button', { name: w, exact: true }).click()
+  await btn('Kontrol et').click(); await page.getByText('✓ Doğru.').waitFor(); await btn('İyi').click()
+  await btn('Dönüştür').click()
+  const all = Number((await page.getByTestId('change-count').innerText()).split(' ')[0])
+  await page.getByLabel('Biçim').selectOption('question')
+  const q = Number((await page.getByTestId('change-count').innerText()).split(' ')[0])
+  must(all > 5 && q > 0 && q < all, `filtre: ${all}/${q}`)
+  await btn('Konuş').last().waitFor(); await page.locator('button', { hasText: /^Konuş$/ }).first().click()
+  await page.getByLabel('own sentence').fill('I want to teach AI literacy to teachers.'); await btn('Kontrol et').click(); await page.getByTestId('talk-check').waitFor()
+  await btn('Cümlem doğru, kaydet').click(); await page.getByText('Kaydedildi ✓').waitFor()
+  await page.reload(); await page.getByText('✓ Öğrenildi').waitFor()
+  await go('/kalip'); await page.getByText(/\d+\/20 başlık öğrenildi/).waitFor()
+  must(before === JSON.stringify([await idb('words'), await idb('patterns')]), 'eski ilerleme kayıtları değişti')
+  await page.screenshot({ path: join(shots, 'kalip.png'), fullPage: true })
+})
+await check('Kalıp Laboratuvarı: tekrar kuyruğu, gün sonu, arama ve filtre', async () => {
+  await go('/kalip/p/P0002'); await btn('Hatırla').click(); await page.getByLabel('recall').fill('no'); await btn('Kontrol et').click(); await page.getByTestId('answer').waitFor(); await page.waitForTimeout(800) // kayıt yazılsın
+  // 10 dakikalık bekleme: vadeyi geri alıp kuyruğu kontrol ediyoruz
+  await page.evaluate(() => new Promise((res) => {
+    const r = indexedDB.open('english-mastery')
+    r.onsuccess = () => { const s = r.result.transaction('kv', 'readwrite').objectStore('kv'); const g = s.get('kalip'); g.onsuccess = () => { g.result.items.P0002.due = 1; s.put(g.result, 'kalip').onsuccess = res } }
+  }))
+  await go('/kalip/review'); await page.reload(); await btn('İngilizcesini göster').click(); await btn('İyi').click(); await page.getByText('Şu an tekrar bekleyen kalıp yok.').waitFor()
+  await go('/kalip/day/1/end')
+  for (let i = 0; i < 6; i++) { await page.getByText(`Karışık hatırlama ${i + 1}/6`).waitFor(); await btn('İngilizcesini göster').click(); await btn('İyi').click() }
+  await btn('4').click(); await btn('Günü kaydet').click(); await page.getByText('Kaydedildi ✓').waitFor()
+  await go('/kalip/search'); await page.getByTestId('result-count').getByText('1000').waitFor()
+  await page.getByLabel('search').fill('İngilizcemi geliştirmek'); await page.getByRole('link', { name: /I want to \+ verb/ }).first().waitFor()
+  await page.getByLabel('search').fill(''); await page.getByLabel('Durum').selectOption('fav'); await page.getByTestId('result-count').getByText('1 başlık', { exact: true }).waitFor()
+  await page.getByLabel('Durum').selectOption(''); await page.getByLabel('Gün').selectOption('50'); await page.getByTestId('result-count').getByText('20 başlık').waitFor()
+})
+await check('Kalıp Laboratuvarı: ses ve mikrofon yoksa yazılı çalışma', async () => {
+  const c = await browser.newContext()
+  await c.addInitScript(() => { delete window.speechSynthesis; delete Window.prototype.speechSynthesis; window.SpeechRecognition = window.webkitSpeechRecognition = undefined })
+  const p = await c.newPage(); p.on('pageerror', (e) => errors.push(`nomic ${e.message}`))
+  await p.goto(`${base}/#/kalip/p/P0001`); await p.getByText('Bu tarayıcıda seslendirme yok').waitFor()
+  await p.getByRole('button', { name: 'Hatırla' }).click(); await p.getByText('mikrofon/konuşma tanıma kullanılamıyor').waitFor()
+  await p.getByLabel('recall').fill('I want to improve my English'); await p.getByRole('button', { name: 'Kontrol et' }).click(); await p.getByText('✓ Doğru.').waitFor()
+  await c.close()
+})
 await check('veri kalıcılığı (yenileme)', async () => {
   const before = (await idb('words')).length
   await page.reload(); await page.locator('h1').first().waitFor()
@@ -253,7 +344,7 @@ await check('güvenlik: anahtarsız/girişsiz ücretli uçlar kapalı', async ()
 await check('mobil görünüm + karanlık mod: taşma yok', async () => {
   await go('/settings'); await page.getByLabel('Tema').selectOption('dark')
   await page.setViewportSize({ width: 390, height: 844 })
-  for (const r of ['/', '/levels', '/levels/B1-1', '/words', '/patterns/p1', '/cinema/1', '/podcast/1', '/coach', '/grammar/present-simple', '/dictionary', '/settings', '/lab', '/lab/p/p1', '/lab/day/1', '/lab/progress', '/lab/scene/1', '/tutor', '/tutor/speak?topic=me', '/tutor/talk', '/tutor/reflex', '/tutor/today']) {
+  for (const r of ['/', '/levels', '/levels/B1-1', '/words', '/patterns/p1', '/cinema/1', '/podcast/1', '/coach', '/grammar/present-simple', '/dictionary', '/settings', '/lab', '/lab/p/p1', '/lab/day/1', '/lab/progress', '/lab/scene/1', '/tutor', '/tutor/speak?topic=me', '/tutor/talk', '/tutor/reflex', '/tutor/today', '/kalip', '/kalip/p/P0001', '/kalip/p/P0583', '/kalip/review', '/kalip/day/1/end', '/kalip/search', '/ders/1/1']) {
     await go(r)
     const over = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     must(over <= 1, `${r} yatay taşma ${over}px`)

@@ -50,7 +50,7 @@ export interface ResultEvent {
 export type StudyMode = 'intense' | 'standard' | 'quick'
 export interface Settings {
   uiLang: 'tr' | 'en'; theme: 'system' | 'light' | 'dark'; mode: StudyMode
-  accent: 'US' | 'UK'; rate: number; reminderTime: string; timezone: string; onboarded: boolean
+  accent: 'US' | 'UK'; rate: number; reminderTime: string; timezone: string; focus: boolean /* yalnızca günlük kalıp dersi */; onboarded: boolean
   chat: 'none' | 'anthropic' | 'openai'; tts: 'browser' | 'openai' | 'elevenlabs'; stt: 'browser' | 'openai'
 }
 export interface Profile {

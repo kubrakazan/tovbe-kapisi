@@ -25,12 +25,21 @@ import Book, { Chapter, Print } from './pages/tutor/Book.tsx'
 import ConfusedWords from './pages/tutor/Words.tsx'
 import Reflex from './pages/tutor/Reflex.tsx'
 import TutorToday, { TutorEval } from './pages/tutor/Today.tsx'
+import KalipHome from './pages/kalip/Home.tsx'
+import KalipStudy from './pages/kalip/Study.tsx'
+import { KalipDayEnd, KalipReview } from './pages/kalip/Review.tsx'
+import KalipSearch from './pages/kalip/Search.tsx'
+import Today from './pages/kalip/Today.tsx'
+import Lesson from './pages/kalip/Lesson.tsx'
+import SimpleSettings from './pages/kalip/SimpleSettings.tsx'
 import Settings from './pages/Settings.tsx'
 
 const NAV = [['/', '🏠', 'Bugün', 'Today'], ['/levels', '📦', 'Paketler', 'Packs'], ['/lab', '💬', 'Lab', 'Lab'], ['/tutor', '🧑‍🏫', 'Öğretmenim', 'Tutor'], ['/more', '☰', 'Menü', 'Menu']] as const
-const MENU = [['/coach', '🗣', 'Konuşma koçu', 'Coach'], ['/tutor', '🧑‍🏫', 'AI İngilizce Öğretmenim', 'AI Tutor'], ['/lab', '💬', 'Speaking Pattern Lab', 'Speaking Pattern Lab'], ['/words', '🗂', 'Yeni kelimeler', 'New words'], ['/review', '🔁', 'Aktif tekrar', 'Review'], ['/dictionary', '🔎', 'Kelime kütüphanesi', 'Word library'],
+const MENU = [['/coach', '🗣', 'Konuşma koçu', 'Coach'], ['/tutor', '🧑‍🏫', 'AI İngilizce Öğretmenim', 'AI Tutor'], ['/lab', '💬', 'Speaking Pattern Lab', 'Speaking Pattern Lab'], ['/kalip', '🧪', 'Kalıp Laboratuvarı', 'Pattern Lab 1000'], ['/words', '🗂', 'Yeni kelimeler', 'New words'], ['/review', '🔁', 'Aktif tekrar', 'Review'], ['/dictionary', '🔎', 'Kelime kütüphanesi', 'Word library'],
   ['/patterns', '🧩', 'Cümle kalıpları', 'Patterns'], ['/grammar', '📐', 'Gramer', 'Grammar'], ['/cinema', '🎬', 'English Cinema', 'Cinema'], ['/podcast', '🎙', 'Podcast Studio', 'Podcasts'],
   ['/shadowing', '👥', 'Shadowing', 'Shadowing'], ['/assessment', '📝', 'Değerlendirme', 'Assessment'], ['/placement', '🎯', 'Seviye testi', 'Placement'], ['/errors', '📓', 'Hata defteri', 'Mistakes'], ['/settings', '⚙️', 'Ayarlar', 'Settings']] as const
+
+const SIMPLE = [['/', '📘', 'Ders', 'Lesson'], ['/kalip/review', '🔁', 'Tekrar', 'Review'], ['/kalip/search', '🔎', 'Kalıplar', 'Patterns'], ['/settings', '⚙️', 'Ayarlar', 'Settings']] as const
 
 function Menu() {
   const { t } = useApp()
@@ -43,7 +52,8 @@ function Menu() {
 }
 
 function Shell() {
-  const { t, events, day, errors, today, days, due } = useApp()
+  const { t, events, day, errors, today, days, due, settings } = useApp()
+  const focus = settings.focus
   const { pathname } = useLocation()
   useEffect(() => { scrollTo(0, 0) }, [pathname])
   // Sunucu zamanlayıcısının "eksik görev" ve haftalık rapor bildirimleri için özet
@@ -63,7 +73,8 @@ function Shell() {
   return <>
     <main>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={focus ? <Today /> : <Home />} />
+        <Route path="/ders/:day/:section" element={<Lesson />} />
         <Route path="/levels" element={<Levels />} />
         <Route path="/levels/:id" element={<UnitPage />} />
         <Route path="/words" element={<NewWords />} />
@@ -103,14 +114,20 @@ function Shell() {
         <Route path="/tutor/reflex" element={<Reflex />} />
         <Route path="/tutor/today" element={<TutorToday />} />
         <Route path="/tutor/today/eval" element={<TutorEval />} />
+        <Route path="/kalip" element={focus ? <Today /> : <KalipHome />} />
+        <Route path="/kalip/p/:id" element={<KalipStudy />} />
+        <Route path="/kalip/review" element={<KalipReview />} />
+        <Route path="/kalip/day/:day/end" element={<KalipDayEnd />} />
+        <Route path="/kalip/search" element={<KalipSearch />} />
         <Route path="/errors" element={<Errors />} />
-        <Route path="/settings" element={<Settings />} />
+        <Route path="/settings" element={focus ? <SimpleSettings /> : <Settings />} />
+        <Route path="/settings/all" element={<Settings />} />
         <Route path="/more" element={<Menu />} />
-        <Route path="*" element={<Home />} />
+        <Route path="*" element={focus ? <Today /> : <Home />} />
       </Routes>
     </main>
     <nav className="no-print fixed inset-x-0 bottom-0 z-40 border-t border-slate-200 bg-white/95 pb-[env(safe-area-inset-bottom)] backdrop-blur dark:border-slate-800 dark:bg-slate-900/95">
-      <div className="mx-auto flex max-w-3xl">{NAV.map(([to, icon, tr, en]) =>
+      <div className="mx-auto flex max-w-3xl">{(focus ? SIMPLE : NAV).map(([to, icon, tr, en]) =>
         <NavLink key={to} to={to} end={to === '/'} className={({ isActive }) => `flex-1 py-2 text-center text-sm ${isActive ? 'font-bold text-brand' : 'muted'}`}><span className="block text-xl">{icon}</span>{t(tr, en)}</NavLink>)}</div>
     </nav>
   </>

@@ -14,6 +14,7 @@ export default function LabHub() {
   const mine = [...new Set([...errorPatterns(errors).map((x) => x.id), ...personal])].map((id) => content.patterns.find((p) => p.id === id)!).filter(Boolean)
   const card = (to: string, icon: string, title: string, sub: string) => <Link to={to} className="card flex items-center gap-3"><span className="text-3xl">{icon}</span><span><b>{title}</b><span className="muted block text-sm">{sub}</span></span></Link>
   return <Page title="Speaking Pattern Lab" sub={t('Cümle kalıpları ve konuşma laboratuvarı', 'Sentence patterns and speaking')} back="/">
+    {card('/kalip', '🧪', t('Kalıp Laboratuvarı · 50 gün', 'Pattern Lab 1000'), t('1000 kalıp çalışması · 5000 çift dilli örnek cümle', '1000 pattern studies · 5000 bilingual sentences'))}
     {card(`/lab/day/${d}`, '🗓', `${t('Bugünün programı', "Today's plan")} · ${t('Gün', 'Day')} ${d}`, t('10 kalıp · 35 kelime · 150 örnek · konuşma', '10 patterns · 35 words · 150 examples'))}
     {card('/lab/library', '📚', t('Kalıp kütüphanesi', 'Pattern library'), `${content.patterns.length} ${t('kalıp', 'patterns')} · ${content.patterns.reduce((s, p) => s + p.ex.length, 0)} ${t('örnek', 'examples')}`)}
     {card('/lab/progress', '📈', t('İlerleme', 'Progress'), `${due} ${t('kalıp tekrar bekliyor', 'patterns due')}`)}

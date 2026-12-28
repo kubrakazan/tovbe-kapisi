@@ -33,6 +33,7 @@ export default function Settings() {
   const ok = (b: boolean) => (b ? '✅' : '❌')
   return (
     <Page title={t('Ayarlar', 'Settings')} back="/">
+      {!s.focus && <button type="button" className="btn w-full" onClick={() => setSettings({ focus: true })}>📘 {t('Sade moda dön (yalnızca günlük kalıp dersi)', 'Back to lesson-only mode')}</button>}
       {msg && <p className="card !p-3" role="status">{msg}</p>}
       <section className="card space-y-3">
         {select('uiLang', t('Arayüz dili', 'Interface language'), [['tr', 'Türkçe'], ['en', 'English']])}

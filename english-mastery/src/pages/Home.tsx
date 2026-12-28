@@ -67,6 +67,7 @@ export default function Home() {
       <section className="grid grid-cols-2 gap-3 sm:grid-cols-4">
         {stats.map(([label, v]) => <div key={label} className="card !p-3 text-center"><div className="text-2xl font-bold">{v}</div><div className="muted text-sm">{label}</div></div>)}
       </section>
+      <Link to="/kalip" className="btn-soft w-full">🧪 {t('Kalıp Laboratuvarı (50 gün)', 'Pattern Lab 1000')}</Link>
       <Link to="/errors" className="btn-soft w-full">📓 {t('Hata defterim', 'My mistake notebook')}</Link>
 
       <section className="card space-y-3">

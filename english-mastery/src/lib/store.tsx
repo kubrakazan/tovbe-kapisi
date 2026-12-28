@@ -4,6 +4,7 @@ import { db } from './db.ts'
 import { loadContent, type Content } from './content.ts'
 import { newProgress, review, Rating, dueQueue } from './srs.ts'
 import { PATTERN_LADDER } from './lab.ts'
+import { emptyState, emptyItem, type KItem, type KState } from './kalip.ts'
 import { currentDay, newWordTarget } from './planner.ts'
 import { setSpeechDefaults } from './speech.ts'
 import type { ActivityEvent, ErrorEntry, Evidence, ItemProgress, Pattern, Profile, ResultEvent, Settings, Skill, Strand, TutorSession } from './types.ts'
@@ -11,7 +12,7 @@ import { dateKey } from './util.ts'
 
 const DEFAULT_SETTINGS: Settings = {
   uiLang: 'tr', theme: 'system', mode: 'intense', accent: 'US', rate: 0.9, reminderTime: '21:00', timezone: 'Europe/Istanbul',
-  onboarded: false, chat: 'none', tts: 'browser', stt: 'browser',
+  onboarded: false, focus: true, chat: 'none', tts: 'browser', stt: 'browser',
 }
 const defaultProfile = (): Profile => ({
   skills: { vocab: 40, listening: 30, reading: 45, grammar: 40, sentence: 35, speaking: 25 }, placedAt: null, startDate: dateKey(), assessments: [],
@@ -23,20 +24,21 @@ interface Data {
   personal: string[] // kişisel kalıp listesi
   seenEx: Set<string> // karşılaşılan örnek cümleler ("p1:3")
   sessions: TutorSession[]; custom: Pattern[] // öğretmenin ürettiği kişisel kalıplar
+  kalip: KState // Kalıp Laboratuvarı ilerlemesi; ayrı anahtar, eski kayıtlara dokunmaz
 }
 
 async function loadData(): Promise<Data> {
   const d = await db()
-  const [settings, profile, days, words, patterns, events, errors, results, personal, seenEx, sessions, custom] = await Promise.all([
+  const [settings, profile, days, words, patterns, events, errors, results, personal, seenEx, sessions, custom, kalip] = await Promise.all([
     d.get('kv', 'settings'), d.get('kv', 'profile'), d.get('kv', 'days'), d.getAll('words'), d.getAll('patterns'),
-    d.getAll('events'), d.getAll('errors'), d.getAll('results'), d.get('kv', 'personal'), d.get('kv', 'seenEx'), d.get('kv', 'sessions'), d.get('kv', 'custom'),
+    d.getAll('events'), d.getAll('errors'), d.getAll('results'), d.get('kv', 'personal'), d.get('kv', 'seenEx'), d.get('kv', 'sessions'), d.get('kv', 'custom'), d.get('kv', 'kalip'),
   ])
   const p = profile ?? defaultProfile()
   if (!profile) await d.put('kv', p, 'profile')
   return {
     settings: { ...DEFAULT_SETTINGS, ...settings }, profile: p, days: days ?? {},
     words: new Map(words.map((w: ItemProgress) => [w.id, w])), patterns: new Map(patterns.map((w: ItemProgress) => [w.id, w])),
-    events, errors, results, personal: personal ?? [], seenEx: new Set<string>(seenEx ?? []), sessions: sessions ?? [], custom: custom ?? [],
+    events, errors, results, personal: personal ?? [], seenEx: new Set<string>(seenEx ?? []), sessions: sessions ?? [], custom: custom ?? [], kalip: { ...emptyState(), ...kalip },
   }
 }
 
@@ -75,6 +77,11 @@ function makeActions(data: Data, bump: () => void) {
       data.sessions = [...data.sessions.filter((x) => x.id !== s.id), s]
       return kv('sessions', data.sessions)
     },
+    updateKalipItem: (id: string, change: (i: KItem) => KItem) => {
+      data.kalip = { ...data.kalip, start: data.kalip.start ?? dateKey(), items: { ...data.kalip.items, [id]: change(data.kalip.items[id] ?? emptyItem()) } }
+      return kv('kalip', data.kalip)
+    },
+    saveKalip: (patch: Partial<KState>) => { data.kalip = { ...data.kalip, ...patch }; return kv('kalip', data.kalip) },
     addCustom: (list: Pattern[]) => {
       if (!list.length) return Promise.resolve()
       data.custom = [...data.custom, ...list]
@@ -85,13 +92,15 @@ function makeActions(data: Data, bump: () => void) {
       const gone = data.sessions.filter((s) => !ids || ids.includes(s.id))
       const d = await db()
       for (const s of gone) if (s.audio) await d.delete('media', s.audio)
-      const mine = data.errors.filter((e) => (!ids && (e.module.startsWith('tutor') || e.module === 'coach' || e.module === 'lab')) || gone.some((s) => e.module === `tutor:${s.id}`))
+      const mine = data.errors.filter((e) => (!ids && (e.module.startsWith('tutor') || e.module === 'coach' || e.module === 'lab' || e.module === 'kalip')) || gone.some((s) => e.module === `tutor:${s.id}`))
       for (const e of mine) await d.delete('errors', e.id!)
       data.errors = data.errors.filter((e) => !mine.includes(e))
       data.sessions = data.sessions.filter((s) => !gone.includes(s))
       if (!ids) {
         // kalıp kayıtlarında saklanan kendi cümlelerin de silinmesi
         for (const p of data.patterns.values()) if (p.own.length) await put('patterns', { ...p, own: [] })
+        data.kalip = { ...data.kalip, items: Object.fromEntries(Object.entries(data.kalip.items).map(([k, i]) => [k, { ...i, own: [] }])), evals: Object.fromEntries(Object.entries(data.kalip.evals).map(([k, e]) => [k, { ...e, note: '' }])) }
+        await kv('kalip', data.kalip)
         for (const k of await d.getAllKeys('media')) if (String(k).startsWith('rec:')) await d.delete('media', k)
       }
       await kv('sessions', data.sessions)
