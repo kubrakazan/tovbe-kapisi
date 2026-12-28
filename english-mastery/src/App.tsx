@@ -1,3 +1,4 @@
+import { SaveWarning } from './components/ui.tsx'
 import { useEffect } from 'react'
 import { HashRouter, Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import { AppProvider, useApp } from './lib/store.tsx'
@@ -72,6 +73,7 @@ function Shell() {
   }, [events.length, days])
   return <>
     <main>
+      <SaveWarning />
       <Routes>
         <Route path="/" element={focus ? <Today /> : <Home />} />
         <Route path="/ders/:day/:section" element={<Lesson />} />

@@ -12,8 +12,25 @@ export function db() {
       for (const s of ['events', 'errors', 'results']) d.createObjectStore(s, { keyPath: 'id', autoIncrement: true })
       d.createObjectStore('media')
     },
-  })
+    terminated() { dbp = null },
+  }).catch((e) => { dbp = null; throw e })
   return dbp
+}
+
+/** iPhone'da IndexedDB bağlantısı kopabilir: yazma hata verir veya hiç bitmez. Arayüz buna takılmasın diye
+ *  süre sınırı konur ve yeni bağlantıyla bir kez daha denenir; çağırana asla hata fırlatılmaz. */
+export async function write<T>(job: (d: IDBPDatabase) => Promise<T>, ms = 1500): Promise<T | undefined> {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    let timer: ReturnType<typeof setTimeout> | undefined
+    try {
+      return await Promise.race([db().then(job), new Promise<never>((_, no) => { timer = setTimeout(() => no(new Error('kayıt zaman aşımı')), ms) })])
+    } catch (e) {
+      console.warn('Kayıt yapılamadı', e)
+      dbp = null
+    } finally { clearTimeout(timer) }
+  }
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event('save-failed'))
+  return undefined
 }
 
 const SYNCED = ['words', 'patterns', 'events', 'errors', 'results'] as const

@@ -91,6 +91,16 @@ await check('form gönderimi engelli çerçevede (claude.ai gibi) sorular ilerle
   await f.getByTestId('progress').getByText('Soru 7 / 12').waitFor()
   await c.close()
 })
+await check('telefonda kayıt bozulsa da (hata) ders ilerler ve uyarı çıkar', async () => {
+  const c = await browser.newContext(); const p = await c.newPage(); p.on('pageerror', (e) => errors.push(`save ${e.message}`))
+  await p.goto(`${base}/#/ders/1/1`)
+  for (let i = 0; i < 4; i++) await p.getByRole('button', { name: i < 3 ? 'Sonraki kalıp ›' : 'Teste geç ›' }).click()
+  await p.waitForTimeout(500)
+  await p.evaluate(() => { IDBDatabase.prototype.transaction = () => { throw new DOMException('Connection to Indexed Database server lost', 'UnknownError') } })
+  await p.locator('.opt[data-correct="true"]').click(); await p.getByRole('button', { name: 'Devam ›' }).click()
+  await p.getByText('Soru 2 / 12').waitFor(); await p.getByRole('alert').waitFor()
+  await c.close()
+})
 await check('ana ekran', async () => {
   await go('/')
   await page.getByText('Bugünün dersi').waitFor()

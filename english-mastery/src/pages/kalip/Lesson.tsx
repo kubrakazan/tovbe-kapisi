@@ -53,23 +53,24 @@ function Run({ day, sec }: { day: number; sec: KSection }) {
   useEffect(() => { scrollTo(0, 0); stopSpeaking() }, [step, n])
   const hue = HUES[sec.section - 1]
 
-  const finishTest = async (misses: Q[]) => {
+  // kayıtlar beklenmez: bellek hemen güncellenir, telefonda yazma takılsa bile ders ilerler
+  const finishTest = (misses: Q[]) => {
     for (const p of sec.patterns) {
       const missed = misses.filter((m) => m.p.id === p.id).length
       // yanlışı olan kalıp erken tekrara alınır; doğru yaptığı sorular yine de başarılı hatırlama sayılır
-      await updateKalipItem(p.id, (i) => {
+      void updateKalipItem(p.id, (i) => {
         const next = gradeItem(i, missed ? 'again' : 'good')
         return missed && missed < questions.filter((q) => q.p.id === p.id).length ? { ...next, recalls: next.recalls + 1 } : next
       })
     }
     setStep(2); setN(0)
   }
-  const answered = async (q: Q, ok: boolean) => {
-    await app.result(q.kind === 'listen' ? 'listening' : 'sentence', ok, false)
+  const answered = (q: Q, ok: boolean) => {
+    void app.result(q.kind === 'listen' ? 'listening' : 'sentence', ok, false)
     const misses = ok ? wrong : [...wrong, q]
     setWrong(misses)
     if (n + 1 < questions.length) setN(n + 1)
-    else await finishTest(misses)
+    else finishTest(misses)
   }
 
   return <Page title={`${t('Gün', 'Day')} ${day} · ${t('Bölüm', 'Section')} ${sec.section}`} back={`/?g=${day}`}>

@@ -189,3 +189,13 @@ export function Form({ onSubmit, className, children }: { onSubmit: (e: { preven
     onClick={(e) => { const b = (e.target as HTMLElement).closest('button'); if (b?.type === 'submit' && !b.disabled && b.hasAttribute('type')) send() }}
     onKeyDown={(e) => { if (e.key === 'Enter' && (e.target as HTMLElement).tagName === 'INPUT') { e.preventDefault(); send() } }}>{children}</div>
 }
+
+/** Kayıt yapılamadığında kullanıcı bunu bilmeli: ders sürer ama ilerleme kapanınca kaybolabilir. */
+export function SaveWarning() {
+  const [failed, setFailed] = useState(false)
+  useEffect(() => { const on = () => setFailed(true); addEventListener('save-failed', on); return () => removeEventListener('save-failed', on) }, [])
+  if (!failed) return null
+  return <button type="button" role="alert" className="fixed inset-x-2 top-2 z-50 cursor-pointer rounded-2xl bg-amber-200 p-3 text-sm text-amber-950 shadow" onClick={() => setFailed(false)}>
+    ⚠️ Bu cihazda ilerleme şu an kaydedilemiyor. Derse devam edebilirsin; kaydın korunması için uygulamayı kapatıp yeniden aç. (kapatmak için dokun)
+  </button>
+}

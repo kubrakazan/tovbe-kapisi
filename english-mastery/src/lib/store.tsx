@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { Grade } from 'ts-fsrs'
-import { db } from './db.ts'
+import { db, write } from './db.ts'
 import { loadContent, type Content } from './content.ts'
 import { newProgress, review, Rating, dueQueue } from './srs.ts'
 import { PATTERN_LADDER } from './lab.ts'
@@ -43,13 +43,15 @@ async function loadData(): Promise<Data> {
 }
 
 function makeActions(data: Data, bump: () => void) {
-  const put = async (store: 'words' | 'patterns', v: ItemProgress) => { data[store].set(v.id, v); await (await db()).put(store, v); bump() }
+  // Bellekteki veri hemen güncellenir ve ekran yenilenir; diske yazma ekranı bekletmez.
+  const put = async (store: 'words' | 'patterns', v: ItemProgress) => { data[store].set(v.id, v); bump(); await write((d) => d.put(store, v)) }
   const addRow = async <T extends { id?: number }>(store: 'events' | 'errors' | 'results', list: T[], row: T) => {
     list.push(row)
-    row.id = (await (await db()).add(store, { ...row })) as number
     bump()
+    const id = await write((d) => d.add(store, { ...row }))
+    if (id !== undefined) row.id = id as number
   }
-  const kv = async (key: string, v: unknown) => { await (await db()).put('kv', v, key); bump() }
+  const kv = async (key: string, v: unknown) => { bump(); await write((d) => d.put('kv', v, key)) }
   return {
     setSettings: (s: Partial<Settings>) => { data.settings = { ...data.settings, ...s }; return kv('settings', data.settings) },
     setProfile: (p: Partial<Profile>) => { data.profile = { ...data.profile, ...p }; return kv('profile', data.profile) },
@@ -64,7 +66,8 @@ function makeActions(data: Data, bump: () => void) {
       const same = data.errors.find((x) => x.prompt === e.prompt && x.module === e.module && x.correct === e.correct)
       if (!same) return addRow<ErrorEntry>('errors', data.errors, { ...e, ts: Date.now(), resolved: 0, count: 1 })
       Object.assign(same, { ...e, ts: Date.now(), resolved: 0, count: (same.count ?? 1) + 1 })
-      return db().then((d) => d.put('errors', same)).then(() => bump())
+      bump()
+      return write((d) => d.put('errors', same)).then(() => {})
     },
     addPersonal: (ids: string[]) => {
       const fresh = ids.filter((id) => !data.personal.includes(id))
@@ -115,7 +118,7 @@ function makeActions(data: Data, bump: () => void) {
       for (const k of fresh) data.seenEx.add(k)
       return kv('seenEx', [...data.seenEx])
     },
-    resolveError: async (e: ErrorEntry) => { e.resolved = 1; await (await db()).put('errors', e); bump() },
+    resolveError: async (e: ErrorEntry) => { e.resolved = 1; bump(); await write((d) => d.put('errors', e)) },
     /** Bir beceride sonuç: profil üstel ortalamayla güncellenir (uyarlanabilir zorluk). */
     result: (skill: Skill, ok: boolean, isReview = false, extra: Pick<ResultEvent, 'ref' | 'ms' | 'free'> = {}) => {
       const skills = { ...data.profile.skills }
