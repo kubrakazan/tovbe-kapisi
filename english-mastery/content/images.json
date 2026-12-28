@@ -1186,5 +1186,125 @@
   "author": "Bundestagsfraktion Bündnis 90/Die Grünen",
   "license": "https://creativecommons.org/licenses/by/2.0/",
   "source": "https://www.flickr.com/photos/gruene-bundestag/14328445614"
+ },
+ "key": {
+  "file": "images/key.webp",
+  "author": "Pittigrilli",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Door_key_for_lock_type_BKS_Janus_on_keyring.jpg"
+ },
+ "computer": {
+  "file": "images/computer.webp",
+  "author": "Microrao",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Classic_desktop_computer.jpg"
+ },
+ "soap": {
+  "file": "images/soap.webp",
+  "author": "Bernard Gagnon",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aleppo_soap_01.jpg"
+ },
+ "coffee": {
+  "file": "images/coffee.webp",
+  "author": "Julius Schorzman",
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG"
+ },
+ "lemon": {
+  "file": "images/lemon.webp",
+  "author": "Ivar Leidus",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg"
+ },
+ "pepper": {
+  "file": "images/pepper.webp",
+  "author": "Ryan Snyder",
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Peppercorns_(4422070187).jpg"
+ },
+ "city": {
+  "file": "images/city.webp",
+  "author": "King of Hearts",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_November_2014_panorama_3.jpg"
+ },
+ "baby": {
+  "file": "images/baby.webp",
+  "author": "Vyacheslav Argenberg",
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Baby,_Baby_face,_Moscow,_Russia.jpg"
+ },
+ "salt": {
+  "file": "images/salt.webp",
+  "author": "Dubravko Sorić SoraZG on Flickr",
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg"
+ },
+ "juice": {
+  "file": "images/juice.webp",
+  "author": "Agency of the United States Department of Agriculture Edited Version by: Arad",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg"
+ },
+ "orange": {
+  "file": "images/orange.webp",
+  "author": "Ivar Leidus",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg"
+ },
+ "mouth": {
+  "file": "images/mouth.webp",
+  "author": "Original: Genusfotografen (Tomas Gunnarsson) Modified: Own work",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Adult_human_mouth_(modified).jpg"
+ },
+ "arm": {
+  "file": "images/arm.webp",
+  "author": "אנדר-ויק",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Arm2.jpg"
+ },
+ "paper": {
+  "file": "images/paper.webp",
+  "author": "Simon Blackler (Krystal Hosting t/a PublicBenefit.uk)",
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nominet-2021-egm-members-list-on-paper-575-pages.jpg"
+ },
+ "colour": {
+  "file": "images/colour.webp",
+  "author": "Chevre",
+  "license": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Colored_pencils_chevre.jpg"
+ },
+ "station": {
+  "file": "images/station.webp",
+  "author": "Syohei Arai",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Odawara-eki-2005-5-4_13.jpg"
+ },
+ "platform": {
+  "file": "images/platform.webp",
+  "author": "User:Araisyohei",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo-Station-2005-7-21_4.jpg"
+ },
+ "tourist": {
+  "file": "images/tourist.webp",
+  "author": "Roger Jones",
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tourists_posing_for_the_camera_-_geograph.org.uk_-_2803924.jpg"
+ },
+ "author": {
+  "file": "images/author.webp",
+  "author": "Dash8mama",
+  "license": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Author_Christian_Hurst_at_Tattered_Corners_Bookstore.jpg"
+ },
+ "panel": {
+  "file": "images/panel.webp",
+  "author": "Sajid Reza Karim",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Wikinandini_panel_discussion_1.jpg"
  }
 }

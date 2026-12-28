@@ -12,6 +12,8 @@ If you want to test this, set aside twenty-five minutes for a single task and pu
 You may well be surprised by how restless you feel at first, and by how much you get done.=Başta ne kadar huzursuz hissettiğinize ve ne kadar iş çıkardığınıza şaşırabilirsiniz.
 ? Why is the cost of switching easy to overlook?|Because each cost is small|Because it never happens|Because it is very large
 ? When is doing two things harmless?|When one is largely automatic|When both use language|During meetings
+? What does each switch between tasks carry?|A small cost|A clear benefit|No effect
+? How long should you try a single task?|Twenty-five minutes|Five seconds|A whole week
 > To what extent do you agree that multitasking is a myth?
 > Describe a strategy you use to protect your attention.
 @32|Who Gets to Ask the Questions?|Eğitim
@@ -27,6 +29,8 @@ Nevertheless, a question that students have formulated themselves tends to hold 
 The underlying issue, it seems to me, is one of ownership.=Bana göre asıl mesele sahiplenme.
 ? Why do students often stay silent?|They fear seeming foolish|They have no interest at all|The room is noisy
 ? What do students do first with the phenomenon?|Produce many questions without judging|Write an exam|Read the answers
+? Who usually asks most questions in many classrooms?|The one who already knows the answers|The newest student|Nobody at all
+? What is the underlying issue for the speaker?|Ownership|Noise|Homework
 > Who asks the questions in your classroom, and why?
 > How would you respond to a colleague who says this wastes time?
 @33|Reading a Confidence Interval Without Fear|Akademik araştırmalar
@@ -43,6 +47,8 @@ When you present your own findings, reporting the uncertainty openly will rarely
 On the contrary, it signals that you understand the limits of your own work.=Tersine, çalışmanızın sınırlarını anladığınızı gösterir.
 ? What does a single figure hide?|The uncertainty of the estimate|The title|The authors
 ? What does a wide interval suggest?|More information is needed|The method certainly fails|The result is proven
+? By how much did the scores rise in the example?|Four points|Forty points|Nine points
+? What does reporting uncertainty show?|You understand the limits of your work|Your study is useless|You did no analysis
 > Explain uncertainty to someone who is not a researcher.
 > How would you phrase a cautious conclusion about your study?
 @34|The Poster as a Conversation|Bilimsel konferanslar
@@ -57,6 +63,8 @@ Cherished details have to go, and that is never entirely painless.=Kıymetli ayr
 Yet the space you free up is precisely what allows the important ideas to be noticed.=Ama açtığınız boşluk önemli fikirlerin fark edilmesini sağlayan şeydir.
 ? What is the poster's task?|To provoke good questions|To contain the whole paper|To replace the author
 ? How quickly should the main claim be grasped?|Within a few seconds|After an hour|Only after reading everything
+? What should you do with cherished details when editing?|Remove them|Make them bigger|Repeat them
+? How do many researchers wrongly treat a poster?|As a paper squeezed onto one sheet|As a short film|As a private diary
 > Describe what you would remove from your poster and why.
 > Deliver your central claim in one sentence, then expand on it.
 @35|On Borrowed Certainty|Yapay zekâ
@@ -70,6 +78,8 @@ The more realistic ambition is to cultivate a sense of proportion, scrutinising 
 Such judgment cannot be reduced to a checklist, which is precisely why it belongs at the heart of education.=Bu muhakeme bir kontrol listesine indirgenemez; eğitimin merkezinde olması tam da bu yüzdendir.
 ? Which cue do human experts give?|They hesitate and qualify|They never pause|They speak louder
 ? What is the realistic ambition?|Scrutinise costly claims most closely|Verify absolutely everything|Trust everything
+? How may a language model present a fabrication?|In the same tone as a fact|With a loud warning|Always with hesitation
+? Where does such judgment belong?|At the heart of education|Only in a checklist|Nowhere
 > Is confidence a reliable sign of knowledge? Argue your case.
 > How might schools cultivate a sense of proportion?
 @36|The Uses of Not Understanding|Kişisel gelişim
@@ -83,5 +93,7 @@ We do this constantly in our first language, filling gaps so smoothly that we sc
 The goal, then, is not to eliminate every gap but to stop being alarmed by them.=O hâlde hedef her boşluğu yok etmek değil, onlardan telaşlanmayı bırakmaktır.
 ? How do some adults view incomprehension?|As a verdict on their ability|As pure fun|As proof of success
 ? What is the goal according to the speaker?|To stop being alarmed by gaps|To understand every word|To avoid listening
+? Who seems unbothered by partly understood talk?|Children|Examiners|Editors
+? What do we do constantly in our first language?|Fill gaps|Stop listening|Translate every word
 > How do you react when you don't understand something?
 > Compare how adults and children learn languages.

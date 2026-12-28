@@ -39,13 +39,13 @@
   "B2": 70,
   "B1": 213
  },
- "withPhoto": 198,
+ "withPhoto": 218,
  "patterns": 325,
  "patternExamples": 4875,
  "podcasts": 36,
  "scenes": 30,
  "grammarTopics": 14,
- "wordsReusedInScenesAndPodcasts": 676,
+ "wordsReusedInScenesAndPodcasts": 686,
  "errors": [],
  "warnings": [
   "yinelenen kelime atlandı: dress (w06-10.txt:3; ilki w01-05.txt:168)",
